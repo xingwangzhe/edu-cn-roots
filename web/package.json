@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "bun run prepare-data && vite",
-    "build": "bun run prepare-data && tsc -b && vite build",
+    "build": "bun run prepare-data && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && bun scripts/prerender.ts",
     "lint": "oxlint",
     "preview": "vite preview",
     "prepare-data": "bun scripts/prepare-data.ts",

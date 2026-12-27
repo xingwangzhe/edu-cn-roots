@@ -69,11 +69,11 @@ jobs:
         run: bun install --frozen-lockfile
       - name: Test published data and dashboard logic
         run: bun test
-      - name: Type-check and build static dashboard
+      - name: Type-check and build static HTML pages and sitemap
         run: bun run build
       - name: Install pinned Playwright Chromium
         run: bunx playwright install --with-deps chromium
-      - name: Verify real browser and relative project subpath
+      - name: Verify JavaScript-free pages, sitemap, interactive browser and relative subpath
         env:
           PLAYWRIGHT_USE_BUNDLED: '1'
           DASHBOARD_URL: http://127.0.0.1:4491/

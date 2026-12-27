@@ -174,3 +174,22 @@ html.dark{color-scheme:dark}
 .page-jump{display:flex;align-items:center;gap:5px;margin-left:3px}
 .page-jump-input{width:60px!important;height:28px!important;text-align:center;font-size:12px!important}
 @media(max-width:760px){.page-jump{margin-left:0}.pagination>div{gap:5px}.page-jump-input{width:48px!important}}
+
+.static-link{text-decoration:underline;text-underline-offset:3px}
+.static-stats{padding:1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--card);margin-block:1rem;line-height:1.75}
+.static-stats ul{list-style:disc;padding-left:1.5rem}
+.static-notice{padding:1rem;text-align:center}
+.static-page{max-width:1040px;margin:auto;padding:2rem 1rem 4rem;line-height:1.7}
+.static-page h1{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:700;overflow-wrap:anywhere}
+.static-page h2{font-size:1.2rem;font-weight:600;margin:1rem 0}
+.static-page nav,.static-pagination{display:flex;gap:1rem;flex-wrap:wrap;margin-block:1rem}
+.static-page a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.static-page .static-table-wrap{overflow-x:auto}
+.static-page table{width:100%;border-collapse:collapse;text-align:left}
+.static-page th,.static-page td{padding:.65rem;border-bottom:1px solid var(--border);vertical-align:top}
+.static-page dl{display:grid;grid-template-columns:minmax(100px,1fr) 3fr;gap:.6rem 1rem;overflow-wrap:anywhere}
+.static-page dt{font-weight:600}
+.static-page dd{margin:0;white-space:pre-wrap}
+.static-page .static-panel{margin-block:1.5rem;padding:1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+.static-page footer{margin-top:2rem;color:var(--muted-foreground)}
+.mobile-row,.domain-button{text-decoration:none}

@@ -51,6 +51,21 @@ async function ready(page,url){
  await page.waitForFunction(()=>document.querySelectorAll('.recharts-surface').length>=7)
 }
 try{
+ const noJS=await browser.newPage({javaScriptEnabled:false})
+ await noJS.goto(origin)
+ assert.equal(await noJS.locator('.metric-content>b').first().innerText(),new Intl.NumberFormat('zh-CN').format(data.count))
+ await noJS.getByRole('link',{name:'浏览全部静态域名目录'}).click()
+ assert((await noJS.locator('h1').innerText()).includes('第 1 页'))
+ await noJS.goto(new URL('domains/'+query+'/',origin).href)
+ assert((await noJS.locator('h1').innerText()).includes(query))
+ assert.equal(await noJS.locator('link[rel=canonical]').getAttribute('href'),'https://edu-cn-roots.needhelp.icu/domains/'+query+'/')
+ await noJS.getByRole('heading',{name:'CERNIC 登记快照'}).waitFor()
+ assert.equal(await noJS.locator('a[href*="whois-json"]').count(),1)
+ const robots=await (await noJS.request.get(new URL('robots.txt',origin).href)).text()
+ assert(robots.includes('Allow: /')&&!robots.includes('Disallow:'))
+ const sitemap=await (await noJS.request.get(new URL('sitemap.xml',origin).href)).text()
+ assert.equal((sitemap.match(/<loc>/g)||[]).length,data.count+Math.ceil(data.count/100)+2)
+ await noJS.close()
  const desktop=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1})
  monitor(desktop,origin)
  await desktop.emulateMedia({colorScheme:'light'})
@@ -155,7 +170,8 @@ try{
   try{
    const u=new URL(req.url,'http://localhost')
    if(!u.pathname.startsWith(prefix)){res.writeHead(404);res.end();return}
-   const f=path.resolve(root,'dist',decodeURIComponent(u.pathname.slice(prefix.length)||'index.html'))
+   let f=path.resolve(root,'dist',decodeURIComponent(u.pathname.slice(prefix.length)||'index.html'))
+   if((await stat(f)).isDirectory())f=path.join(f,'index.html')
    if(!f.startsWith(path.join(root,'dist')+path.sep)||(await stat(f)).isDirectory()){res.writeHead(404);res.end();return}
    res.writeHead(200,{'content-type':types[path.extname(f)]||'application/octet-stream'});res.end(await readFile(f))
   }catch{res.writeHead(404);res.end()}
@@ -166,5 +182,5 @@ try{
  try{monitor(subPage,sub);await ready(subPage,sub);assert.equal(await subPage.locator('.metric-content>b').first().innerText(),new Intl.NumberFormat('zh-CN').format(data.count))}finally{await subPage.close();await new Promise(resolve=>server.close(resolve))}
  assert.deepEqual(external,[],'Dashboard tried to access external network while rendering')
  assert.deepEqual(errors,[],'Browser JS or CSP errors')
- console.log(JSON.stringify({tested:executablePath?'Real Google Chrome':'Playwright Chromium',actual_records:data.count,separate_registration_evidence:supplemental.count,desktop_charts:7,search:true,prebuilt_search_index:true,related_fuzzy_match:true,keyboard_search:true,sticky_scroll_table:true,detail_single_scroll:true,page_jump:true,detail:true,raw_on_demand:true,filters:true,pagination:true,mobile_no_overflow:true,neutral_light_and_dark:true,system_theme_live:true,manual_theme_persisted:true,charts_remain_colored:true,pages_relative_prefix:true,no_external_requests:true,no_browser_errors:true,screenshots:output},null,2))
+ console.log(JSON.stringify({tested:executablePath?'Real Google Chrome':'Playwright Chromium',actual_records:data.count,static_no_javascript:true,sitemap_complete:true,separate_registration_evidence:supplemental.count,desktop_charts:7,search:true,prebuilt_search_index:true,related_fuzzy_match:true,keyboard_search:true,sticky_scroll_table:true,detail_single_scroll:true,page_jump:true,detail:true,raw_on_demand:true,filters:true,pagination:true,mobile_no_overflow:true,neutral_light_and_dark:true,system_theme_live:true,manual_theme_persisted:true,charts_remain_colored:true,pages_relative_prefix:true,no_external_requests:true,no_browser_errors:true,screenshots:output},null,2))
 }finally{await browser.close()}
