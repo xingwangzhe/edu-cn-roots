@@ -1,12 +1,13 @@
 {
   "updated": "2026-12-27",
-  "count": 4857,
+  "count": 4868,
   "result_types": {
     "cn_status": 949,
     "full_record": 3273,
-    "not_found": 635
+    "not_found": 635,
+    "registered_incomplete": 11
   },
   "query_dates": {
-    "2026-12-27": 4857
+    "2026-12-27": 4868
   }
 }

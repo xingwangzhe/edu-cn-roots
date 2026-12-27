@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
-import { defaultFilters, derive, dnsStatus, filterRows, registrationYear, searchableText, safeDetailPath, splitSources, validateDataset, validateSeparateEvidence } from '../src/lib/dataset'
+import { defaultFilters, derive, dnsStatus, filterRows, registrationYear, searchableText, safeDetailPath, splitSources, validateDataset } from '../src/lib/dataset'
 import type { Row } from '../src/lib/dataset'
 import {buildStaticDirectoryIndex,createDirectorySearch,verifiedStaticIndex} from '../src/lib/search'
 const file = new URL('../../data/edu-cn-roots-whois-latest.json', import.meta.url)
@@ -9,7 +9,7 @@ const base:Row={root_domain:'demo.edu.cn',organization_or_record_name:'示例大
 describe('Actual published CERNIC schema',()=>{
  test('aggregates count from real records, not a fixed number',()=>{expect(dataset.records.length).toBe(dataset.count);const s=derive(dataset.records);expect([...s.whois.values()].reduce((a,b)=>a+b,0)).toBe(dataset.count);expect([...s.dns.values()].reduce((a,b)=>a+b,0)).toBe(dataset.count);expect(s.registered+(s.whois.get('not_found')||0)).toBe(dataset.count)})
  test('query dates sum to total',()=>{const s=derive(dataset.records);expect([...s.queries.values()].reduce((a,b)=>a+b,0)).toBe(dataset.count)})
- test('filters match each real result type',()=>{for(const kind of ['full_record','cn_status','not_found'] as const) {const r=filterRows(dataset.records,{...defaultFilters,whois:kind});expect(r.every(x=>x.whois_result_type===kind)).toBe(true);expect(r.length).toBe(derive(dataset.records).whois.get(kind)||0)}})
+ test('filters match each real result type',()=>{for(const kind of ['full_record','cn_status','registered_incomplete','not_found'] as const) {const r=filterRows(dataset.records,{...defaultFilters,whois:kind});expect(r.every(x=>x.whois_result_type===kind)).toBe(true);expect(r.length).toBe(derive(dataset.records).whois.get(kind)||0)}})
  test('invalid candidate or aggregate mismatch is rejected',()=>{expect(()=>validateDataset({...dataset,count:dataset.count+1})).toThrow();expect(()=>validateDataset({...dataset,count:1,records:[{...base,whois_result_type:'not_queried'}]})).toThrow()})
 })
 describe('Registration and DNS are independent',()=>{
@@ -27,12 +27,12 @@ describe('Search, formatting, security',()=>{
  test('combined multiaxis filters match expected row only',()=>{expect(filterRows([base],{...defaultFilters,source:'B',year:'2024',queryDate:'2026-12-27',orgKind:'中文名称',ns:'present'})).toHaveLength(1);expect(filterRows([base],{...defaultFilters,ns:'missing'})).toHaveLength(0)})
 })
 
-test('separate registration evidence remains distinct from canonical metrics',()=>{
-  const supplement=JSON.parse(readFileSync(new URL('../../data/cernic-registration-evidence-latest.json',import.meta.url),'utf8'))
-  const s=validateSeparateEvidence(supplement,dataset.records)
-  expect(s.count).toBe(s.records.length)
-  expect(s.records.every(x=>!dataset.records.some(r=>r.root_domain===x.root_domain))).toBe(true)
-  expect(()=>validateSeparateEvidence({...s,count:1,records:[{...s.records[0],root_domain:dataset.records[0].root_domain}]},dataset.records)).toThrow()
+test('incomplete registration evidence is counted and searchable without guessed fields',()=>{
+  const partial=filterRows(dataset.records,{...defaultFilters,whois:'registered_incomplete'})
+  expect(partial.length).toBe(11)
+  expect(partial.every(r=>r.whois_org_cn===''&&r.whois_org_en==='')).toBe(true)
+  expect(partial.find(r=>r.root_domain==='changjiang.edu.cn')?.whois_reg_date).toBe('20070213')
+  expect(createDirectorySearch(dataset.records).search('bjau.edu.cn').rows[0].whois_result_type).toBe('registered_incomplete')
 })
 
 describe('Prebuilt metadata search index',()=>{

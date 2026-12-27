@@ -7,8 +7,8 @@ import { Input } from '@/components/ui/input'
 import { Table,TableHeader,TableBody,TableHead,TableRow,TableCell } from '@/components/ui/table'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select'
-import { WHOIS,DNS,status,dnsStatus,derive,registrationYear,filterRows,defaultFilters,org,compactSource,formatNumber,validateDataset,validateSeparateEvidence,domainPageSlug } from '@/lib/dataset'
-import type { Dataset,Filters,Row,RegistrationEvidence } from '@/lib/dataset'
+import { WHOIS,DNS,status,dnsStatus,derive,registrationYear,filterRows,defaultFilters,org,compactSource,formatNumber,validateDataset,domainPageSlug } from '@/lib/dataset'
+import type { Dataset,Filters,Row } from '@/lib/dataset'
 import {createDirectorySearch,verifiedStaticIndex} from '@/lib/search'
 import type {StaticDirectoryIndex} from '@/lib/search'
 const Charts=lazy(()=>import('./Charts'))
@@ -33,9 +33,9 @@ function StatusBadge({item}:{item:{label:string;color:string}}){return <Badge va
 function Metric({label,value,subtitle,icon:Icon}:{label:string;value:number;subtitle:string;icon:typeof Database}){
  return <Card className="metric-card"><CardContent className="metric-content"><div className="metric-top"><span>{label}</span><span className="metric-icon"><Icon size={20}/></span></div><b>{formatNumber(value)}</b><p>{subtitle}</p></CardContent></Card>
 }
-export type AppProps={initialDataset?:Dataset;initialEvidence?:RegistrationEvidence;initialIndex?:StaticDirectoryIndex|null}
-function App({initialDataset,initialEvidence,initialIndex}:AppProps) {
- const [dataset,setDataset]=useState<Dataset|null>(initialDataset??null),[evidence,setEvidence]=useState<RegistrationEvidence|null>(initialEvidence??null),[error,setError]=useState(''),[reload,setReload]=useState(0)
+export type AppProps={initialDataset?:Dataset;initialIndex?:StaticDirectoryIndex|null}
+function App({initialDataset,initialIndex}:AppProps) {
+ const [dataset,setDataset]=useState<Dataset|null>(initialDataset??null),[error,setError]=useState(''),[reload,setReload]=useState(0)
  const [filters,setFilters]=useState<Filters>(defaultFilters),[page,setPage]=useState(1),[pageSize,setPageSize]=useState(20),[sort,setSort]=useState('relevance'),[detail,setDetail]=useState<Row|null>(null)
  const [advanced,setAdvanced]=useState(false)
  const [jump,setJump]=useState('1')
@@ -67,10 +67,10 @@ function App({initialDataset,initialEvidence,initialIndex}:AppProps) {
    const ctl=new AbortController()
    const get=(file:string)=>fetch(base+'data/'+file,{signal:ctl.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('无法读取数据快照 ('+r.status+')');return r})
    const indexPromise=get('directory-search-index.json').then(r=>r.json()).catch(()=>null)
-   Promise.all([get('edu-cn-roots-whois-latest.json').then(r=>r.arrayBuffer()),get('cernic-registration-evidence-latest.json').then(r=>r.json())]).then(async ([bytes,appendix])=>{
+   get('edu-cn-roots-whois-latest.json').then(r=>r.arrayBuffer()).then(async bytes=>{
      const data=validateDataset(JSON.parse(new TextDecoder().decode(bytes)))
      if(ctl.signal.aborted)return
-     setEvidence(validateSeparateEvidence(appendix,data.records));setStaticSearch(null);setDataset(data);setError('')
+     setStaticSearch(null);setDataset(data);setError('')
      // Fetch the prebuilt fuzzy index in parallel without delaying the exact
      // directory or charts. Reject mismatched snapshots after rolling deployments.
      const raw=await indexPromise
@@ -125,11 +125,11 @@ function App({initialDataset,initialEvidence,initialIndex}:AppProps) {
  !dataset?<div className="loading-grid">{Array.from({length:8},(_,i)=><Skeleton className="h-40 w-full" key={i}/>)}</div>:<>
  <section className="metric-grid" aria-label="数据总览">
   <Metric label="WHOIS 查询记录" value={rows.length} subtitle="唯一 edu.cn 根域（含未匹配）" icon={Database}/>
-  <Metric label="有登记返回的域名" value={registered} subtitle={pct(registered)+' · 完整 + 中文登记状态'} icon={ShieldCheck}/>
+  <Metric label="有登记返回的域名" value={registered} subtitle={pct(registered)+' · 完整、中文登记状态及缺字段登记'} icon={ShieldCheck}/>
   <Metric label="DNS 有记录证据" value={positive} subtitle={pct(positive)+' · 非实时在线率'} icon={Network}/>
   <Metric label="明确注册日期" value={knownDates} subtitle={pct(knownDates)+' · 其余返回未知'} icon={CalendarDays}/>
  </section>
- {evidence&&evidence.count>0&&<div className="evidence-note" aria-label="独立登记证据附表"><div><strong>登记结果独立口径</strong><p><b>{formatNumber(rows.length)}</b> 条规范 WHOIS 查询记录（其中 <b>{formatNumber(stats.whois.get('not_found')||0)}</b> 条明确未匹配），另有 <b>{formatNumber(evidence.count)}</b> 个已明确登记但缺字段的根域，仅保留证据附表，不计入本页规范记录和图表。</p></div><a className="external-button" href={base+'data/cernic-registration-evidence-latest.json'} target="_blank" rel="noopener noreferrer">查看登记证据附表 <ArrowUpRight size={15}/></a></div>}
+
  <div className="section-heading"><div><div className="section-kicker">ANALYTICS</div><h2>全量快照统计</h2><p>以实际 {formatNumber(rows.length)} 条查询记录计算，按登记字段与 DNS 观测证据分别统计。</p></div><Badge variant="outline" className="section-tag">Schema {dataset.schema_version}</Badge></div>
  {mounted?<Suspense fallback={<div className="loading-grid"><Skeleton className="h-52 w-full"/><Skeleton className="h-52 w-full"/></div>}><Charts rows={rows}/></Suspense>:<section className="static-stats" aria-label="统计摘要"><h3>登记与 DNS 观测分布</h3><ul>{Object.entries(WHOIS).map(([key,value])=><li key={key}>{value.label}：{formatNumber(stats.whois.get(key as keyof typeof WHOIS)||0)}</li>)}</ul><ul>{Object.entries(DNS).map(([key,value])=><li key={key}>{value.label}：{formatNumber(stats.dns.get(key as keyof typeof DNS)||0)}</li>)}</ul></section>}
  <section className="directory" id="directory">
@@ -171,7 +171,7 @@ function App({initialDataset,initialEvidence,initialIndex}:AppProps) {
   </Card>
  </section>
  </>}
- <section className="static-stats" aria-labelledby="about-dataset"><h2 id="about-dataset">关于 edu.cn WHOIS 数据</h2><p>本项目整理中国教育和科研计算机网（CERNET）下直接一级 edu.cn 根域名，使用 CERNIC 查询登记结果，并独立记录 DNS 观测。非官方注册数据库，也不是实时 WHOIS。未匹配不代表域名可注册，DNS 状态不代表网站可访问。</p><p><a className="static-link" href="./domains/">全部域名详情</a> · <a className="static-link" href="./evidence/">独立登记证据</a> · <a className="static-link" href="https://needhelp.icu/">needhelp.icu</a> · <a className="static-link" href="https://xingwangzhe.fun/posts/whois-for-edu-cn/">查询方法与来源说明</a></p></section>
+ <section className="static-stats" aria-labelledby="about-dataset"><h2 id="about-dataset">关于 edu.cn WHOIS 数据</h2><p>本项目整理中国教育和科研计算机网（CERNET）下直接一级 edu.cn 根域名，使用 CERNIC 查询登记结果，并独立记录 DNS 观测。非官方注册数据库，也不是实时 WHOIS。未匹配不代表域名可注册，DNS 状态不代表网站可访问。</p><p><a className="static-link" href="./domains/">全部域名详情</a> · <a className="static-link" href="https://needhelp.icu/">needhelp.icu</a> · <a className="static-link" href="https://xingwangzhe.fun/posts/whois-for-edu-cn/">查询方法与来源说明</a></p></section>
  <footer className="footer"><div><Globe2 size={20}/><strong>edu-cn-roots</strong></div><p>数据来自 CERNIC 公开查询结果及公开发现来源。非官方注册库，不能用来证明域名可注册。DNS 与登记时间独立，个人联系人不参与聚合。</p><a href="https://github.com/xingwangzhe/edu-cn-roots" target="_blank" rel="noopener noreferrer">查看仓库 <ArrowUpRight size={14}/></a></footer>
  </main>
  {detail&&<Suspense fallback={null}><Detail key={detail.root_domain} row={detail} onClose={()=>setDetail(null)}/></Suspense>}

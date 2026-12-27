@@ -83,7 +83,8 @@
       "enum": [
         "full_record",
         "cn_status",
-        "not_found"
+        "not_found",
+        "registered_incomplete"
       ]
     },
     "whois_queried": {
@@ -244,6 +245,31 @@
           "raw_note": {
             "type": "string",
             "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "registered_incomplete"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "raw_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metadata": {
+            "properties": {
+              "review_notes": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
           }
         }
       }

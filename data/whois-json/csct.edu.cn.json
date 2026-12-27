@@ -1,0 +1,30 @@
+{
+  "org_en": null,
+  "org_cn": null,
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "19970228",
+  "raw_note": "域名 csct.edu.cn 已于19970228 在CERNIC注册 []",
+  "raw_text": null,
+  "schema_version": "2.0",
+  "root_domain": "csct.edu.cn",
+  "type": "registered_incomplete",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=csct.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "",
+    "collected_from": "CERNIC WHOIS registration response, preserved receipt 2026-12-27",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "not_checked (no recoverable per-domain DNS evidence in saved receipt)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "registered; response fields incomplete",
+    "CERNET_address_list_association": "",
+    "evidence_hostnames": "csct.edu.cn",
+    "review_notes": "原始登记声明：域名 csct.edu.cn 已于19970228 在CERNIC注册 []；缺失字段：organization_name；cn_status missing required nonempty organization name；raw_sha256=6e7b63106df24182582dc885732e9378c2d1d8844824a9235a5ce42f7220caec；原始全文未保留于规范记录，未知值不补造。"
+  }
+}

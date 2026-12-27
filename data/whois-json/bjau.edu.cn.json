@@ -1,0 +1,30 @@
+{
+  "org_en": null,
+  "org_cn": null,
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": null,
+  "raw_note": "域名 bjau.edu.cn 在 CERNIC 数据库中已有注册。",
+  "raw_text": null,
+  "schema_version": "2.0",
+  "root_domain": "bjau.edu.cn",
+  "type": "registered_incomplete",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bjau.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "",
+    "collected_from": "CERNIC WHOIS registration response, preserved receipt 2026-12-27",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "not_checked (no recoverable per-domain DNS evidence in saved receipt)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "registered; response fields incomplete",
+    "CERNET_address_list_association": "",
+    "evidence_hostnames": "bjau.edu.cn",
+    "review_notes": "原始登记声明：域名 bjau.edu.cn 在 CERNIC 数据库中已有注册。；缺失字段：organization_name, registration_date；cn_status missing organization and date required by existing schema；raw_sha256=77843969f2efe8adf115f528cd8206edf4ac38332554ff51860af173f4c6a7be；原始全文未保留于规范记录，未知值不补造。"
+  }
+}

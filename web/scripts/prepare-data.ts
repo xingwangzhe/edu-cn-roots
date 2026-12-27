@@ -8,13 +8,12 @@ const source = resolve(here, '../data')
 const target = resolve(here, 'public/data')
 const temp = resolve(here, 'public/.data-preparing')
 const latestName = 'edu-cn-roots-whois-latest.json'
-const evidenceName = 'cernic-registration-evidence-latest.json'
 const rootDomain = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.edu\.cn$/
 const latestBytes = await readFile(resolve(source, latestName))
 const latest = JSON.parse(latestBytes.toString('utf8'))
 if (latest.schema_version !== '2.0' || !Array.isArray(latest.records) || latest.count !== latest.records.length) throw new Error('Invalid published aggregate schema/count')
 const all = new Set<string>()
-const allowed = new Set(['full_record','cn_status','not_found'])
+const allowed = new Set(['full_record','cn_status','registered_incomplete','not_found'])
 for (const row of latest.records) {
   if (!rootDomain.test(row.root_domain) || all.has(row.root_domain) || !allowed.has(row.whois_result_type)) throw new Error('Invalid or duplicated canonical domain')
   if (!/^\d{4}-\d{2}-\d{2}$/.test(row.whois_queried)) throw new Error('No verified query date')
@@ -39,22 +38,9 @@ try {
   const current = await readFile(resolve(source,latestName))
   if (!latestBytes.equals(current)) throw new Error('Latest data changed during build; retry')
   await writeFile(resolve(temp,latestName),latestBytes)
-  let evidenceBytes: Buffer
-  try { evidenceBytes = await readFile(resolve(source,evidenceName)) }
-  catch (err) { if ((err as NodeJS.ErrnoException).code !== 'ENOENT') throw err
-    evidenceBytes = Buffer.from(JSON.stringify({schema_version:'registration-evidence-1.0', count:0,records:[],available:false}))
-  }
-  const evidence = JSON.parse(evidenceBytes.toString('utf8'))
-  if (evidence.schema_version !== 'registration-evidence-1.0' || !Array.isArray(evidence.records) || evidence.count !== evidence.records.length) throw new Error('Invalid separate registration-evidence table')
-  const separate = new Set<string>()
-  for (const row of evidence.records) {
-    if (!rootDomain.test(row.root_domain)||all.has(row.root_domain)||separate.has(row.root_domain)||row.registered_asserted!==true||row.source_url!=='https://www.nic.edu.cn/cgi-bin/reg/otherobj?query='+row.root_domain) throw new Error('Invalid or overlapping noncanonical evidence row')
-    separate.add(row.root_domain)
-  }
-  await writeFile(resolve(temp,evidenceName),evidenceBytes)
   await copyFile(resolve(source,'edu-cn-roots-whois-latest.csv'),resolve(temp,'edu-cn-roots-whois-latest.csv'))
   const sha256=createHash('sha256').update(latestBytes).digest('hex')
-  await writeFile(resolve(temp,'snapshot.json'),JSON.stringify({schema_version:latest.schema_version,count:latest.count,updated:latest.updated,source:latest.source,separate_registration_evidence_count:separate.size,sha256},null,2)+'\n')
+  await writeFile(resolve(temp,'snapshot.json'),JSON.stringify({schema_version:latest.schema_version,count:latest.count,updated:latest.updated,source:latest.source,registered_incomplete_count:latest.records.filter((row:{whois_result_type:string})=>row.whois_result_type==='registered_incomplete').length,sha256},null,2)+'\n')
   await writeFile(resolve(temp,'directory-search-index.json'),JSON.stringify(buildStaticDirectoryIndex(latest.records,sha256)))
   await rm(target,{recursive:true,force:true})
   await rename(temp,target)

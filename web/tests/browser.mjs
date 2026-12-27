@@ -13,7 +13,6 @@ const index=JSON.parse(await readFile(path.join(root,'dist/data/directory-search
 const snapshot=JSON.parse(await readFile(path.join(root,'dist/data/snapshot.json'),'utf8'))
 assert.equal(index.count,data.count)
 assert.equal(index.snapshotSha256,snapshot.sha256)
-const supplemental=JSON.parse(await readFile(path.join(root,'dist/data/cernic-registration-evidence-latest.json'),'utf8'))
 const query='neu.edu.cn'
 assert(data.records.some(x=>x.root_domain===query))
 const origin=process.env.DASHBOARD_URL||'http://127.0.0.1:4491/'
@@ -61,10 +60,13 @@ try{
  assert.equal(await noJS.locator('link[rel=canonical]').getAttribute('href'),'https://edu-cn-roots.needhelp.icu/domains/'+query.replace(/\.edu\.cn$/,'-edu-cn')+'/')
  await noJS.getByRole('heading',{name:'CERNIC 登记快照'}).waitFor()
  assert.equal(await noJS.locator('a[href*="whois-json"]').count(),1)
+ await noJS.goto(new URL('domains/bjau-edu-cn/',origin).href)
+ assert((await noJS.locator('main').innerText()).includes('已登记，字段缺失'))
+ assert.equal(await noJS.locator('a[href*="nic.edu.cn"]').count(),0)
  const robots=await (await noJS.request.get(new URL('robots.txt',origin).href)).text()
  assert(robots.includes('Allow: /')&&!robots.includes('Disallow:'))
  const sitemap=await (await noJS.request.get(new URL('sitemap.xml',origin).href)).text()
- assert.equal((sitemap.match(/<loc>/g)||[]).length,data.count+Math.ceil(data.count/100)+2)
+ assert.equal((sitemap.match(/<loc>/g)||[]).length,data.count+Math.ceil(data.count/100)+1)
  await noJS.close()
  const desktop=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1})
  monitor(desktop,origin)
@@ -75,7 +77,6 @@ try{
  assert.equal(await desktop.locator('.metric-content>b').first().innerText(),new Intl.NumberFormat('zh-CN').format(data.count))
  assert.equal(await desktop.locator('.metric-content>b').nth(1).innerText(),new Intl.NumberFormat('zh-CN').format(data.records.filter(x=>x.whois_result_type!=='not_found').length))
  assert(await desktop.locator('.recharts-surface').count()>=7)
- if(supplemental.count){await desktop.locator('.evidence-note').waitFor();assert((await desktop.locator('.evidence-note').innerText()).includes(String(supplemental.count)));assert.equal(await desktop.getByRole('link',{name:/查看登记证据附表/}).getAttribute('href'),'./data/cernic-registration-evidence-latest.json')}
  await verifyNeutral(desktop)
  await desktop.screenshot({path:path.join(output,'desktop-overview.png'),fullPage:false,animations:'disabled'})
  const chooseTheme=async label=>{await desktop.getByRole('combobox',{name:'主题模式'}).click();await desktop.getByRole('option',{name:label,exact:true}).click()}
@@ -182,5 +183,5 @@ try{
  try{monitor(subPage,sub);await ready(subPage,sub);assert.equal(await subPage.locator('.metric-content>b').first().innerText(),new Intl.NumberFormat('zh-CN').format(data.count))}finally{await subPage.close();await new Promise(resolve=>server.close(resolve))}
  assert.deepEqual(external,[],'Dashboard tried to access external network while rendering')
  assert.deepEqual(errors,[],'Browser JS or CSP errors')
- console.log(JSON.stringify({tested:executablePath?'Real Google Chrome':'Playwright Chromium',actual_records:data.count,static_no_javascript:true,sitemap_complete:true,separate_registration_evidence:supplemental.count,desktop_charts:7,search:true,prebuilt_search_index:true,related_fuzzy_match:true,keyboard_search:true,sticky_scroll_table:true,detail_single_scroll:true,page_jump:true,detail:true,raw_on_demand:true,filters:true,pagination:true,mobile_no_overflow:true,neutral_light_and_dark:true,system_theme_live:true,manual_theme_persisted:true,charts_remain_colored:true,pages_relative_prefix:true,no_external_requests:true,no_browser_errors:true,screenshots:output},null,2))
+ console.log(JSON.stringify({tested:executablePath?'Real Google Chrome':'Playwright Chromium',actual_records:data.count,static_no_javascript:true,sitemap_complete:true,registered_incomplete:data.records.filter(r=>r.whois_result_type==='registered_incomplete').length,desktop_charts:7,search:true,prebuilt_search_index:true,related_fuzzy_match:true,keyboard_search:true,sticky_scroll_table:true,detail_single_scroll:true,page_jump:true,detail:true,raw_on_demand:true,filters:true,pagination:true,mobile_no_overflow:true,neutral_light_and_dark:true,system_theme_live:true,manual_theme_persisted:true,charts_remain_colored:true,pages_relative_prefix:true,no_external_requests:true,no_browser_errors:true,screenshots:output},null,2))
 }finally{await browser.close()}

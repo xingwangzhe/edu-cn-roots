@@ -1,0 +1,30 @@
+{
+  "org_en": null,
+  "org_cn": null,
+  "domain_name": "RCOE.EDU.CN",
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": null,
+  "raw_note": "Domain Name: RCOE.EDU.CN",
+  "raw_text": null,
+  "schema_version": "2.0",
+  "root_domain": "rcoe.edu.cn",
+  "type": "registered_incomplete",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=rcoe.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "",
+    "collected_from": "CERNIC WHOIS registration response, preserved receipt 2026-12-27",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "not_checked (no recoverable per-domain DNS evidence in saved receipt)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "registered; response fields incomplete",
+    "CERNET_address_list_association": "",
+    "evidence_hostnames": "rcoe.edu.cn",
+    "review_notes": "原始登记声明：Domain Name: RCOE.EDU.CN；缺失字段：nameservers_section；English domain/organization record lacks nameserver section required by the original Python parser；raw_sha256=9ad50833383bc718a92eed7bab123b153d967f414f56c9547461b408864e3733；原始全文未保留于规范记录，未知值不补造。"
+  }
+}

@@ -53,11 +53,23 @@ def validate_record(record, filename, validator):
             ipaddress.ip_address(address)
         if ns.get('addresses') and any(ns.get(k) and ns[k] not in ns['addresses'] for k in ('ip','ipv6')):
             raise ValueError(f'{domain}: primary NS addresses must appear in addresses')
+    if record['type'] == 'registered_incomplete':
+        # Preserve the exact surviving registration statement, not an invented
+        # complete response. Missing fields stay null or empty.
+        note = record['raw_note'] or ''
+        if domain.lower() not in note.lower() or not (
+            '在 CERNIC 数据库中已有注册' in note or '在CERNIC注册' in note or
+            note.lower().startswith('domain name: '+domain.lower())
+        ):
+            raise ValueError(f'{domain}: incomplete record must assert registration')
+        import re
+        if not re.search(r'raw_sha256=[a-f0-9]{64}', record['metadata']['review_notes']):
+            raise ValueError(f'{domain}: incomplete record needs preserved source receipt hash')
     raw = record['raw_text']
     if raw:
         if domain.lower() not in raw.lower():
             raise ValueError(f'{domain}: raw_text does not mention queried domain')
-        signals = {'full_record': 'Domain Name:', 'cn_status': '在CERNIC注册', 'not_found': '没有找到'}
+        signals = {'full_record': 'Domain Name:', 'cn_status': '在CERNIC注册', 'not_found': '没有找到', 'registered_incomplete': record['raw_note']}
         if signals[record['type']] not in raw:
             raise ValueError(f'{domain}: raw_text does not support result type')
     elif not record['metadata']['review_notes']:

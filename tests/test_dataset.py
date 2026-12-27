@@ -44,6 +44,16 @@ class DatasetTests(unittest.TestCase):
         self.invalid(lambda r:r.update(raw_text='cupk.edu.cn: 403 Forbidden'))
         self.invalid(lambda r:r.update(type='cn_status',org_cn=None,reg_date=None))
 
+    def test_incomplete_registration_requires_explicit_response_and_receipt_hash(self):
+        record=builder.read_json(ROOT/'data/whois-json/bjau.edu.cn.json')
+        builder.validate_record(record,'bjau.edu.cn.json',self.validator)
+        self.assertIsNone(record['org_cn'])
+        self.assertIsNone(record['reg_date'])
+        self.assertEqual(builder.export_row(record)['whois_result_type'],'registered_incomplete')
+        for bad in (dict(raw_note='bjau.edu.cn timeout'),dict(metadata={**record['metadata'],'review_notes':'no receipt'})):
+            with self.assertRaises(ValueError):
+                builder.validate_record({**record,**bad},'bjau.edu.cn.json',self.validator)
+
     def test_multiple_nameserver_addresses(self):
         import sys
         sys.path.insert(0, str(ROOT/'scripts'))
@@ -111,6 +121,7 @@ Domain Servers in listed order:
             # The current published snapshot must match canonical generated rows.
             old=builder.read_json(ROOT/'data/edu-cn-roots-whois-latest.json')['records']
             by={r['root_domain']:r for r in rows}
+            self.assertEqual(len(old),len(rows))
             for row in old:
                 for key,value in row.items():
                     self.assertEqual(by[row['root_domain']][key],value)

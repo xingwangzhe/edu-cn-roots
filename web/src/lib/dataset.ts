@@ -1,4 +1,4 @@
-export type Status = 'full_record' | 'cn_status' | 'not_found' | 'unknown'
+export type Status = 'full_record' | 'cn_status' | 'registered_incomplete' | 'not_found' | 'unknown'
 export type DnsStatus = 'positive' | 'nxdomain' | 'transient' | 'no_answer' | 'unchecked'
 export interface Row {
   root_domain: string
@@ -45,6 +45,7 @@ export const DOMAIN = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.edu\.cn$/
 export const WHOIS: Record<Status,{label:string,color:string}> = {
   full_record:{label:'完整登记',color:'#0d9488'},
   cn_status:{label:'中文登记状态',color:'#2563eb'},
+  registered_incomplete:{label:'已登记，字段缺失',color:'#8b5cf6'},
   not_found:{label:'登记库未匹配',color:'#ef8d24'},
   unknown:{label:'未知',color:'#94a3b8'}
 }
@@ -57,7 +58,7 @@ export const DNS: Record<DnsStatus,{label:string,color:string}> = {
 }
 export const palette = ['#0d9488','#2563eb','#8b5cf6','#e87932','#d94685','#0891b2','#64748b','#84a93b']
 export function status(r:Row):Status {
-  return r.whois_result_type==='full_record'||r.whois_result_type==='cn_status'||r.whois_result_type==='not_found'?r.whois_result_type:'unknown'
+  return r.whois_result_type==='full_record'||r.whois_result_type==='cn_status'||r.whois_result_type==='registered_incomplete'||r.whois_result_type==='not_found'?r.whois_result_type:'unknown'
 }
 export function dnsStatus(r:Row):DnsStatus {
   const raw=(r.current_dns_status||'').toLowerCase().trim()
@@ -124,7 +125,7 @@ export function derive(rows:Row[]){
   const whois=countsBy(rows,status),dns=countsBy(rows,dnsStatus),years=countsBy(rows,registrationYear),queries=countsBy(rows,r=>r.whois_queried||'未知'),organizations=countsBy(rows,organizationKind)
   const sources=new Map<string,number>()
   for(const r of rows) for(const x of splitSources(r)) sources.set(x,(sources.get(x)||0)+1)
-  const registered=(whois.get('full_record')||0)+(whois.get('cn_status')||0)
+  const registered=(whois.get('full_record')||0)+(whois.get('cn_status')||0)+(whois.get('registered_incomplete')||0)
   const fields=[['登记机构名称',rows.filter(r=>r.whois_org_cn||r.whois_org_en).length],['登记名称服务器',rows.filter(r=>r.whois_ns?.trim()).length],['登记网络名称',rows.filter(r=>r.whois_network_name?.trim()).length],['明确注册日期',rows.filter(r=>registrationYear(r)).length],['DNS 地址或 NS 证据',dns.get('positive')||0],['发现来源记录',rows.filter(r=>r.collected_from?.trim()).length]] as const
   return {whois,dns,years,queries,organizations,sources,registered,fields}
 }
@@ -149,15 +150,3 @@ export function validateDataset(value:unknown):Dataset {
   return data
 }
 export const formatNumber=(n:number)=>Intl.NumberFormat('zh-CN').format(n)
-
-export type RegistrationEvidence = {schema_version:string;count:number;available?:boolean;records:{root_domain:string;registered_asserted:boolean;source_url:string}[]}
-export function validateSeparateEvidence(value:unknown, canonical:Row[]):RegistrationEvidence {
-  const data=value as RegistrationEvidence
-  if(!data||data.schema_version!=='registration-evidence-1.0'||!Array.isArray(data.records)||data.count!==data.records.length)throw new Error('独立登记证据附表格式不一致')
-  const known=new Set(canonical.map(r=>r.root_domain)),seen=new Set<string>()
-  for(const row of data.records){
-    if(!DOMAIN.test(row.root_domain)||known.has(row.root_domain)||seen.has(row.root_domain)||!row.registered_asserted||row.source_url!=='https://www.nic.edu.cn/cgi-bin/reg/otherobj?query='+row.root_domain)throw new Error('附表域名无效，或与规范集合重复')
-    seen.add(row.root_domain)
-  }
-  return data
-}

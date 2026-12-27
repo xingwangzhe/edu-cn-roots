@@ -16,7 +16,7 @@ function Block({title,children}:{title:string;children:React.ReactNode}) {
 }
 function safeURLs(text:string):string[] {
  const matches=text.match(/https?:\/\/[^\s;，。<>]+/g)||[]
- return [...new Set(matches.map(s=>s.replace(/[),。.;]+$/,'')).filter(s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password}catch{return false}}))]
+ return [...new Set(matches.map(s=>s.replace(/[),。.;]+$/,'')).filter(s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password&&u.hostname!=='www.nic.edu.cn'&&u.hostname!=='nic.edu.cn'}catch{return false}}))]
 }
 export default function Detail({row,onClose}:{row:Row|null;onClose:()=>void}) {
  const [detail,setDetail]=useState<DetailRecord|null>(null),[error,setError]=useState('')
@@ -43,10 +43,10 @@ export default function Detail({row,onClose}:{row:Row|null;onClose:()=>void}) {
      </DialogHeader>
      <div className="detail-scroll" role="region" aria-label="登记详情内容（可滚动）" tabIndex={0}>
      <div className="detail-actions">
-       <a className="external-button" href={'https://www.nic.edu.cn/cgi-bin/reg/otherobj?query='+encodeURIComponent(row.root_domain)} target="_blank" rel="noopener noreferrer"><ArrowUpRight size={15}/> CERNIC 查询原站</a>
        <a className="external-button" href={base+safeDetailPath(row.root_domain)} target="_blank" rel="noopener noreferrer"><FileText size={15}/> 本条 JSON</a>
      </div>
      <Block title="登记身份 · WHOIS">
+       {status(row)==='registered_incomplete'&&<p className="tiny-note">CERNIC 已明确返回登记证据，但部分字段未取得。以下仅显示已保存的值，缺失项不推断。</p>}
        <dl className="detail-grid">
          <Field label="中文机构名" value={row.whois_org_cn}/><Field label="英文机构名" value={row.whois_org_en}/><Field label="登记网络名" value={row.whois_network_name}/><Field label="注册日期" value={displayDate(row.whois_reg_date)}/><Field label="登记域名（原文大小写）" value={d?.domain_name}/><Field label="查询日期" value={row.whois_queried}/>
          <Field label="CERNIC 返回状态" value={row.CERNIC_WHOIS_status}/><Field label="数据集参考名称（非登记证明）" value={row.organization_or_record_name}/>
@@ -66,7 +66,7 @@ export default function Detail({row,onClose}:{row:Row|null;onClose:()=>void}) {
      <Block title="原始记录">
        {!d&&!error?<Skeleton className="h-20 w-full"/>:error?<p className="warning">{error}</p>:d?<details className="raw-disclosure"><summary><ShieldCheck size={16}/> 展开已公开的登记原文与联系信息</summary>
        <p className="tiny-note">以下是仓库原有公开返回内容，按纯文本显示。联系字段不用于页面搜索、统计或排名，请勿用于骚扰。</p>
-       <dl className="detail-grid"><Field label="登记联系人（原始字段）" value={d.admin_contact}/><Field label="登记单位地址" value={d.address?.join(' · ')}/><Field label="原始说明" value={d.raw_note}/></dl><pre className="raw-text">{d.raw_text||'原始文本未知'}</pre></details>:null}
+       <dl className="detail-grid"><Field label="登记联系人（原始字段）" value={d.admin_contact}/><Field label="登记单位地址" value={d.address?.join(' · ')}/><Field label="原始说明" value={d.raw_note}/></dl><pre className="raw-text">{d.raw_text||d.raw_note||'原始文本未知'}</pre></details>:null}
      </Block>
      </div>
      <div className="detail-footer"><Button variant="outline" onClick={onClose}>关闭详情</Button></div>
