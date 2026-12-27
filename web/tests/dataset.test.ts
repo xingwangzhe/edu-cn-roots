@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
 import { defaultFilters, derive, dnsStatus, filterRows, registrationYear, searchableText, safeDetailPath, splitSources, validateDataset, validateSeparateEvidence } from '../src/lib/dataset'
 import type { Row } from '../src/lib/dataset'
+import {buildStaticDirectoryIndex,createDirectorySearch,verifiedStaticIndex} from '../src/lib/search'
 const file = new URL('../../data/edu-cn-roots-whois-latest.json', import.meta.url)
 const dataset=validateDataset(JSON.parse(readFileSync(file,'utf8')))
 const base:Row={root_domain:'demo.edu.cn',organization_or_record_name:'示例大学',collected_from:'A; A; B',source_last_observed:'2026-10-01',current_dns_status:'A=NOERROR; AAAA=NOERROR; NS=NOERROR',A_records:'',AAAA_records:'',NS_records:'',CERNIC_WHOIS_status:'registered',CERNET_address_list_association:'',evidence_hostnames:'demo.edu.cn',review_notes:'confidential-test-raw-note',whois_result_type:'cn_status',whois_org_cn:'示例大学',whois_org_en:'',whois_reg_date:'20240229',whois_network_name:'DEMO',whois_admin_contact:'PRIVATE-CONTACT-SENTINEL',whois_ns:'ns.demo.edu.cn',whois_queried:'2026-12-27'}
@@ -32,4 +33,43 @@ test('separate registration evidence remains distinct from canonical metrics',()
   expect(s.count).toBe(s.records.length)
   expect(s.records.every(x=>!dataset.records.some(r=>r.root_domain===x.root_domain))).toBe(true)
   expect(()=>validateSeparateEvidence({...s,count:1,records:[{...s.records[0],root_domain:dataset.records[0].root_domain}]},dataset.records)).toThrow()
+})
+
+describe('Prebuilt metadata search index',()=>{
+  const prepared=buildStaticDirectoryIndex(dataset.records,'snapshot-hash')
+  const search=createDirectorySearch(dataset.records,prepared)
+  test('exact domain wins and full-width text normalizes',()=>{
+    expect(search.search('neu.edu.cn').rows[0].root_domain).toBe('neu.edu.cn')
+    expect(search.search('ｎｅｕ．ｅｄｕ．ｃｎ').rows[0].root_domain).toBe('neu.edu.cn')
+  })
+  test('Chinese partial names and exact multi-keyword query still work',()=>{
+    const s=createDirectorySearch([base])
+    expect(s.search('例大学').rows).toEqual([base])
+    expect(s.search('demo 示例大学').rows).toEqual([base])
+    expect(s.search('demo nonexistent-term').rows).toHaveLength(0)
+  })
+  test('domain typo uses labelled fuzzy fallback, constrained to eligible records',()=>{
+    const s=createDirectorySearch([base],buildStaticDirectoryIndex([base],'one'))
+    const result=s.search('demmo.edu.cn')
+    expect(result.fuzzy).toBe(true);expect(result.rows).toEqual([base])
+    expect(s.search('demmo.edu.cn',[]).rows).toHaveLength(0)
+    expect(s.search('demo.edu.cn').fuzzy).toBe(false)
+  })
+  test('no contact/raw-note indexing, no fuzzy DNS or partial short IDs',()=>{
+    const index=buildStaticDirectoryIndex([base],'one')
+    const serialized=JSON.stringify(index)
+    expect(serialized).not.toContain('PRIVATE-CONTACT-SENTINEL')
+    expect(serialized).not.toContain('confidential-test-raw-note')
+    const s=createDirectorySearch([base],index)
+    expect(s.search('PRIVATE-CONTACT-SENTINEL').rows).toHaveLength(0)
+    expect(s.search('ns.demmo.edu.cn').rows).toHaveLength(0)
+  })
+  test('stale snapshot is rejected, serialized index and runtime index agree',()=>{
+    expect(verifiedStaticIndex(prepared,dataset.count,'other-hash')).toBeNull()
+    expect(verifiedStaticIndex(prepared,dataset.count,'snapshot-hash')).toBe(prepared)
+    const runtime=createDirectorySearch(dataset.records)
+    for(const q of ['neu.edu.cn','neuu.edu.cn','东北大学','2026-12-27','dns ns']) {
+      expect(search.search(q).rows.map(r=>r.root_domain)).toEqual(runtime.search(q).rows.map(r=>r.root_domain))
+    }
+  })
 })

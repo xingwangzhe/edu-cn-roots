@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir, readdir, copyFile, rename, rm } from 'node:
 import { createHash } from 'node:crypto'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import {buildStaticDirectoryIndex} from '../src/lib/search'
 const here = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const source = resolve(here, '../data')
 const target = resolve(here, 'public/data')
@@ -52,7 +53,9 @@ try {
   }
   await writeFile(resolve(temp,evidenceName),evidenceBytes)
   await copyFile(resolve(source,'edu-cn-roots-whois-latest.csv'),resolve(temp,'edu-cn-roots-whois-latest.csv'))
-  await writeFile(resolve(temp,'snapshot.json'),JSON.stringify({schema_version:latest.schema_version,count:latest.count,updated:latest.updated,source:latest.source,separate_registration_evidence_count:separate.size,sha256:createHash('sha256').update(latestBytes).digest('hex')},null,2)+'\n')
+  const sha256=createHash('sha256').update(latestBytes).digest('hex')
+  await writeFile(resolve(temp,'snapshot.json'),JSON.stringify({schema_version:latest.schema_version,count:latest.count,updated:latest.updated,source:latest.source,separate_registration_evidence_count:separate.size,sha256},null,2)+'\n')
+  await writeFile(resolve(temp,'directory-search-index.json'),JSON.stringify(buildStaticDirectoryIndex(latest.records,sha256)))
   await rm(target,{recursive:true,force:true})
   await rename(temp,target)
   console.log('Read-only published snapshot copied:',all.size,'records; updated',latest.updated)

@@ -35,7 +35,7 @@ function Horizontal({title,subtitle,data}:{title:string;subtitle:string;data:Sli
           <ChartTooltip cursor={{fill:'var(--muted)'}} content={<ChartTooltipContent/>}/>
         </BarChart>
       </ChartContainer>:<div className="empty-chart">尚无已记录的数据</div>}
-      <div className="chart-legend horizontal-legend">{data.slice(0,6).map(d=><div key={d.label} className="legend-line"><span className="legend-label" title={d.label}><i style={{background:d.fill}}/><span className="truncate">{d.label}</span></span><strong>{formatNumber(d.value)}</strong></div>)}</div>
+      <div className="chart-legend horizontal-legend">{data.map(d=><div key={d.label} className="legend-line"><span className="legend-label" title={d.label}><i style={{background:d.fill}}/><span className="truncate">{d.label}</span></span><strong>{formatNumber(d.value)}</strong></div>)}</div>
     </CardContent>
   </Card>
 }

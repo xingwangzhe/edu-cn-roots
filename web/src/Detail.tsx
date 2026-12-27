@@ -35,12 +35,13 @@ export default function Detail({row,onClose}:{row:Row|null;onClose:()=>void}) {
  const reg=WHOIS[status(row)],dns=DNS[dnsStatus(row)]
  const urls=safeURLs(row.collected_from||'')
  return <Dialog open={!!row} onOpenChange={x=>{if(!x)onClose()}}>
-   <DialogContent className="detail-dialog sm:max-w-3xl max-h-[90dvh] overflow-y-auto" aria-describedby="detail-desc">
-     <DialogHeader>
+   <DialogContent className="detail-dialog sm:max-w-3xl" aria-describedby="detail-desc">
+     <DialogHeader className="detail-header">
        <Badge variant="outline" className="w-fit">{reg.label}</Badge>
        <DialogTitle className="font-mono text-xl break-all">{row.root_domain}</DialogTitle>
        <DialogDescription id="detail-desc">CERNIC 登记查询日期 {displayDate(row.whois_queried)} · DNS 证据分开记录</DialogDescription>
      </DialogHeader>
+     <div className="detail-scroll" role="region" aria-label="登记详情内容（可滚动）" tabIndex={0}>
      <div className="detail-actions">
        <a className="external-button" href={'https://www.nic.edu.cn/cgi-bin/reg/otherobj?query='+encodeURIComponent(row.root_domain)} target="_blank" rel="noopener noreferrer"><ArrowUpRight size={15}/> CERNIC 查询原站</a>
        <a className="external-button" href={base+safeDetailPath(row.root_domain)} target="_blank" rel="noopener noreferrer"><FileText size={15}/> 本条 JSON</a>
@@ -67,7 +68,8 @@ export default function Detail({row,onClose}:{row:Row|null;onClose:()=>void}) {
        <p className="tiny-note">以下是仓库原有公开返回内容，按纯文本显示。联系字段不用于页面搜索、统计或排名，请勿用于骚扰。</p>
        <dl className="detail-grid"><Field label="登记联系人（原始字段）" value={d.admin_contact}/><Field label="登记单位地址" value={d.address?.join(' · ')}/><Field label="原始说明" value={d.raw_note}/></dl><pre className="raw-text">{d.raw_text||'原始文本未知'}</pre></details>:null}
      </Block>
-     <Button variant="outline" onClick={onClose}>关闭详情</Button>
+     </div>
+     <div className="detail-footer"><Button variant="outline" onClick={onClose}>关闭详情</Button></div>
    </DialogContent>
  </Dialog>
 }

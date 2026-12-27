@@ -1,5 +1,5 @@
-import { useEffect,useMemo,useState,useDeferredValue,lazy,Suspense,useLayoutEffect } from 'react'
-import { ArrowUpRight, ChevronLeft, ChevronRight, Database, Download, Globe2, Search, ShieldCheck, CalendarDays, Network, CircleAlert, SlidersHorizontal, MapPin, ChartNoAxesCombined, RefreshCw, Moon, Sun, Monitor } from 'lucide-react'
+import { useEffect,useMemo,useState,useDeferredValue,lazy,Suspense,useLayoutEffect,useRef } from 'react'
+import { ArrowUpRight, ChevronLeft, ChevronRight, Database, Download, Globe2, Search, ShieldCheck, CalendarDays, Network, CircleAlert, SlidersHorizontal, MapPin, ChartNoAxesCombined, RefreshCw, Moon, Sun, Monitor, X } from 'lucide-react'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -9,6 +9,8 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select'
 import { WHOIS,DNS,status,dnsStatus,derive,registrationYear,filterRows,defaultFilters,org,compactSource,formatNumber,validateDataset,validateSeparateEvidence } from '@/lib/dataset'
 import type { Dataset,Filters,Row,RegistrationEvidence } from '@/lib/dataset'
+import {createDirectorySearch,verifiedStaticIndex} from '@/lib/search'
+import type {StaticDirectoryIndex} from '@/lib/search'
 const Charts=lazy(()=>import('./Charts'))
 const Detail=lazy(()=>import('./Detail'))
 import './App.css'
@@ -20,14 +22,23 @@ type Option={value:string;label:string}
 function SelectField({label,value,options,onChange}:{label:string;value:string;options:Option[];onChange:(v:string)=>void}){
  return <label className="filter-field"><span>{label}</span><select aria-label={label} className="filter-select" value={value} onChange={e=>onChange(e.target.value)}>{options.map(x=><option value={x.value} key={x.value}>{x.label}</option>)}</select></label>
 }
+function SearchHighlight({text,query}:{text:string;query:string}){
+ const terms=query.trim().split(/\s+/).filter(Boolean).slice(0,12)
+ if(!terms.length)return <>{text}</>
+ const escaped=terms.map(v=>v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')
+ const matcher=new RegExp('('+escaped+')','giu')
+ return <>{text.split(matcher).map((part,i)=>i%2?<mark className="search-match" key={i}>{part}</mark>:part)}</>
+}
 function StatusBadge({item}:{item:{label:string;color:string}}){return <Badge variant="outline" className="state-badge">{item.label}</Badge>}
 function Metric({label,value,subtitle,icon:Icon}:{label:string;value:number;subtitle:string;icon:typeof Database}){
  return <Card className="metric-card"><CardContent className="metric-content"><div className="metric-top"><span>{label}</span><span className="metric-icon"><Icon size={20}/></span></div><b>{formatNumber(value)}</b><p>{subtitle}</p></CardContent></Card>
 }
 function App() {
  const [dataset,setDataset]=useState<Dataset|null>(null),[evidence,setEvidence]=useState<RegistrationEvidence|null>(null),[error,setError]=useState(''),[reload,setReload]=useState(0)
- const [filters,setFilters]=useState<Filters>(defaultFilters),[page,setPage]=useState(1),[pageSize,setPageSize]=useState(20),[sort,setSort]=useState('domain'),[detail,setDetail]=useState<Row|null>(null)
+ const [filters,setFilters]=useState<Filters>(defaultFilters),[page,setPage]=useState(1),[pageSize,setPageSize]=useState(20),[sort,setSort]=useState('relevance'),[detail,setDetail]=useState<Row|null>(null)
  const [advanced,setAdvanced]=useState(false)
+ const [jump,setJump]=useState('1')
+ const [staticSearch,setStaticSearch]=useState<StaticDirectoryIndex|null>(null)
  const [theme,setTheme]=useState<ThemeMode>(()=>{const saved=localStorage.getItem(THEME_KEY);return saved==='light'||saved==='dark'?saved:'system'})
  useLayoutEffect(()=>{
    const media=window.matchMedia('(prefers-color-scheme: dark)')
@@ -37,26 +48,52 @@ function App() {
    return()=>media.removeEventListener('change',apply)
  },[theme])
  const deferredQuery=useDeferredValue(filters.query)
+ const queryInput=useRef<HTMLInputElement>(null)
+ const resultsRegion=useRef<HTMLDivElement>(null)
+ useEffect(()=>{
+   const onKey=(event:KeyboardEvent)=>{
+     const target=event.target as HTMLElement|null
+     if(event.isComposing||target?.closest('input,textarea,select,[contenteditable], [role=dialog]'))return
+     if((event.key.toLowerCase()==='k'&&(event.ctrlKey||event.metaKey))||event.key==='/'){event.preventDefault();queryInput.current?.focus();queryInput.current?.scrollIntoView({block:'center',behavior:'instant'})}
+   }; window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)
+ },[])
  useEffect(()=>{
    const ctl=new AbortController()
-   const get=(file:string)=>fetch(base+'data/'+file,{signal:ctl.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('无法读取数据快照 ('+r.status+')');return r.json()})
-   Promise.all([get('edu-cn-roots-whois-latest.json'),get('cernic-registration-evidence-latest.json')]).then(([raw,appendix])=>{const data=validateDataset(raw);setEvidence(validateSeparateEvidence(appendix,data.records));setDataset(data);setError('')}).catch(e=>{if(e.name!=='AbortError')setError(e.message||'数据载入失败')})
+   const get=(file:string)=>fetch(base+'data/'+file,{signal:ctl.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('无法读取数据快照 ('+r.status+')');return r})
+   const indexPromise=get('directory-search-index.json').then(r=>r.json()).catch(()=>null)
+   Promise.all([get('edu-cn-roots-whois-latest.json').then(r=>r.arrayBuffer()),get('cernic-registration-evidence-latest.json').then(r=>r.json())]).then(async ([bytes,appendix])=>{
+     const data=validateDataset(JSON.parse(new TextDecoder().decode(bytes)))
+     if(ctl.signal.aborted)return
+     setEvidence(validateSeparateEvidence(appendix,data.records));setStaticSearch(null);setDataset(data);setError('')
+     // Fetch the prebuilt fuzzy index in parallel without delaying the exact
+     // directory or charts. Reject mismatched snapshots after rolling deployments.
+     const raw=await indexPromise
+     if(ctl.signal.aborted||!raw||!crypto.subtle)return
+     try{const digest=await crypto.subtle.digest('SHA-256',bytes);if(!ctl.signal.aborted)setStaticSearch(verifiedStaticIndex(raw,data.count,Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')))}catch{/* Exact search remains available. */}
+   }).catch(e=>{if(e.name!=='AbortError')setError(e.message||'数据载入失败')})
    return()=>ctl.abort()
  },[reload])
  const rows=useMemo(()=>dataset?.records||[],[dataset])
  const stats=useMemo(()=>derive(rows),[rows])
+ const searchIndex=useMemo(()=>createDirectorySearch(rows,staticSearch),[rows,staticSearch])
+ const facetRows=useMemo(()=>filterRows(rows,{...filters,query:''}),[rows,filters.whois,filters.dns,filters.year,filters.source,filters.queryDate,filters.orgKind,filters.ns])
+ const searchResult=useMemo(()=>searchIndex.search(deferredQuery,facetRows),[searchIndex,deferredQuery,facetRows])
  const filtered=useMemo(()=>{
-   const found=filterRows(rows,{...filters,query:deferredQuery})
-   return found.sort((a,b)=>sort==='newest'?(b.whois_queried||'').localeCompare(a.whois_queried||'')||a.root_domain.localeCompare(b.root_domain):sort==='registration'?(b.whois_reg_date||'').localeCompare(a.whois_reg_date||'')||a.root_domain.localeCompare(b.root_domain):sort==='organization'?org(a).localeCompare(org(b),'zh-CN')||a.root_domain.localeCompare(b.root_domain):a.root_domain.localeCompare(b.root_domain))
- },[rows,filters,deferredQuery,sort])
+   const found=searchResult.rows
+   if(sort==='relevance'&&deferredQuery.trim())return found
+   return [...found].sort((a,b)=>sort==='newest'?(b.whois_queried||'').localeCompare(a.whois_queried||'')||a.root_domain.localeCompare(b.root_domain):sort==='registration'?(b.whois_reg_date||'').localeCompare(a.whois_reg_date||'')||a.root_domain.localeCompare(b.root_domain):sort==='organization'?org(a).localeCompare(org(b),'zh-CN')||a.root_domain.localeCompare(b.root_domain):a.root_domain.localeCompare(b.root_domain))
+ },[searchResult,deferredQuery,sort])
  const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),cur=Math.min(page,pages),shown=filtered.slice((cur-1)*pageSize,cur*pageSize)
+ useEffect(()=>{const container=resultsRegion.current?.querySelector('[data-slot="table-container"]');if(container)container.scrollTop=0},[cur,deferredQuery,pageSize,sort])
+ function navigatePage(next:number){setPage(Math.max(1,Math.min(pages,next)));if(window.matchMedia('(max-width:760px)').matches)resultsRegion.current?.scrollIntoView({block:'start',behavior:'instant'})}
+ useEffect(()=>setJump(String(cur)),[cur])
  const activeFilters=Object.entries(filters).filter(([k,v])=>k==='query'?v.trim()!=='' : v!=='all').length
  const registered=stats.registered
  const positive=stats.dns.get('positive')||0
  const knownDates=rows.filter(r=>registrationYear(r)).length
  const pct=(n:number)=>rows.length?(100*n/rows.length).toFixed(1)+'%':'0%'
  function update<K extends keyof Filters>(k:K,v:Filters[K]){setFilters(f=>({...f,[k]:v}));setPage(1)}
- function reset(){setFilters(defaultFilters);setPage(1)}
+ function reset(){setFilters(defaultFilters);setPage(1);setSort('relevance')}
  const opts=(map:Map<string,number>,label='全部')=>[{value:'all',label},...[...map.entries()].sort((a,b)=>b[1]-a[1]).map(([value,n])=>({value,label:value+'（'+n+'）'}))]
  const sourceOpts=[{value:'all',label:'全部来源'},...[...stats.sources].sort((a,b)=>b[1]-a[1]).map(([value,n])=>({value,label:compactSource(value)+'（'+n+'）'}))]
  return <div className="app-shell">
@@ -90,15 +127,15 @@ function App() {
  <div className="section-heading"><div><div className="section-kicker">ANALYTICS</div><h2>全量快照统计</h2><p>以实际 {formatNumber(rows.length)} 条查询记录计算，按登记字段与 DNS 观测证据分别统计。</p></div><Badge variant="outline" className="section-tag">Schema {dataset.schema_version}</Badge></div>
  <Suspense fallback={<div className="loading-grid"><Skeleton className="h-52 w-full"/><Skeleton className="h-52 w-full"/></div>}><Charts rows={rows}/></Suspense>
  <section className="directory" id="directory">
-  <div className="section-heading"><div><div className="section-kicker">DIRECTORY</div><h2>根域名检索</h2><p>按域名、机构、网络名、发现来源、DNS 字段或日期搜索。联系信息不加入检索索引。</p></div><Badge variant="outline" className="section-tag">共 {formatNumber(rows.length)} 条</Badge></div>
+  <div className="section-heading"><div><div className="section-kicker">DIRECTORY</div><h2>根域名检索</h2><p>按域名、机构、网络名、发现来源、DNS 字段或日期精确检索；无精确结果时支持相似名称建议。联系信息不加入索引。</p></div><Badge variant="outline" className="section-tag">共 {formatNumber(rows.length)} 条</Badge></div>
   <Card className="dashboard-card directory-card">
    <CardHeader className="directory-header"><CardTitle>域名目录</CardTitle><CardDescription>点击根域名查看已公开的登记原文及独立 DNS 证据。</CardDescription></CardHeader>
    <CardContent>
-    <div className="search-line"><div className="search-input"><Search size={19}/><Input aria-label="搜索域名或机构" placeholder="输入域名、机构名、网络名、NS、来源…" value={filters.query} onChange={e=>update('query',e.target.value)} className="search-box"/></div><Button variant={advanced?'default':'outline'} onClick={()=>setAdvanced(!advanced)}><SlidersHorizontal size={17}/> 更多筛选</Button><Button variant="ghost" onClick={reset} disabled={!activeFilters}>清除 {activeFilters?activeFilters:''}</Button></div>
+    <div className="search-line"><div className="search-input"><Search size={19}/><Input ref={queryInput} type="search" aria-label="搜索域名或机构" placeholder="输入域名、机构、网络名、NS、来源…" value={filters.query} onChange={e=>update('query',e.target.value)} className="search-box"/>{filters.query?<button className="search-clear" aria-label="清空关键词" onClick={()=>{update('query','');queryInput.current?.focus()}}><X size={16}/></button>:<kbd className="search-shortcut" aria-hidden="true">/</kbd>}</div><Button variant={advanced?'default':'outline'} onClick={()=>setAdvanced(!advanced)}><SlidersHorizontal size={17}/> 更多筛选</Button><Button variant="ghost" onClick={reset} disabled={!activeFilters}>清除 {activeFilters?activeFilters:''}</Button></div>
     <div className="filters-basic">
      <SelectField label="登记结果" value={filters.whois} onChange={v=>update('whois',v as Filters['whois'])} options={[{value:'all',label:'全部登记结果'},...Object.entries(WHOIS).map(([value,v])=>({value,label:v.label}))]}/>
      <SelectField label="DNS 状态" value={filters.dns} onChange={v=>update('dns',v as Filters['dns'])} options={[{value:'all',label:'全部 DNS 状态'},...Object.entries(DNS).map(([value,v])=>({value,label:v.label}))]}/>
-     <SelectField label="排序" value={sort} onChange={v=>{setSort(v);setPage(1)}} options={[{value:'domain',label:'域名 A–Z'},{value:'newest',label:'查询日期（新到旧）'},{value:'registration',label:'注册日期（新到旧）'},{value:'organization',label:'机构名称'}]}/>
+     <SelectField label="排序" value={sort} onChange={v=>{setSort(v);setPage(1)}} options={[{value:'relevance',label:'相关度（无关键词时 A–Z）'},{value:'domain',label:'域名 A–Z'},{value:'newest',label:'查询日期（新到旧）'},{value:'registration',label:'注册日期（新到旧）'},{value:'organization',label:'机构名称'}]}/>
     </div>
     {advanced&&<div className="advanced-filters">
      <SelectField label="注册年份" value={filters.year} onChange={v=>update('year',v)} options={[{value:'all',label:'全部年份'},{value:'unknown',label:'未知'},...[...stats.years.keys()].filter(Boolean).sort().map(value=>({value,label:value}))]}/>
@@ -107,21 +144,23 @@ function App() {
      <SelectField label="机构名称类型" value={filters.orgKind} onChange={v=>update('orgKind',v)} options={opts(stats.organizations,'全部机构类型')}/>
      <SelectField label="登记 NS" value={filters.ns} onChange={v=>update('ns',v)} options={[{value:'all',label:'全部 NS 状态'},{value:'present',label:'有登记 NS'},{value:'missing',label:'未返回登记 NS'}]}/>
     </div>}
-    <div className="results-meta" aria-live="polite"><span><b>{formatNumber(filtered.length)}</b> 条匹配{activeFilters>0?' · 已应用 '+activeFilters+' 项筛选':''}</span><label>每页 <select className="filter-select compact-select" value={pageSize} aria-label="每页行数" onChange={e=>{setPageSize(Number(e.target.value));setPage(1)}}>{[20,50,100].map(n=><option key={n}>{n}</option>)}</select></label></div>
+    <div className="results-meta" aria-live="polite"><span><b>{formatNumber(filtered.length)}</b> 条{searchResult.fuzzy?'相似结果（无精确匹配）':'匹配'}{activeFilters>0?' · 已应用 '+activeFilters+' 项筛选':''}</span><label>每页 <select className="filter-select compact-select" value={pageSize} aria-label="每页行数" onChange={e=>{setPageSize(Number(e.target.value));setPage(1)}}>{[20,50,100].map(n=><option key={n}>{n}</option>)}</select></label></div>
+    <div ref={resultsRegion} className="directory-results" aria-busy={filters.query!==deferredQuery}>
     {shown.length?<>
-      <div className="desktop-table"><Table><TableHeader><TableRow><TableHead>根域名</TableHead><TableHead>机构／名称</TableHead><TableHead>WHOIS 结果</TableHead><TableHead>DNS 证据</TableHead><TableHead>查询日期</TableHead><TableHead>详情</TableHead></TableRow></TableHeader>
+      <div className="desktop-table"><Table containerProps={{tabIndex:0,role:'region','aria-label':'域名结果表（可滚动）'}}><TableHeader><TableRow><TableHead>根域名</TableHead><TableHead>机构／名称</TableHead><TableHead>WHOIS 结果</TableHead><TableHead>DNS 证据</TableHead><TableHead>查询日期</TableHead><TableHead>详情</TableHead></TableRow></TableHeader>
       <TableBody>{shown.map(row=><TableRow key={row.root_domain}>
-       <TableCell><button className="domain-button" onClick={()=>setDetail(row)}>{row.root_domain}</button></TableCell>
-       <TableCell className="org-cell" title={org(row)}>{org(row)}</TableCell>
+       <TableCell><button className="domain-button" onClick={()=>setDetail(row)}><SearchHighlight text={row.root_domain} query={searchResult.fuzzy?'':deferredQuery}/></button></TableCell>
+       <TableCell className="org-cell" title={org(row)}><SearchHighlight text={org(row)} query={searchResult.fuzzy?'':deferredQuery}/></TableCell>
        <TableCell><StatusBadge item={WHOIS[status(row)]}/></TableCell><TableCell><StatusBadge item={DNS[dnsStatus(row)]}/></TableCell>
        <TableCell className="date-cell">{row.whois_queried||'未知'}</TableCell>
        <TableCell><Button variant="ghost" size="sm" onClick={()=>setDetail(row)} aria-label={'查看 '+row.root_domain}>查看 <ArrowUpRight size={14}/></Button></TableCell>
       </TableRow>)}</TableBody></Table></div>
       <div className="mobile-list">{shown.map(row=><button key={row.root_domain} className="mobile-row" onClick={()=>setDetail(row)}>
-        <div className="mobile-row-heading"><strong>{row.root_domain}</strong><ArrowUpRight size={17}/></div><div className="mobile-org"><MapPin size={14}/>{org(row)}</div><div className="mobile-row-bottom"><StatusBadge item={WHOIS[status(row)]}/><StatusBadge item={DNS[dnsStatus(row)]}/><time>{row.whois_queried}</time></div>
+        <div className="mobile-row-heading"><strong><SearchHighlight text={row.root_domain} query={searchResult.fuzzy?'':deferredQuery}/></strong><ArrowUpRight size={17}/></div><div className="mobile-org"><MapPin size={14}/><span><SearchHighlight text={org(row)} query={searchResult.fuzzy?'':deferredQuery}/></span></div><div className="mobile-row-bottom"><StatusBadge item={WHOIS[status(row)]}/><StatusBadge item={DNS[dnsStatus(row)]}/><time>{row.whois_queried}</time></div>
        </button>)}</div>
     </>:<div className="empty-results"><Search size={32}/><strong>没有匹配的域名</strong><p>尝试替换关键词或清除筛选条件。</p><Button variant="outline" onClick={reset}>清除筛选</Button></div>}
-    <div className="pagination"><span>第 {cur} / {pages} 页 · {shown.length?((cur-1)*pageSize+1)+'–'+((cur-1)*pageSize+shown.length):'0'} 条</span><div><Button variant="outline" size="sm" disabled={cur<=1} onClick={()=>setPage(cur-1)}><ChevronLeft size={16}/> 上一页</Button><Button variant="outline" size="sm" disabled={cur>=pages} onClick={()=>setPage(cur+1)}>下一页 <ChevronRight size={16}/></Button></div></div>
+    </div>
+    <div className="pagination"><span>第 {cur} / {pages} 页 · {shown.length?((cur-1)*pageSize+1)+'–'+((cur-1)*pageSize+shown.length):'0'} 条</span><div><Button variant="outline" size="sm" disabled={cur<=1} onClick={()=>navigatePage(cur-1)}><ChevronLeft size={16}/> 上一页</Button><Button variant="outline" size="sm" disabled={cur>=pages} onClick={()=>navigatePage(cur+1)}>下一页 <ChevronRight size={16}/></Button><form className="page-jump" onSubmit={e=>{e.preventDefault();const n=Number(jump);if(Number.isSafeInteger(n))navigatePage(n)}}><Input type="number" min={1} max={pages} step={1} value={jump} onChange={e=>setJump(e.target.value)} aria-label="跳转页码" className="page-jump-input"/><Button variant="outline" size="sm" type="submit" disabled={!jump||Number(jump)<1||Number(jump)>pages}>跳转</Button></form></div></div>
    </CardContent>
   </Card>
  </section>
