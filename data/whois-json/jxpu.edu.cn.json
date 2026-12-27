@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jxpu.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangxi Polytechnic University",
+  "org_cn": null,
+  "domain_name": "JXPU.EDU.CN",
+  "network_name": "JJVTC-CN",
+  "admin_contact": "Jitao Dou (JD2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jxpu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jxpu.edu.cn  ?\n\n\n\n\nJiangxi Polytechnic University \n   Jiujiang, JX 332007\n   China\n\n   Domain Name: JXPU.EDU.CN\n\n   Network Name:   JJVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Jitao Dou  (JD2-CER) \n\n   Domain Servers in listed order:\n\n   ns1.jxpu.edu.cn     \t222.204.124.233\t2001:250:6C1F::0233\n   ns2.jxpu.edu.cn     \t222.204.124.234\t2001:250:6C1F::0234\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jxpu.edu.cn",
+  "address": [
+    "Jiujiang, JX 332007",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.jxpu.edu.cn",
+      "ip": "222.204.124.233",
+      "ipv6": "2001:250:6C1F::0233"
+    },
+    {
+      "host": "ns2.jxpu.edu.cn",
+      "ip": "222.204.124.234",
+      "ipv6": "2001:250:6C1F::0234"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangxi Polytechnic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:55+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.jxpu.edu.cn; ns2.jxpu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jxpu.edu.cn; www.jxpu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 214157 | laosheng / public hyperlink fact only / 1636; DNS resolver receipt: 2026-12-27T14:45:55+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

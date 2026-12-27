@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "yzerc.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "扬州环境资源职业技术学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20060531",
+  "raw_note": "域名 yzerc.edu.cn  已于20060531 在CERNIC注册 [扬州环境资源职业技术学院]",
+  "raw_text": "\nWhois Results for yzerc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois yzerc.edu.cn  ?\n\n\n\n域名 yzerc.edu.cn  已于20060531 在CERNIC注册 [扬州环境资源职业技术学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=yzerc.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "扬州环境资源职业技术学院",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:53:20+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "yzerc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 128554; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191677; DNS resolver receipt: 2026-12-27T14:53:20+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

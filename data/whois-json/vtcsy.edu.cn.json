@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "vtcsy.edu.cn",
+  "type": "full_record",
+  "org_en": "ShenYang Polytechnic College",
+  "org_cn": null,
+  "domain_name": "VTCSY.EDU.CN",
+  "network_name": "SPC-CN",
+  "admin_contact": "Weihao Yu (WY11-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for vtcsy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois vtcsy.edu.cn  ?\n\n\n\n\nShenYang Polytechnic College \n   Shenyang, LN 110034\n   China\n\n   Domain Name: VTCSY.EDU.CN\n\n   Network Name:   SPC-CN\n\n   Administrative Contact, Technical Contact:\n      Weihao Yu  (WY11-CER) \n\n   Domain Servers in listed order:\n\n   dns1.vtcsy.edu.cn   \t125.222.48.12\t2001:DA8:9008:2020::12\n   dns2.vtcsy.edu.cn   \t125.222.48.13\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=vtcsy.edu.cn",
+  "address": [
+    "Shenyang, LN 110034",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.vtcsy.edu.cn",
+      "ip": "125.222.48.12",
+      "ipv6": "2001:DA8:9008:2020::12"
+    },
+    {
+      "host": "dns2.vtcsy.edu.cn",
+      "ip": "125.222.48.13"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "ShenYang Polytechnic College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.vtcsy.edu.cn; dns2.vtcsy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "vtcsy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 452823; DNS resolver receipt: 2026-12-27T14:51:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cdqg.edu.cn",
+  "type": "full_record",
+  "org_en": "Chengdu Qinggong Polytechnic University",
+  "org_cn": null,
+  "domain_name": "CDQG.EDU.CN",
+  "network_name": "SCCDTC-CN",
+  "admin_contact": "Shi Liang (SL97-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cdqg.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cdqg.edu.cn  ?\n\n\n\n\nChengdu Qinggong Polytechnic University \n   Chengdu, SC 611731\n   China\n\n   Domain Name: CDQG.EDU.CN\n\n   Network Name:   SCCDTC-CN\n\n   Administrative Contact, Technical Contact:\n      Shi Liang  (SL97-CER) \n\n   Domain Servers in listed order:\n\n   dns.cdqg.edu.cn     \t211.83.88.241\t2001:250:2025:225::225\n   bakdns.cdqg.edu.cn  \t222.209.223.54\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cdqg.edu.cn",
+  "address": [
+    "Chengdu, SC 611731",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.cdqg.edu.cn",
+      "ip": "211.83.88.241",
+      "ipv6": "2001:250:2025:225::225"
+    },
+    {
+      "host": "bakdns.cdqg.edu.cn",
+      "ip": "222.209.223.54"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chengdu Qinggong Polytechnic University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:29+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.cdqg.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cdqg.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 128521; domains | Majestic Million / CC BY 3.0 Unported / GlobalRank 507331 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188305; DNS resolver receipt: 2026-12-27T14:52:29+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

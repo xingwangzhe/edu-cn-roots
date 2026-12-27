@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cngi.edu.cn",
+  "type": "full_record",
+  "org_en": "CERNET Corporation",
+  "org_cn": null,
+  "domain_name": "CNGI.EDU.CN",
+  "network_name": "TNTS-CN",
+  "admin_contact": "Youjun Huang (YH61-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cngi.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cngi.edu.cn  ?\n\n\n\n\nCERNET Corporation \n   Beijing, BJ 100084\n   China\n\n   Domain Name: CNGI.EDU.CN\n\n   Network Name:   TNTS-CN\n\n   Administrative Contact, Technical Contact:\n      Youjun Huang  (YH61-CER) \n\n   Domain Servers in listed order:\n\n   dns.cngi.edu.cn     \t202.205.7.160\t2001:DA8:20D:21::160\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cngi.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.cngi.edu.cn",
+      "ip": "202.205.7.160",
+      "ipv6": "2001:DA8:20D:21::160"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "CERNET Corporation",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:54:17+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.cngi.edu.cn; dns1.cngi.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cngi.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188413; DNS resolver receipt: 2026-12-27T14:54:17+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

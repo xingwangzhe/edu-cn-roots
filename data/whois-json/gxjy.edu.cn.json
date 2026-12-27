@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gxjy.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangxi Education Technology and Information Center",
+  "org_cn": null,
+  "domain_name": "GXJY.EDU.CN",
+  "network_name": "CETGZAR-CN",
+  "admin_contact": "Zhanhong Liang (ZL150-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gxjy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gxjy.edu.cn  ?\n\n\n\n\nGuangxi Education Technology and Information Center \n   Nanning, GX 530021\n   China\n\n   Domain Name: GXJY.EDU.CN\n\n   Network Name:   CETGZAR-CN\n\n   Administrative Contact, Technical Contact:\n      Zhanhong Liang  (ZL150-CER) \n\n   Domain Servers in listed order:\n\n   NS1.GXEDUYUN.EDU.CN \t210.36.1.1\t2001:250:341E:A002::88\n   NS2.GXEDUYUN.EDU.CN \t210.36.2.1\t2001:250:341E:A002::66\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gxjy.edu.cn",
+  "address": [
+    "Nanning, GX 530021",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.GXEDUYUN.EDU.CN",
+      "ip": "210.36.1.1",
+      "ipv6": "2001:250:341E:A002::88"
+    },
+    {
+      "host": "NS2.GXEDUYUN.EDU.CN",
+      "ip": "210.36.2.1",
+      "ipv6": "2001:250:341E:A002::66"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangxi Education Technology and Information Center",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:55:09+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gxeduyun.edu.cn; ns2.gxeduyun.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gxjy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188978; DNS resolver receipt: 2026-12-27T14:55:09+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

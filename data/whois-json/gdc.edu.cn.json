@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gdc.edu.cn",
+  "type": "full_record",
+  "org_en": "Gandong University",
+  "org_cn": null,
+  "domain_name": "GDC.EDU.CN",
+  "network_name": "ECTYC-CN",
+  "admin_contact": "Deqing Bu (DB4-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gdc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gdc.edu.cn  ?\n\n\n\n\nGandong University \n   Fuzhou, JX 344000\n   China\n\n   Domain Name: GDC.EDU.CN\n\n   Network Name:   ECTYC-CN\n\n   Administrative Contact, Technical Contact:\n      Deqing Bu  (DB4-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gdc.edu.cn      \t42.247.31.248\t2001:250:6C30:1111::6\n   ns2.gdc.edu.cn      \t59.53.98.131\t2001:250:6C30:1111::7\n   ns3.gdc.edu.cn      \t39.166.164.67\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gdc.edu.cn",
+  "address": [
+    "Fuzhou, JX 344000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gdc.edu.cn",
+      "ip": "42.247.31.248",
+      "ipv6": "2001:250:6C30:1111::6"
+    },
+    {
+      "host": "ns2.gdc.edu.cn",
+      "ip": "59.53.98.131",
+      "ipv6": "2001:250:6C30:1111::7"
+    },
+    {
+      "host": "ns3.gdc.edu.cn",
+      "ip": "39.166.164.67"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gandong University",
+    "collected_from": "dami https://github.com/damitheswitch/china-universities-dataset/blob/8c4401c9415f1d996dade888729bca27879915d7/data/universities.json; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026; 2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:42:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gdc.edu.cn; ns2.gdc.edu.cn; ns3.gdc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gdc.edu.cn; www.gdc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 152556 | lcandy2 / MIT / 江西 | dami / MIT / 508 | laosheng / public hyperlink fact only / 1649; DNS resolver receipt: 2026-12-27T14:42:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

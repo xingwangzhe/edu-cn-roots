@@ -8,22 +8,24 @@
   "admin_contact": "Mu Rong (MR2-CER)",
   "nameservers": [
     {
-      "host": "ns1.xust.edu.cn",
-      "ip": "202.200.48.6"
-    },
-    {
-      "host": "ns3.xust.edu.cn",
-      "ip": "61.150.69.6"
-    },
-    {
       "host": "dns1.xust.edu.cn",
-      "ip": "59.75.56.84",
-      "ipv6": "2001:250:100d:a::abcd"
+      "ip": "202.200.48.6",
+      "ipv6": "2001:DA8:4019:1110::AAAA"
     },
     {
       "host": "dns2.xust.edu.cn",
-      "ip": "59.75.56.85",
-      "ipv6": "2001:250:100d:a::abce"
+      "ip": "202.200.48.14",
+      "ipv6": "2001:DA8:4019:1110::BBBB"
+    },
+    {
+      "host": "dns3.xust.edu.cn",
+      "ip": "117.34.70.232",
+      "ipv6": "240E:0954:2000:0400::4"
+    },
+    {
+      "host": "dns4.xust.edu.cn",
+      "ip": "117.34.70.233",
+      "ipv6": "240E:0954:2000:0400::5"
     }
   ],
   "address": [
@@ -32,7 +34,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xust.edu.cn",
   "metadata": {
     "organization_or_record_name": "Xi'an University Of Science And Technology",
@@ -42,11 +44,11 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "dns2.xust.edu.cn; ns1.xust.edu.cn; ns3.xust.edu.cn; dns1.xust.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.xust.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
-  "raw_text": "\nWhois Results for xust.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xust.edu.cn  ?\n\n\n\n\nXi'an University Of Science And Technology \n   Xi'an, SN 710054\n   China\n\n   Domain Name: XUST.EDU.CN\n\n   Network Name:   XASTU-CN\n\n   Administrative Contact, Technical Contact:\n      Mu Rong  (MR2-CER) \n\n   Domain Servers in listed order:\n\n   ns1.xust.edu.cn     \t202.200.48.6\n   ns3.xust.edu.cn     \t61.150.69.6\n   dns1.xust.edu.cn    \t59.75.56.84\t2001:250:100d:a::abcd\n   dns2.xust.edu.cn    \t59.75.56.85\t2001:250:100d:a::abce\n\n\n\n\n\n\n"
+  "raw_text": "\nWhois Results for xust.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xust.edu.cn  ?\n\n\n\n\nXi'an University Of Science And Technology \n   Xi'an, SN 710054\n   China\n\n   Domain Name: XUST.EDU.CN\n\n   Network Name:   XASTU-CN\n\n   Administrative Contact, Technical Contact:\n      Mu Rong  (MR2-CER) \n\n   Domain Servers in listed order:\n\n   dns1.xust.edu.cn    \t202.200.48.6\t2001:DA8:4019:1110::AAAA\n   dns2.xust.edu.cn    \t202.200.48.14\t2001:DA8:4019:1110::BBBB\n   dns3.xust.edu.cn    \t117.34.70.232\t240E:0954:2000:0400::4\n   dns4.xust.edu.cn    \t117.34.70.233\t240E:0954:2000:0400::5\n\n\n\n\n\n\n"
 }

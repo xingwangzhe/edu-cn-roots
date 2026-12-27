@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pkusz.edu.cn",
+  "type": "full_record",
+  "org_en": "Shenzhen Graduate School of Peking University",
+  "org_cn": null,
+  "domain_name": "PKUSZ.EDU.CN",
+  "network_name": "PKUSZ-CN",
+  "admin_contact": "Ji Liu (JL126-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for pkusz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pkusz.edu.cn  ?\n\n\n\n\nShenzhen Graduate School of Peking University \n   ShenZhen, GD 518055\n   China\n\n   Domain Name: PKUSZ.EDU.CN\n\n   Network Name:   PKUSZ-CN\n\n   Administrative Contact, Technical Contact:\n      Ji Liu  (JL126-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.PKUSZ.EDU.CN   \t219.223.225.3\t2001:250:3c02:204:1:1:5:4\n   DNS2.PKUSZ.EDU.CN   \t113.108.123.3\t2001:250:3c02:204:1:1:5:4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pkusz.edu.cn",
+  "address": [
+    "ShenZhen, GD 518055",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.PKUSZ.EDU.CN",
+      "ip": "219.223.225.3",
+      "ipv6": "2001:250:3c02:204:1:1:5:4"
+    },
+    {
+      "host": "DNS2.PKUSZ.EDU.CN",
+      "ip": "113.108.123.3",
+      "ipv6": "2001:250:3c02:204:1:1:5:4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shenzhen Graduate School of Peking University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:17+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.pkusz.edu.cn; dns2.pkusz.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pkusz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 318094; DNS resolver receipt: 2026-12-27T14:50:17+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

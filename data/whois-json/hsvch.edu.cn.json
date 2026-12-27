@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hsvch.edu.cn",
+  "type": "full_record",
+  "org_en": "Huangshan Vocational College of Health",
+  "org_cn": null,
+  "domain_name": "HSVCH.EDU.CN",
+  "network_name": "HSVCH-CN",
+  "admin_contact": "Chun Jin (CJ23-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hsvch.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hsvch.edu.cn  ?\n\n\n\n\nHuangshan Vocational College of Health \n   Huangshan, AH 245400\n   China\n\n   Domain Name: HSVCH.EDU.CN\n\n   Network Name:   HSVCH-CN\n\n   Administrative Contact, Technical Contact:\n      Chun Jin  (CJ23-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hsvch.edu.cn    \t210.45.224.14\t2001:da8:d800:300::14\n   ns2.hsvch.edu.cn    \t210.45.224.15\t2001:da8:d800:300::15\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hsvch.edu.cn",
+  "address": [
+    "Huangshan, AH 245400",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hsvch.edu.cn",
+      "ip": "210.45.224.14",
+      "ipv6": "2001:da8:d800:300::14"
+    },
+    {
+      "host": "ns2.hsvch.edu.cn",
+      "ip": "210.45.224.15",
+      "ipv6": "2001:da8:d800:300::15"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Huangshan Vocational College of Health",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:46+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.hsvch.edu.cn; ns2.hsvch.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hsvch.edu.cn; www.hsvch.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 176160 | lcandy2 / MIT / 安徽 | laosheng / public hyperlink fact only / 1490; DNS resolver receipt: 2026-12-27T14:44:46+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

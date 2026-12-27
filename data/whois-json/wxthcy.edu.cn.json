@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "wxthcy.edu.cn",
+  "type": "full_record",
+  "org_en": "Taihu Vocational and Technical College of Originality",
+  "org_cn": null,
+  "domain_name": "WXTHCY.EDU.CN",
+  "network_name": "THCYZY-CN",
+  "admin_contact": "Haiyi Wang (HW80-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for wxthcy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois wxthcy.edu.cn  ?\n\n\n\n\nTaihu Vocational and Technical College of Originality \n   Wuxi, JS 214000\n   China\n\n   Domain Name: WXTHCY.EDU.CN\n\n   Network Name:   THCYZY-CN\n\n   Administrative Contact, Technical Contact:\n      Haiyi Wang  (HW80-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.WXTHCY.EDU.CN  \t42.247.77.129\t2001:250:507A::1\n   DNS2.WXTHCY.EDU.CN  \t42.247.22.62\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=wxthcy.edu.cn",
+  "address": [
+    "Wuxi, JS 214000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.WXTHCY.EDU.CN",
+      "ip": "42.247.77.129",
+      "ipv6": "2001:250:507A::1"
+    },
+    {
+      "host": "DNS2.WXTHCY.EDU.CN",
+      "ip": "42.247.22.62"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Taihu Vocational and Technical College of Originality",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:58:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns2.wxthcy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "wxthcy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191355; DNS resolver receipt: 2026-12-27T14:58:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

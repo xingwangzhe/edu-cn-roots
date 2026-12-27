@@ -29,7 +29,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tlu.edu.cn",
   "metadata": {
     "organization_or_record_name": "TongLing University",
@@ -39,10 +39,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.tlu.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for tlu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois tlu.edu.cn  ?\n\n\n\n\nTongLing University \n   TongLing, AH 244000\n   China\n\n   Domain Name: TLU.EDU.CN\n\n   Network Name:   TLC-CN\n\n   Administrative Contact, Technical Contact:\n      Zhengrong Song  (ZS13-CER) \n\n   Domain Servers in listed order:\n\n   dns1.tlu.edu.cn     \t211.86.208.1\t2001:250:5406:999::2\n   dns2.tlu.edu.cn     \t211.86.208.2\t2001:250:5406:999::4\n   ns.tlu.edu.cn       \t211.86.208.7\t2001:250:5406:999::7\n\n\n\n\n\n\n"

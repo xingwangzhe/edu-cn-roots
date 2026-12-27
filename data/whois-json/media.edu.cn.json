@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "media.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing CERNET Times Media & Culture co.,ltd",
+  "org_cn": null,
+  "domain_name": "MEDIA.EDU.CN",
+  "network_name": "TNTS-CN",
+  "admin_contact": "Baojin Li (BL28-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for media.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois media.edu.cn  ?\n\n\n\n\nBeijing CERNET Times Media & Culture co.,ltd \n   Beijing, BJ 100084\n   China\n\n   Domain Name: MEDIA.EDU.CN\n\n   Network Name:   TNTS-CN\n\n   Administrative Contact, Technical Contact:\n      Baojin Li  (BL28-CER) \n\n   Domain Servers in listed order:\n\n   dns1.service.edu.cn \t202.205.109.1\n   dns2.service.edu.cn \t202.205.11.9\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=media.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.service.edu.cn",
+      "ip": "202.205.109.1"
+    },
+    {
+      "host": "dns2.service.edu.cn",
+      "ip": "202.205.11.9"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing CERNET Times Media & Culture co.,ltd",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:56:42+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "media.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190058; DNS resolver receipt: 2026-12-27T14:56:42+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

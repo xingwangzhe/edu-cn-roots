@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pkuih.edu.cn",
+  "type": "full_record",
+  "org_en": "Peking University International Hospital",
+  "org_cn": null,
+  "domain_name": "PKUIH.EDU.CN",
+  "network_name": "PUNET",
+  "admin_contact": "Li Li (LL56-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for pkuih.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pkuih.edu.cn  ?\n\n\n\n\nPeking University International Hospital \n   Beijing, BJ 102206\n   China\n\n   Domain Name: PKUIH.EDU.CN\n\n   Network Name:   PUNET\n\n   Administrative Contact, Technical Contact:\n      Li Li  (LL56-CER) \n\n   Domain Servers in listed order:\n\n   ns1.pkuih.edu.cn    \t121.194.11.25\t2001:da8:20d:40df::25\n   ns2.pkuih.edu.cn    \t121.194.11.27\t2001:da8:20d:40df::27\n   ns3.pkuih.edu.cn    \t222.28.100.5\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pkuih.edu.cn",
+  "address": [
+    "Beijing, BJ 102206",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.pkuih.edu.cn",
+      "ip": "121.194.11.25",
+      "ipv6": "2001:da8:20d:40df::25"
+    },
+    {
+      "host": "ns2.pkuih.edu.cn",
+      "ip": "121.194.11.27",
+      "ipv6": "2001:da8:20d:40df::27"
+    },
+    {
+      "host": "ns3.pkuih.edu.cn",
+      "ip": "222.28.100.5"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Peking University International Hospital",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:16+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.pkuih.edu.cn; ns2.pkuih.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pkuih.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 318088; DNS resolver receipt: 2026-12-27T14:50:16+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

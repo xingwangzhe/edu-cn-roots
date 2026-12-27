@@ -5,21 +5,16 @@
   "org_cn": null,
   "domain_name": "JVCIT.EDU.CN",
   "network_name": "JVCIT-CN",
-  "admin_contact": "Yuedong Huang (YH33-CER)",
+  "admin_contact": "Rui Deng (RD4-CER)",
   "nameservers": [
     {
-      "host": "ns1.service.edu.cn",
-      "ip": "202.112.5.49",
-      "ipv6": "2001:da8:257:1111::8888"
+      "host": "dns1.jvcit.edu.cn",
+      "ip": "222.27.7.7",
+      "ipv6": "2001:250:741c::10"
     },
     {
-      "host": "ns2.service.edu.cn",
-      "ip": "202.112.4.49",
-      "ipv6": "2001:da8:257:2222::8888"
-    },
-    {
-      "host": "dns.jvcit.edu.cn",
-      "ip": "222.168.145.227"
+      "host": "dns2.jvcit.edu.cn",
+      "ip": "222.27.7.5"
     }
   ],
   "address": [
@@ -28,7 +23,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jvcit.edu.cn",
   "metadata": {
     "organization_or_record_name": "Jilin Vocational College of Industry and Technology",
@@ -38,11 +33,11 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "ns2.service.edu.cn; ns1.service.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.jvcit.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
-  "raw_text": "\nWhois Results for jvcit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jvcit.edu.cn  ?\n\n\n\n\nJilin Vocational College of Industry and Technology \n   Jilin, JL 132013\n   China\n\n   Domain Name: JVCIT.EDU.CN\n\n   Network Name:   JVCIT-CN\n\n   Administrative Contact, Technical Contact:\n      Yuedong Huang  (YH33-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n   dns.jvcit.edu.cn    \t222.168.145.227\n\n\n\n\n\n\n"
+  "raw_text": "\nWhois Results for jvcit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jvcit.edu.cn  ?\n\n\n\n\nJilin Vocational College of Industry and Technology \n   Jilin, JL 132013\n   China\n\n   Domain Name: JVCIT.EDU.CN\n\n   Network Name:   JVCIT-CN\n\n   Administrative Contact, Technical Contact:\n      Rui Deng  (RD4-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jvcit.edu.cn   \t222.27.7.7\t2001:250:741c::10\n   dns2.jvcit.edu.cn   \t222.27.7.5\n\n\n\n\n\n\n"
 }

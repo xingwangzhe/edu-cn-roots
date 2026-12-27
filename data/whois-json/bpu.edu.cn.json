@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bpu.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Polytechnic University",
+  "org_cn": null,
+  "domain_name": "BPU.EDU.CN",
+  "network_name": "DKY-CN",
+  "admin_contact": "Chenguang Hu (CH33-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bpu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bpu.edu.cn  ?\n\n\n\n\nBeijing Polytechnic University \n   Beijing, BJ 100176\n   China\n\n   Domain Name: BPU.EDU.CN\n\n   Network Name:   DKY-CN\n\n   Administrative Contact, Technical Contact:\n      Chenguang Hu  (CH33-CER) \n\n   Domain Servers in listed order:\n\n   dns1.bpu.edu.cn     \t59.65.244.19\t240c:c0a8:419:0:3b41:f413::0\n   dns2.bpu.edu.cn     \t111.202.188.85\t240c:c0a8:419:0:6fca:bc55::0\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bpu.edu.cn",
+  "address": [
+    "Beijing, BJ 100176",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.bpu.edu.cn",
+      "ip": "59.65.244.19",
+      "ipv6": "240c:c0a8:419:0:3b41:f413::0"
+    },
+    {
+      "host": "dns2.bpu.edu.cn",
+      "ip": "111.202.188.85",
+      "ipv6": "240c:c0a8:419:0:6fca:bc55::0"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Polytechnic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:24+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.bpu.edu.cn; dns2.bpu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bpu.edu.cn; www.bpu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 44717 | laosheng / public hyperlink fact only / 388; DNS resolver receipt: 2026-12-27T14:45:24+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

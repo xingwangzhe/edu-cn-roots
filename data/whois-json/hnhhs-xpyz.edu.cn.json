@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hnhhs-xpyz.edu.cn",
+  "type": "full_record",
+  "org_en": "Middle School of Xupu County",
+  "org_cn": null,
+  "domain_name": "HNHHS-XPYZ.EDU.CN",
+  "network_name": "HESNC-CN",
+  "admin_contact": "Mei Long (ML38-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hnhhs-xpyz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hnhhs-xpyz.edu.cn  ?\n\n\n\n\nMiddle School of Xupu County \n   Huaihua, HN 419300\n   China\n\n   Domain Name: HNHHS-XPYZ.EDU.CN\n\n   Network Name:   HESNC-CN\n\n   Administrative Contact, Technical Contact:\n      Mei Long  (ML38-CER) \n\n   Domain Servers in listed order:\n\n   dns1.hunan.edu.cn   \t211.69.50.250\t2001:da8:d01d::6666\n   dns2.hunan.edu.cn   \t210.43.44.9\t2001:250:4404::6666\n   dns3.hunan.edu.cn   \t122.207.2.1\t2001:da8:d024::6666\n   dns4.hunan.edu.cn   \t125.221.198.1\t2001:da8:d010:8800::6666\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hnhhs-xpyz.edu.cn",
+  "address": [
+    "Huaihua, HN 419300",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.hunan.edu.cn",
+      "ip": "211.69.50.250",
+      "ipv6": "2001:da8:d01d::6666"
+    },
+    {
+      "host": "dns2.hunan.edu.cn",
+      "ip": "210.43.44.9",
+      "ipv6": "2001:250:4404::6666"
+    },
+    {
+      "host": "dns3.hunan.edu.cn",
+      "ip": "122.207.2.1",
+      "ipv6": "2001:da8:d024::6666"
+    },
+    {
+      "host": "dns4.hunan.edu.cn",
+      "ip": "125.221.198.1",
+      "ipv6": "2001:da8:d010:8800::6666"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Middle School of Xupu County",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:55:38+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hnhhs-xpyz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189403; DNS resolver receipt: 2026-12-27T14:55:38+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

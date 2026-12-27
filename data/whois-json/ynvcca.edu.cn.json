@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ynvcca.edu.cn",
+  "type": "full_record",
+  "org_en": "Yunnan Vocational College of Culture and Art",
+  "org_cn": null,
+  "domain_name": "YNVCCA.EDU.CN",
+  "network_name": "YNVCCA-CN",
+  "admin_contact": "Jun Jiang (JJ1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ynvcca.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ynvcca.edu.cn  ?\n\n\n\n\nYunnan Vocational College of Culture and Art \n   Kunming, YN 650111\n   China\n\n   Domain Name: YNVCCA.EDU.CN\n\n   Network Name:   YNVCCA-CN\n\n   Administrative Contact, Technical Contact:\n      Jun Jiang  (JJ1-CER) \n\n   Domain Servers in listed order:\n\n   ns1.ynvcca.edu.cn   \t42.247.110.250\t2001:250:2840::250\n   ns2.ynvcca.edu.cn   \t42.247.110.251\t2001:250:2840::251\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ynvcca.edu.cn",
+  "address": [
+    "Kunming, YN 650111",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.ynvcca.edu.cn",
+      "ip": "42.247.110.250",
+      "ipv6": "2001:250:2840::250"
+    },
+    {
+      "host": "ns2.ynvcca.edu.cn",
+      "ip": "42.247.110.251",
+      "ipv6": "2001:250:2840::251"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yunnan Vocational College of Culture and Art",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:59+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.ynvcca.edu.cn; ns2.ynvcca.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ynvcca.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 465618; DNS resolver receipt: 2026-12-27T14:51:59+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

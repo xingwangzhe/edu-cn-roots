@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gxcie.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangxi University of Information Engineering",
+  "org_cn": null,
+  "domain_name": "GXCIE.EDU.CN",
+  "network_name": "GXUIE-CN",
+  "admin_contact": "Jiequn Wei (JW150-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gxcie.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gxcie.edu.cn  ?\n\n\n\n\nGuangxi University of Information Engineering \n   Nanning, GX 530299\n   China\n\n   Domain Name: GXCIE.EDU.CN\n\n   Network Name:   GXUIE-CN\n\n   Administrative Contact, Technical Contact:\n      Jiequn Wei  (JW150-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gxcie.edu.cn",
+  "address": [
+    "Nanning, GX 530299",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.service.edu.cn",
+      "ip": "202.112.5.49",
+      "ipv6": "2001:da8:257:1111::8888"
+    },
+    {
+      "host": "ns2.service.edu.cn",
+      "ip": "202.112.4.49",
+      "ipv6": "2001:da8:257:2222::8888"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangxi University of Information Engineering",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.service.edu.cn; ns2.service.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gxcie.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 163754; DNS resolver receipt: 2026-12-27T14:48:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

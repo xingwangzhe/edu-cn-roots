@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "wnmu.edu.cn",
+  "type": "full_record",
+  "org_en": "Wannan Medical University",
+  "org_cn": null,
+  "domain_name": "WNMU.EDU.CN",
+  "network_name": "WNMC-CN",
+  "admin_contact": "Yerui Zhang (YZ192-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for wnmu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois wnmu.edu.cn  ?\n\n\n\n\nWannan Medical University \n   Wuhu, AH 241001\n   China\n\n   Domain Name: WNMU.EDU.CN\n\n   Network Name:   WNMC-CN\n\n   Administrative Contact, Technical Contact:\n      Yerui Zhang  (YZ192-CER) \n\n   Domain Servers in listed order:\n\n   ns.wnmu.edu.cn      \t210.45.48.55\t2001:da8:d804:48::55\n   ns1.wnmu.edu.cn     \t218.22.81.118\n   ns2.wnmu.edu.cn     \t210.45.48.66\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=wnmu.edu.cn",
+  "address": [
+    "Wuhu, AH 241001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns.wnmu.edu.cn",
+      "ip": "210.45.48.55",
+      "ipv6": "2001:da8:d804:48::55"
+    },
+    {
+      "host": "ns1.wnmu.edu.cn",
+      "ip": "218.22.81.118"
+    },
+    {
+      "host": "ns2.wnmu.edu.cn",
+      "ip": "210.45.48.66"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Wannan Medical University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:53:17+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.wnmu.edu.cn; ns1.wnmu.edu.cn; ns2.wnmu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "wnmu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 678085 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191318; DNS resolver receipt: 2026-12-27T14:53:17+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

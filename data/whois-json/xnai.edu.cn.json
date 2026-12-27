@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xnai.edu.cn",
+  "type": "full_record",
+  "org_en": "Xiamen National Accounting Institute",
+  "org_cn": null,
+  "domain_name": "XNAI.EDU.CN",
+  "network_name": "XNAI-CN",
+  "admin_contact": "Huqin Yan (HY25-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xnai.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xnai.edu.cn  ?\n\n\n\n\nXiamen National Accounting Institute \n   Xiamen, FJ 361005\n   China\n\n   Domain Name: XNAI.EDU.CN\n\n   Network Name:   XNAI-CN\n\n   Administrative Contact, Technical Contact:\n      Huqin Yan  (HY25-CER) \n\n   Domain Servers in listed order:\n\n   dns.xnai.edu.cn     \t219.229.63.18\n   dns1.xnai.edu.cn    \t222.76.201.17\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xnai.edu.cn",
+  "address": [
+    "Xiamen, FJ 361005",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.xnai.edu.cn",
+      "ip": "219.229.63.18"
+    },
+    {
+      "host": "dns1.xnai.edu.cn",
+      "ip": "222.76.201.17"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xiamen National Accounting Institute",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:48+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.xnai.edu.cn; ns.xnai.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xnai.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 462577; DNS resolver receipt: 2026-12-27T14:51:48+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

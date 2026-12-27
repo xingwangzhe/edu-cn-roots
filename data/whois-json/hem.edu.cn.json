@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hem.edu.cn",
+  "type": "full_record",
+  "org_en": "Higher Education General Information",
+  "org_cn": null,
+  "domain_name": "HEM.EDU.CN",
+  "network_name": "SECINFO-CN",
+  "admin_contact": "Zhanjun Sun (ZS25-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hem.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hem.edu.cn  ?\n\n\n\n\nHigher Education General Information \n   Beijing, BJ 100816\n   China\n\n   Domain Name: HEM.EDU.CN\n\n   Network Name:   SECINFO-CN\n\n   Administrative Contact:\n      Zhanjun Sun  (ZS25-CER) \n   Network Name:   SECINFO-CN\n\n   Technical Contact:\n      Yi Zhou  (YZ122-CER) \n\n   Domain Servers in listed order:\n\n   dnsprim.hem.edu.cn  \t202.205.177.3\n   dnssec.hem.edu.cn   \t202.205.177.4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hem.edu.cn",
+  "address": [
+    "Beijing, BJ 100816",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dnsprim.hem.edu.cn",
+      "ip": "202.205.177.3"
+    },
+    {
+      "host": "dnssec.hem.edu.cn",
+      "ip": "202.205.177.4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Higher Education General Information",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dnsprim.hem.edu.cn; dnssec.hem.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hem.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 169134; DNS resolver receipt: 2026-12-27T14:48:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

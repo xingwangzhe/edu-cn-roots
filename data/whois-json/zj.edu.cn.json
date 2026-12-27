@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zj.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhejiang Education and Research Network Center",
+  "org_cn": null,
+  "domain_name": "ZJ.EDU.CN",
+  "network_name": "ZJERNET-CN",
+  "admin_contact": "Shuhong Yuan (SY33-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zj.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zj.edu.cn  ?\n\n\n\n\nZhejiang Education and Research Network Center \n   Hangzhou, ZJ 310027\n   China\n\n   Domain Name: ZJ.EDU.CN\n\n   Network Name:   ZJERNET-CN\n\n   Administrative Contact, Technical Contact:\n      Shuhong Yuan  (SY33-CER) \n\n   Domain Servers in listed order:\n\n   LT.ZJ.EDU.CN        \t210.32.0.7\n   SDNS.ZJ.EDU.CN      \t210.32.0.8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zj.edu.cn",
+  "address": [
+    "Hangzhou, ZJ 310027",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "LT.ZJ.EDU.CN",
+      "ip": "210.32.0.7"
+    },
+    {
+      "host": "SDNS.ZJ.EDU.CN",
+      "ip": "210.32.0.8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhejiang Education and Research Network Center",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:59:11+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ldns.zju.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zj.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191715; DNS resolver receipt: 2026-12-27T14:59:11+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

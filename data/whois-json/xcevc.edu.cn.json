@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xcevc.edu.cn",
+  "type": "full_record",
+  "org_en": "Electrical Vocation College of Xuchang",
+  "org_cn": null,
+  "domain_name": "XCEVC.EDU.CN",
+  "network_name": "XCEVC-CN",
+  "admin_contact": "Yvhan Yin (YY94-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xcevc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xcevc.edu.cn  ?\n\n\n\n\nElectrical Vocation College of Xuchang \n   Xuchang, HA 461000\n   China\n\n   Domain Name: XCEVC.EDU.CN\n\n   Network Name:   XCEVC-CN\n\n   Administrative Contact, Technical Contact:\n      Yvhan Yin  (YY94-CER) \n\n   Domain Servers in listed order:\n\n   ns1.xcevc.edu.cn    \t59.70.14.250\t2001:da8:5040:250::250\n   ns2.xcevc.edu.cn    \t123.13.202.254\t2001:da8:5040:250::248\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xcevc.edu.cn",
+  "address": [
+    "Xuchang, HA 461000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.xcevc.edu.cn",
+      "ip": "59.70.14.250",
+      "ipv6": "2001:da8:5040:250::250"
+    },
+    {
+      "host": "ns2.xcevc.edu.cn",
+      "ip": "123.13.202.254",
+      "ipv6": "2001:da8:5040:250::248"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Electrical Vocation College of Xuchang",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.xcevc.edu.cn; ns2.xcevc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.xcevc.edu.cn; xcevc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 461496 | daosword / CC-BY-4.0 / 1592; DNS resolver receipt: 2026-12-27T14:46:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

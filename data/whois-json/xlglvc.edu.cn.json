@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xlglvc.edu.cn",
+  "type": "full_record",
+  "org_en": "Xilingol Vocational College",
+  "org_cn": null,
+  "domain_name": "XLGLVC.EDU.CN",
+  "network_name": "XLGLVC-CN",
+  "admin_contact": "Qintu Si (QS26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xlglvc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xlglvc.edu.cn  ?\n\n\n\n\nXilingol Vocational College \n   Xilinhot, NM 026000\n   China\n\n   Domain Name: XLGLVC.EDU.CN\n\n   Network Name:   XLGLVC-CN\n\n   Administrative Contact, Technical Contact:\n      Qintu Si  (QS26-CER) \n\n   Domain Servers in listed order:\n\n   ns1.xlglvc.edu.cn   \t202.207.158.157\t2001:DA8:21D:E000::157\n   ns2.xlglvc.edu.cn   \t202.207.158.158\t2001:DA8:21D:E000::158\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xlglvc.edu.cn",
+  "address": [
+    "Xilinhot, NM 026000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.xlglvc.edu.cn",
+      "ip": "202.207.158.157",
+      "ipv6": "2001:DA8:21D:E000::157"
+    },
+    {
+      "host": "ns2.xlglvc.edu.cn",
+      "ip": "202.207.158.158",
+      "ipv6": "2001:DA8:21D:E000::158"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xilingol Vocational College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:48+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.xlglvc.edu.cn; ns2.xlglvc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xlglvc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 462185; DNS resolver receipt: 2026-12-27T14:51:48+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

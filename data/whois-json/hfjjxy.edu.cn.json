@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hfjjxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Hefei Professional College of Economics and Technology",
+  "org_cn": null,
+  "domain_name": "HFJJXY.EDU.CN",
+  "network_name": "HFPCET-CN",
+  "admin_contact": "Jiamao Xu (JX61-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hfjjxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hfjjxy.edu.cn  ?\n\n\n\n\nHefei Professional College of Economics and Technology \n   Hefei, AH 230031\n   China\n\n   Domain Name: HFJJXY.EDU.CN\n\n   Network Name:   HFPCET-CN\n\n   Administrative Contact, Technical Contact:\n      Jiamao Xu  (JX61-CER) \n\n   Domain Servers in listed order:\n\n   NS1.HFJJXY.EDU.CN   \t210.45.224.14\t2001:da8:d800:300::14\n   NS2.HFJJXY.EDU.CN   \t210.45.224.15\t2001:da8:d800:300::15\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hfjjxy.edu.cn",
+  "address": [
+    "Hefei, AH 230031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.HFJJXY.EDU.CN",
+      "ip": "210.45.224.14",
+      "ipv6": "2001:da8:d800:300::14"
+    },
+    {
+      "host": "NS2.HFJJXY.EDU.CN",
+      "ip": "210.45.224.15",
+      "ipv6": "2001:da8:d800:300::15"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hefei Professional College of Economics and Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:38+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.hfjjxy.edu.cn; ns2.hfjjxy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hfjjxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 169813; DNS resolver receipt: 2026-12-27T14:48:38+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

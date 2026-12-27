@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "online.edu.cn",
+  "type": "full_record",
+  "org_en": "CERNEWTECH (Beijing) Co.,Ltd.",
+  "org_cn": null,
+  "domain_name": "ONLINE.EDU.CN",
+  "network_name": "TNTS-CN",
+  "admin_contact": "Hongyi Wang (HW11-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for online.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois online.edu.cn  ?\n\n\n\n\nCERNEWTECH (Beijing) Co.,Ltd. \n   Beijing, BJ 100084\n   China\n\n   Domain Name: ONLINE.EDU.CN\n\n   Network Name:   TNTS-CN\n\n   Administrative Contact, Technical Contact:\n      Hongyi Wang  (HW11-CER) \n\n   Domain Servers in listed order:\n\n   dns.online.edu.cn   \t202.205.0.1\t2001:DA8:20D:40d2::101\n   dns2.online.edu.cn  \t202.205.0.2\t2001:DA8:20D:40d2::102\n   dns3.online.edu.cn  \t59.64.113.17\t240c:c0a9:100c:0:1::a017\n   dns4.online.edu.cn  \t58.205.215.4\t240c:c0a9:12fe::aa01:a004\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=online.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.online.edu.cn",
+      "ip": "202.205.0.1",
+      "ipv6": "2001:DA8:20D:40d2::101"
+    },
+    {
+      "host": "dns2.online.edu.cn",
+      "ip": "202.205.0.2",
+      "ipv6": "2001:DA8:20D:40d2::102"
+    },
+    {
+      "host": "dns3.online.edu.cn",
+      "ip": "59.64.113.17",
+      "ipv6": "240c:c0a9:100c:0:1::a017"
+    },
+    {
+      "host": "dns4.online.edu.cn",
+      "ip": "58.205.215.4",
+      "ipv6": "240c:c0a9:12fe::aa01:a004"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "CERNEWTECH (Beijing) Co.,Ltd.",
+    "collected_from": "Tranco https://tranco-list.eu/top-1m.csv.zip; cernet-1998summer https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml",
+    "source_last_observed": "1998; 2026-12-27",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:53:05+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.online.edu.cn; dns2.online.edu.cn; dns3.online.edu.cn; dns4.online.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "online.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 107756 | cernet-1998summer / CERNET official published factual domain listing; no republication licence / HTML table row 60; DNS resolver receipt: 2026-12-27T14:53:05+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ciom.edu.cn",
+  "type": "full_record",
+  "org_en": "Changchun Institute Of Optics And Fine Mechanics",
+  "org_cn": null,
+  "domain_name": "CIOM.EDU.CN",
+  "network_name": "CIOM-CN",
+  "admin_contact": "Qimiao Liu (QL3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ciom.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ciom.edu.cn  ?\n\n\n\n\nChangchun Institute Of Optics And Fine Mechanics \n   Changchun, JL 130022\n   China\n\n   Domain Name: CIOM.EDU.CN\n\n   Network Name:   CIOM-CN\n\n   Administrative Contact, Technical Contact:\n      Qimiao Liu  (QL3-CER) \n\n   Domain Servers in listed order:\n\n   DNS.CIOM.EDU.CN     \t210.47.0.1\n   DNS2.CIOM.EDU.CN    \t210.47.0.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ciom.edu.cn",
+  "address": [
+    "Changchun, JL 130022",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.CIOM.EDU.CN",
+      "ip": "210.47.0.1"
+    },
+    {
+      "host": "DNS2.CIOM.EDU.CN",
+      "ip": "210.47.0.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Changchun Institute Of Optics And Fine Mechanics",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.ciom.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ciom.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 68823; DNS resolver receipt: 2026-12-27T14:47:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

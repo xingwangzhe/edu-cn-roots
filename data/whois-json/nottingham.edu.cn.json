@@ -5,19 +5,21 @@
   "org_cn": null,
   "domain_name": "NOTTINGHAM.EDU.CN",
   "network_name": "NDHU-CN",
-  "admin_contact": "Hua Wei (HW40-CER)",
+  "admin_contact": "Wei Hua (WH65-CER)",
   "nameservers": [
     {
       "host": "dns1.nottingham.edu.cn",
-      "ip": "121.192.0.11"
+      "ip": "121.192.0.11",
+      "ipv6": "2001:250:640a::11"
     },
     {
       "host": "dns2.nottingham.edu.cn",
-      "ip": "220.191.168.9"
+      "ip": "220.191.168.9",
+      "ipv6": "2001:250:640a::12"
     },
     {
       "host": "dns3.nottingham.edu.cn",
-      "ip": "140.205.228.53"
+      "ip": "125.111.163.34"
     }
   ],
   "address": [
@@ -26,7 +28,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nottingham.edu.cn",
   "metadata": {
     "organization_or_record_name": "University of Nottingham-Ningbo, China",
@@ -36,11 +38,11 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "dns1.nottingham.edu.cn; dns2.nottingham.edu.cn; dns3.nottingham.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "account.nottingham.edu.cn; adfs.nottingham.edu.cn; autodiscover.nottingham.edu.cn; csg.nottingham.edu.cn; equella.nottingham.edu.cn; ezproxy.nottingham.edu.cn; gus.nottingham.edu.cn; idp.nottingham.edu.cn; legacy.nottingham.edu.cn; lyncdiscover.nottingham.edu.cn; lyncrp.nottingham.edu.cn; mail.nottingham.edu.cn; www.nottingham.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
-  "raw_text": "\nWhois Results for nottingham.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nottingham.edu.cn  ?\n\n\n\n\nUniversity of Nottingham-Ningbo, China \n   Ningbo, ZJ 315100\n   China\n\n   Domain Name: NOTTINGHAM.EDU.CN\n\n   Network Name:   NDHU-CN\n\n   Administrative Contact, Technical Contact:\n      Hua Wei  (HW40-CER) \n\n   Domain Servers in listed order:\n\n   dns1.nottingham.edu.cn\t121.192.0.11\n   dns2.nottingham.edu.cn\t220.191.168.9\n   dns3.nottingham.edu.cn\t140.205.228.53\n\n\n\n\n\n\n"
+  "raw_text": "\nWhois Results for nottingham.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nottingham.edu.cn  ?\n\n\n\n\nUniversity of Nottingham-Ningbo, China \n   Ningbo, ZJ 315100\n   China\n\n   Domain Name: NOTTINGHAM.EDU.CN\n\n   Network Name:   NDHU-CN\n\n   Administrative Contact, Technical Contact:\n      Wei Hua  (WH65-CER) \n\n   Domain Servers in listed order:\n\n   dns1.nottingham.edu.cn\t121.192.0.11\t2001:250:640a::11\n   dns2.nottingham.edu.cn\t220.191.168.9\t2001:250:640a::12\n   dns3.nottingham.edu.cn\t125.111.163.34\n\n\n\n\n\n\n"
 }

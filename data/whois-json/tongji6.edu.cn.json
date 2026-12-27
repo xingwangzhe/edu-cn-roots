@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "tongji6.edu.cn",
+  "type": "full_record",
+  "org_en": "Tongji University",
+  "org_cn": null,
+  "domain_name": "TONGJI6.EDU.CN",
+  "network_name": "TONGJI-CN",
+  "admin_contact": "Yang Lu (YL17-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for tongji6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois tongji6.edu.cn  ?\n\n\n\n\nTongji University \n   Shanghai, SH 200092\n   China\n\n   Domain Name: TONGJI6.EDU.CN\n\n   Network Name:   TONGJI-CN\n\n   Administrative Contact, Technical Contact:\n      Yang Lu  (YL17-CER) \n\n   Domain Servers in listed order:\n\n   dns.tongji.edu.cn   \t202.120.191.30\t2001:da8:b8:277:202:120:191:30\n   dns1.tongji.edu.cn  \t202.120.191.208\t2001:da8:b8:277:202:120:191:208\n   dns2.tongji.edu.cn  \t222.66.109.33\t2001:da8:b8:277:222:66:109:33\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tongji6.edu.cn",
+  "address": [
+    "Shanghai, SH 200092",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.tongji.edu.cn",
+      "ip": "202.120.191.30",
+      "ipv6": "2001:da8:b8:277:202:120:191:30"
+    },
+    {
+      "host": "dns1.tongji.edu.cn",
+      "ip": "202.120.191.208",
+      "ipv6": "2001:da8:b8:277:202:120:191:208"
+    },
+    {
+      "host": "dns2.tongji.edu.cn",
+      "ip": "222.66.109.33",
+      "ipv6": "2001:da8:b8:277:222:66:109:33"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tongji University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:16+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.tongji.edu.cn; dns1.tongji.edu.cn; dns2.tongji.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "tongji6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 427881; DNS resolver receipt: 2026-12-27T14:51:16+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

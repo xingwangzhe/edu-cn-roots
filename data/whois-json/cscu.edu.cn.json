@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cscu.edu.cn",
+  "type": "full_record",
+  "org_en": "Changsha Communications University",
+  "org_cn": null,
+  "domain_name": "CSCU.EDU.CN",
+  "network_name": "CSCU-CN",
+  "admin_contact": "Ming Fu (FM2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cscu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cscu.edu.cn  ?\n\n\n\n\nChangsha Communications University \n   Changsha, HN 410076\n   China\n\n   Domain Name: CSCU.EDU.CN\n\n   Network Name:   CSCU-CN\n\n   Administrative Contact:\n      Ming Fu  (FM2-CER) \n   Network Name:   CSCU-CN\n\n   Technical Contact:\n      Liang Zhu  (ZL4-CER) \n\n   Domain Servers in listed order:\n\n   S001.CSCU.EDU.CN    \t210.43.192.1\n   S002.CSCU.EDU.CN    \t210.43.192.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cscu.edu.cn",
+  "address": [
+    "Changsha, HN 410076",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "S001.CSCU.EDU.CN",
+      "ip": "210.43.192.1"
+    },
+    {
+      "host": "S002.CSCU.EDU.CN",
+      "ip": "210.43.192.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Changsha Communications University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; cernet-1998summer https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml",
+    "source_last_observed": "1998; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cscu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-1998summer / CERNET official published factual domain listing; no republication licence / HTML table row 30 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188510; DNS resolver receipt: 2026-12-27T14:52:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

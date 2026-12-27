@@ -28,7 +28,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=csu.edu.cn",
   "metadata": {
     "organization_or_record_name": "Central South University",
@@ -38,10 +38,10 @@
     "A_records": "202.197.61.57",
     "AAAA_records": "2001:250:4400:64::57",
     "NS_records": "csu-6.csu.edu.cn; csu-8.csu.edu.cn; csu-7.csu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "A overlaps CERNIC IPv4 list: 202.197.61.57; AAAA overlaps CERNIC-published IPv6 address/peering list: 2001:250:4400:64::57",
     "evidence_hostnames": "www.csu.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for csu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois csu.edu.cn  ?\n\n\n\n\nCentral South University \n   Changsha, HN 410083\n   China\n\n   Domain Name: CSU.EDU.CN\n\n   Network Name:   CSUT-CN\n\n   Administrative Contact, Technical Contact:\n      Huang Yanbo  (HY8-CER) \n\n   Domain Servers in listed order:\n\n   csu-6.csu.edu.cn    \t202.197.61.222\t2001:250:4400::6\n   csu-7.csu.edu.cn    \t202.197.61.220\t2001:250:4400::7\n   csu-8.csu.edu.cn    \t222.247.53.82\n\n\n\n\n\n\n"

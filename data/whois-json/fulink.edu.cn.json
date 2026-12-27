@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "fulink.edu.cn",
+  "type": "full_record",
+  "org_en": "Fuzhou University Link",
+  "org_cn": null,
+  "domain_name": "FULINK.EDU.CN",
+  "network_name": "FZUNC-CN",
+  "admin_contact": "Qingdong Zhan (QZ39-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for fulink.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois fulink.edu.cn  ?\n\n\n\n\nFuzhou University Link \n   Fuzhou, FJ 350108\n   China\n\n   Domain Name: FULINK.EDU.CN\n\n   Network Name:   FZUNC-CN\n\n   Administrative Contact, Technical Contact:\n      Qingdong Zhan  (QZ39-CER) \n\n   Domain Servers in listed order:\n\n   func.fzu.edu.cn     \t210.34.48.34\t2001:250:6803:3::34\n   dns2.fzu.edu.cn     \t210.34.48.48\t2001:250:6803:3::48\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=fulink.edu.cn",
+  "address": [
+    "Fuzhou, FJ 350108",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "func.fzu.edu.cn",
+      "ip": "210.34.48.34",
+      "ipv6": "2001:250:6803:3::34"
+    },
+    {
+      "host": "dns2.fzu.edu.cn",
+      "ip": "210.34.48.48",
+      "ipv6": "2001:250:6803:3::48"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Fuzhou University Link",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:57+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.fulink.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "fulink.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 148403; DNS resolver receipt: 2026-12-27T14:47:57+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

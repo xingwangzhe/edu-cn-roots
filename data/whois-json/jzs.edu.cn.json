@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jzs.edu.cn",
+  "type": "full_record",
+  "org_en": "Education Bureau of Jiaozuo City",
+  "org_cn": null,
+  "domain_name": "JZS.EDU.CN",
+  "network_name": "JZS-CN",
+  "admin_contact": "Feng Youwen (FY5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jzs.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jzs.edu.cn  ?\n\n\n\n\nEducation Bureau of Jiaozuo City \n   Jiaozuo, HA 454000\n   China\n\n   Domain Name: JZS.EDU.CN\n\n   Network Name:   JZS-CN\n\n   Administrative Contact, Technical Contact:\n      Feng Youwen  (FY5-CER) \n\n   Domain Servers in listed order:\n\n   dns.jzs.edu.cn      \t218.198.106.2\n   dns2.jzs.edu.cn     \t218.198.106.3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jzs.edu.cn",
+  "address": [
+    "Jiaozuo, HA 454000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.jzs.edu.cn",
+      "ip": "218.198.106.2"
+    },
+    {
+      "host": "dns2.jzs.edu.cn",
+      "ip": "218.198.106.3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Education Bureau of Jiaozuo City",
+    "collected_from": "cernet-2002 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81530.shtml",
+    "source_last_observed": "2002",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:56:27+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jzs.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2002 / CERNET official published factual domain listing; no republication licence / HTML table row 263; DNS resolver receipt: 2026-12-27T14:56:27+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

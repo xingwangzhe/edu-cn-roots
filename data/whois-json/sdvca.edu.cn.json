@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sdvca.edu.cn",
+  "type": "full_record",
+  "org_en": "Shandong Vocational College of Culture and Art",
+  "org_cn": null,
+  "domain_name": "SDVCA.EDU.CN",
+  "network_name": "SDVCA-CN",
+  "admin_contact": "Xiaoming Liu (XL7-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sdvca.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sdvca.edu.cn  ?\n\n\n\n\nShandong Vocational College of Culture and Art \n   Dezhou, SD 251114\n   China\n\n   Domain Name: SDVCA.EDU.CN\n\n   Network Name:   SDVCA-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaoming Liu  (XL7-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.SD.EDU.CN      \t202.194.97.150\t2001:Da8:7002:f801:202:197:97:150\n   DNS2.SD.EDU.CN      \t202.194.97.151\t2001:Da8:7002:f801:202:197:97:151\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sdvca.edu.cn",
+  "address": [
+    "Dezhou, SD 251114",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.SD.EDU.CN",
+      "ip": "202.194.97.150",
+      "ipv6": "2001:Da8:7002:f801:202:197:97:150"
+    },
+    {
+      "host": "DNS2.SD.EDU.CN",
+      "ip": "202.194.97.151",
+      "ipv6": "2001:Da8:7002:f801:202:197:97:151"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shandong Vocational College of Culture and Art",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:46:17+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sdvca.edu.cn; www.sdvca.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 358761 | laosheng / public hyperlink fact only / 1884; DNS resolver receipt: 2026-12-27T14:46:17+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

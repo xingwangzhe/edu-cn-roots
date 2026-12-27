@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xjvutpo.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "新疆理工职业大学筹建工作办公室",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20250620",
+  "raw_note": "域名 xjvutpo.edu.cn  已于20250620 在CERNIC注册 [新疆理工职业大学筹建工作办公室]",
+  "raw_text": "\nWhois Results for xjvutpo.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xjvutpo.edu.cn  ?\n\n\n\n域名 xjvutpo.edu.cn  已于20250620 在CERNIC注册 [新疆理工职业大学筹建工作办公室]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xjvutpo.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "新疆理工职业大学筹建工作办公室",
+    "collected_from": "laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:51:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zsb.xjvutpo.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: laosheng / public hyperlink fact only / 3278; DNS resolver receipt: 2026-12-27T14:51:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

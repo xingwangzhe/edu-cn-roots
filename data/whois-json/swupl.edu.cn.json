@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=swupl.edu.cn",
   "metadata": {
     "organization_or_record_name": "Southwest University of Political Science and Law",
@@ -34,10 +34,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "secdns.swupl.edu.cn; pridns.swupl.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.swupl.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for swupl.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois swupl.edu.cn  ?\n\n\n\n\nSouthwest University of Political Science and Law \n   Chongqing, SC 630031\n   China\n\n   Domain Name: SWUPL.EDU.CN\n\n   Network Name:   SWUPL-CN\n\n   Administrative Contact, Technical Contact:\n      Minghua Fu  (MF1-CN) \n\n   Domain Servers in listed order:\n\n   pridns.swupl.edu.cn \t202.202.80.33\t2001:250:241a:2::33\n   secdns.swupl.edu.cn \t202.202.80.34\t2001:250:241a:2::34\n\n\n\n\n\n\n"

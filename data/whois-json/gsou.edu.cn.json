@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gsou.edu.cn",
+  "type": "full_record",
+  "org_en": "Gansu Open University",
+  "org_cn": null,
+  "domain_name": "GSOU.EDU.CN",
+  "network_name": "GSRTVU-CN",
+  "admin_contact": "Hanghang Ma (HM12-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gsou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gsou.edu.cn  ?\n\n\n\n\nGansu Open University \n   Lanzhou, GS 730030\n   China\n\n   Domain Name: GSOU.EDU.CN\n\n   Network Name:   GSRTVU-CN\n\n   Administrative Contact, Technical Contact:\n      Hanghang Ma  (HM12-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gsou.edu.cn     \t202.201.96.64\t2001:250:140E:1::64\n   ns2.gsou.edu.cn     \t202.201.96.65\t2001:250:140E:1::65\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gsou.edu.cn",
+  "address": [
+    "Lanzhou, GS 730030",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gsou.edu.cn",
+      "ip": "202.201.96.64",
+      "ipv6": "2001:250:140E:1::64"
+    },
+    {
+      "host": "ns2.gsou.edu.cn",
+      "ip": "202.201.96.65",
+      "ipv6": "2001:250:140E:1::65"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gansu Open University",
+    "collected_from": "laosheng-adult https://laosheng.top/fuwu/gaokao",
+    "source_last_observed": "2026-12-27T14:40:11.995006+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:04+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gsou.edu.cn; ns2.gsou.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.gsou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: laosheng-adult / public hyperlink fact only / 334; DNS resolver receipt: 2026-12-27T14:48:04+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

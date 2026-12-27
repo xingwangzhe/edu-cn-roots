@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ycpc.edu.cn",
+  "type": "full_record",
+  "org_en": "Yancheng Polytechnic College",
+  "org_cn": null,
+  "domain_name": "YCPC.EDU.CN",
+  "network_name": "YCTEI-CN",
+  "admin_contact": "Damin Gu (DG1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ycpc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ycpc.edu.cn  ?\n\n\n\n\nYancheng Polytechnic College \n   Yancheng, JS 224005\n   China\n\n   Domain Name: YCPC.EDU.CN\n\n   Network Name:   YCTEI-CN\n\n   Administrative Contact:\n      Damin Gu  (DG1-CER) \n   Network Name:   YCTEI-CN\n\n   Technical Contact:\n      Zhaodong Li  (ZL94-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.YCPC.EDU.CN    \t210.29.208.242\t2001:250:5057:73::188\n   DNS2.YCPC.EDU.CN    \t222.188.99.83\t240e:6a0:3801::188\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ycpc.edu.cn",
+  "address": [
+    "Yancheng, JS 224005",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.YCPC.EDU.CN",
+      "ip": "210.29.208.242",
+      "ipv6": "2001:250:5057:73::188"
+    },
+    {
+      "host": "DNS2.YCPC.EDU.CN",
+      "ip": "222.188.99.83",
+      "ipv6": "240e:6a0:3801::188"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yancheng Polytechnic College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:54+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.ycpc.edu.cn; dns2.ycpc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ycpc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 464308; DNS resolver receipt: 2026-12-27T14:51:54+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gzxhhs.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangzhou Xiehe Middle School",
+  "org_cn": null,
+  "domain_name": "GZXHHS.EDU.CN",
+  "network_name": "GZXHHS-CN",
+  "admin_contact": "Shengsheng Luo (SL51-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gzxhhs.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gzxhhs.edu.cn  ?\n\n\n\n\nGuangzhou Xiehe Middle School \n   Guangzhou, GZ 510160\n   China\n\n   Domain Name: GZXHHS.EDU.CN\n\n   Network Name:   GZXHHS-CN\n\n   Administrative Contact, Technical Contact:\n      Shengsheng Luo  (SL51-CER) \n\n   Domain Servers in listed order:\n\n   dns1.gzxhhs.edu.cn  \t211.66.209.2\n   dns2.gzxhhs.edu.cn  \t211.66.209.3\t2001:DA8:2001::211:66:209:3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gzxhhs.edu.cn",
+  "address": [
+    "Guangzhou, GZ 510160",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.gzxhhs.edu.cn",
+      "ip": "211.66.209.2"
+    },
+    {
+      "host": "dns2.gzxhhs.edu.cn",
+      "ip": "211.66.209.3",
+      "ipv6": "2001:DA8:2001::211:66:209:3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangzhou Xiehe Middle School",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:48:28+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gzxhhs.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 164418; DNS resolver receipt: 2026-12-27T14:48:28+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

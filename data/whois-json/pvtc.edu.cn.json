@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pvtc.edu.cn",
+  "type": "full_record",
+  "org_en": "HeBei Technical College of Petroleum Profession",
+  "org_cn": null,
+  "domain_name": "PVTC.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Shaoqiang Liu (SL71-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for pvtc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pvtc.edu.cn  ?\n\n\n\n\nHeBei Technical College of Petroleum Profession \n   Langfang, HE 065000\n   China\n\n   Domain Name: PVTC.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Shaoqiang Liu  (SL71-CER) \n\n   Domain Servers in listed order:\n\n   dns1.oafa.edu.cn    \t202.206.232.21\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pvtc.edu.cn",
+  "address": [
+    "Langfang, HE 065000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.oafa.edu.cn",
+      "ip": "202.206.232.21"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "HeBei Technical College of Petroleum Profession",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091; cernet-2002 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81530.shtml",
+    "source_last_observed": "2002; 2026-12-14; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:38+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pvtc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 130180; domains | cernet-2002 / CERNET official published factual domain listing; no republication licence / HTML table row 220 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190406; DNS resolver receipt: 2026-12-27T14:52:38+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

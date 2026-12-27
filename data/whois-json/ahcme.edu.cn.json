@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ahcme.edu.cn",
+  "type": "full_record",
+  "org_en": "Anhui Technical College Of Mechanical and Electrical",
+  "org_cn": null,
+  "domain_name": "AHCME.EDU.CN",
+  "network_name": "AHTCMEE-CN",
+  "admin_contact": "Xuewen Wang (XW73-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ahcme.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ahcme.edu.cn  ?\n\n\n\n\nAnhui Technical College Of Mechanical and Electrical \n   WuHu, AH 241000\n   China\n\n   Domain Name: AHCME.EDU.CN\n\n   Network Name:   AHTCMEE-CN\n\n   Administrative Contact, Technical Contact:\n      Xuewen Wang  (XW73-CER) \n\n   Domain Servers in listed order:\n\n   dns1.ahcme.edu.cn   \t121.251.49.201\t2001:da8:d818:88::201\n   dns2.ahcme.edu.cn   \t121.251.49.202\t2001:da8:d818:88::202\n   dns3.ahcme.edu.cn   \t218.22.71.212\t2001:da8:d818:88::203\n   dns4.ahcme.edu.cn   \t112.31.22.132\t2001:da8:d818:88::204\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ahcme.edu.cn",
+  "address": [
+    "WuHu, AH 241000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.ahcme.edu.cn",
+      "ip": "121.251.49.201",
+      "ipv6": "2001:da8:d818:88::201"
+    },
+    {
+      "host": "dns2.ahcme.edu.cn",
+      "ip": "121.251.49.202",
+      "ipv6": "2001:da8:d818:88::202"
+    },
+    {
+      "host": "dns3.ahcme.edu.cn",
+      "ip": "218.22.71.212",
+      "ipv6": "2001:da8:d818:88::203"
+    },
+    {
+      "host": "dns4.ahcme.edu.cn",
+      "ip": "112.31.22.132",
+      "ipv6": "2001:da8:d818:88::204"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Anhui Technical College Of Mechanical and Electrical",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:19+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.ahcme.edu.cn; dns2.ahcme.edu.cn; dns3.ahcme.edu.cn; dns4.ahcme.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ahcme.edu.cn; www.ahcme.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 8507 | daosword / CC-BY-4.0 / 1086; DNS resolver receipt: 2026-12-27T14:45:19+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

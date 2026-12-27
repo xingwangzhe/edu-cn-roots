@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nje.edu.cn",
+  "type": "full_record",
+  "org_en": "Nanjing Municipal Bureau of Education",
+  "org_cn": null,
+  "domain_name": "NJE.EDU.CN",
+  "network_name": "JSETEC-CN",
+  "admin_contact": "Xiaofeng Xu (XX27-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nje.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nje.edu.cn  ?\n\n\n\n\nNanjing Municipal Bureau of Education \n   Nanjing, JS 221005\n   China\n\n   Domain Name: NJE.EDU.CN\n\n   Network Name:   JSETEC-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaofeng Xu  (XX27-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.NJE.EDU.CN     \t202.119.133.3\n   DNS2.NJE.EDU.CN     \t202.119.133.11\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nje.edu.cn",
+  "address": [
+    "Nanjing, JS 221005",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.NJE.EDU.CN",
+      "ip": "202.119.133.3"
+    },
+    {
+      "host": "DNS2.NJE.EDU.CN",
+      "ip": "202.119.133.11"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nanjing Municipal Bureau of Education",
+    "collected_from": "Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:57:00+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nje.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 645731; DNS resolver receipt: 2026-12-27T14:57:00+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

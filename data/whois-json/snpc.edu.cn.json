@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "snpc.edu.cn",
+  "type": "full_record",
+  "org_en": "Shaanxi Police College",
+  "org_cn": null,
+  "domain_name": "SNPC.EDU.CN",
+  "network_name": "SXJGXY-CN",
+  "admin_contact": "Shuanqi Guo (SG10-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for snpc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois snpc.edu.cn  ?\n\n\n\n\nShaanxi Police College \n   Xi'an, SN 710021\n   China\n\n   Domain Name: SNPC.EDU.CN\n\n   Network Name:   SXJGXY-CN\n\n   Administrative Contact, Technical Contact:\n      Shuanqi Guo  (SG10-CER) \n\n   Domain Servers in listed order:\n\n   dns1.snpc.edu.cn    \t59.74.40.20\n   dns2.snpc.edu.cn    \t59.74.40.21\n   dns6a.snpc.edu.cn   \t2001:da8:4027:1::20\n   dns6b.snpc.edu.cn   \t2001:0da8:4027:1::21\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=snpc.edu.cn",
+  "address": [
+    "Xi'an, SN 710021",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.snpc.edu.cn",
+      "ip": "59.74.40.20"
+    },
+    {
+      "host": "dns2.snpc.edu.cn",
+      "ip": "59.74.40.21"
+    },
+    {
+      "host": "dns6a.snpc.edu.cn",
+      "ip": "2001:da8:4027:1::20",
+      "ipv6": "2001:da8:4027:1::20"
+    },
+    {
+      "host": "dns6b.snpc.edu.cn",
+      "ip": "2001:0da8:4027:1::21",
+      "ipv6": "2001:0da8:4027:1::21"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shaanxi Police College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:50:58+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "snpc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 393800; DNS resolver receipt: 2026-12-27T14:50:58+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

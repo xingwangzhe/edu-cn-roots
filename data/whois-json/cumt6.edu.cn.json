@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cumt6.edu.cn",
+  "type": "full_record",
+  "org_en": "China University of Mining and Technology",
+  "org_cn": null,
+  "domain_name": "CUMT6.EDU.CN",
+  "network_name": "CUMT-CN",
+  "admin_contact": "Yanxia Jiang (YJ26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cumt6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cumt6.edu.cn  ?\n\n\n\n\nChina University of Mining and Technology \n   Xuzhou, JS 221008\n   China\n\n   Domain Name: CUMT6.EDU.CN\n\n   Network Name:   CUMT-CN\n\n   Administrative Contact, Technical Contact:\n      Yanxia Jiang  (YJ26-CER) \n\n   Domain Servers in listed order:\n\n   dns.cumt6.edu.cn    \t2001:DA8:100D::2:FB\n   dns.cumt.edu.cn     \t202.119.200.10\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cumt6.edu.cn",
+  "address": [
+    "Xuzhou, JS 221008",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.cumt6.edu.cn",
+      "ip": "2001:DA8:100D::2:FB",
+      "ipv6": "2001:DA8:100D::2:FB"
+    },
+    {
+      "host": "dns.cumt.edu.cn",
+      "ip": "202.119.200.10"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "China University of Mining and Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:43+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.cumt.edu.cn; dns.cumt6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cumt6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 104715; DNS resolver receipt: 2026-12-27T14:47:43+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

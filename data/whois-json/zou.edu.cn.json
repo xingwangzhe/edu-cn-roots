@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zou.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhejiang Open University",
+  "org_cn": null,
+  "domain_name": "ZOU.EDU.CN",
+  "network_name": "ZJDD-CN",
+  "admin_contact": "Yixiang Zhang (YZ147-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zou.edu.cn  ?\n\n\n\n\nZhejiang Open University \n   hangZhou, ZJ 310012\n   China\n\n   Domain Name: ZOU.EDU.CN\n\n   Network Name:   ZJDD-CN\n\n   Administrative Contact, Technical Contact:\n      Yixiang Zhang  (YZ147-CER) \n\n   Domain Servers in listed order:\n\n   DNS.ZJTVU.EDU.CN    \t210.33.116.8\t2001:DA8:E036:0:210:33:116:8\n   SDNS.ZJTVU.EDU.CN   \t218.75.74.41\t2001:DA8:E036:0:10:100:21:21\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zou.edu.cn",
+  "address": [
+    "hangZhou, ZJ 310012",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.ZJTVU.EDU.CN",
+      "ip": "210.33.116.8",
+      "ipv6": "2001:DA8:E036:0:210:33:116:8"
+    },
+    {
+      "host": "SDNS.ZJTVU.EDU.CN",
+      "ip": "218.75.74.41",
+      "ipv6": "2001:DA8:E036:0:10:100:21:21"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhejiang Open University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 469698; DNS resolver receipt: 2026-12-27T14:52:12+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

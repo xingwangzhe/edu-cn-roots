@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "imou.edu.cn",
+  "type": "full_record",
+  "org_en": "Inner Mongolia Open University",
+  "org_cn": null,
+  "domain_name": "IMOU.EDU.CN",
+  "network_name": "IMRTVU-CN",
+  "admin_contact": "Shimeng Wang (SW57-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for imou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois imou.edu.cn  ?\n\n\n\n\nInner Mongolia Open University \n   Hohhot, NM 010010\n   China\n\n   Domain Name: IMOU.EDU.CN\n\n   Network Name:   IMRTVU-CN\n\n   Administrative Contact, Technical Contact:\n      Shimeng Wang  (SW57-CER) \n\n   Domain Servers in listed order:\n\n   ns1.imou.edu.cn     \t202.207.96.157\t2001:250:E0A:205::2\n   ns2.imou.edu.cn     \t202.207.96.158\t2001:250:E0A:205::3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=imou.edu.cn",
+  "address": [
+    "Hohhot, NM 010010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.imou.edu.cn",
+      "ip": "202.207.96.157",
+      "ipv6": "2001:250:E0A:205::2"
+    },
+    {
+      "host": "ns2.imou.edu.cn",
+      "ip": "202.207.96.158",
+      "ipv6": "2001:250:E0A:205::3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Inner Mongolia Open University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng-adult https://laosheng.top/fuwu/gaokao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:11.995006+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:53+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.imou.edu.cn; ns2.imou.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "imou.edu.cn; www.imou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 193535 | laosheng-adult / public hyperlink fact only / 294; DNS resolver receipt: 2026-12-27T14:45:53+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

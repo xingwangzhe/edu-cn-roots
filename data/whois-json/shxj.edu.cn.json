@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "shxj.edu.cn",
+  "type": "full_record",
+  "org_en": "上海行健职业学院",
+  "org_cn": null,
+  "domain_name": "SHXJ.EDU.CN",
+  "network_name": "SHXJ-CN",
+  "admin_contact": "Wei Bian (WB2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for shxj.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois shxj.edu.cn  ?\n\n\n\n\n上海行健职业学院 \n   Shanghai, SH 200072\n   China\n\n   Domain Name: SHXJ.EDU.CN\n\n   Network Name:   SHXJ-CN\n\n   Administrative Contact, Technical Contact:\n      Wei Bian  (WB2-CER) \n\n   Domain Servers in listed order:\n\n   dns.shxj.edu.cn     \t58.198.24.8\t2001:DA8:8023:1000:58:198:24:8\n   dns1.shxj.edu.cn    \t58.34.169.38\n   dns2.shxj.edu.cn    \t112.64.205.254\n   dns3.shxj.edu.cn    \t117.131.96.86\n   dns4.shxj.edu.cn    \t117.131.36.142\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=shxj.edu.cn",
+  "address": [
+    "Shanghai, SH 200072",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.shxj.edu.cn",
+      "ip": "58.198.24.8",
+      "ipv6": "2001:DA8:8023:1000:58:198:24:8"
+    },
+    {
+      "host": "dns1.shxj.edu.cn",
+      "ip": "58.34.169.38"
+    },
+    {
+      "host": "dns2.shxj.edu.cn",
+      "ip": "112.64.205.254"
+    },
+    {
+      "host": "dns3.shxj.edu.cn",
+      "ip": "117.131.96.86"
+    },
+    {
+      "host": "dns4.shxj.edu.cn",
+      "ip": "117.131.36.142"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "上海行健职业学院",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:43:49+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.shxj.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "shxj.edu.cn; www.shxj.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 367018 | lcandy2 / MIT / 上海 | daosword / CC-BY-4.0 / 712 | laosheng / public hyperlink fact only / 1063; DNS resolver receipt: 2026-12-27T14:43:49+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

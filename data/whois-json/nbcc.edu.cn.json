@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nbcc.edu.cn",
+  "type": "full_record",
+  "org_en": "Ningbo City College of Vocational Technology",
+  "org_cn": null,
+  "domain_name": "NBCC.EDU.CN",
+  "network_name": "NBCC-CN",
+  "admin_contact": "Huanqiang Bian (HB6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nbcc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nbcc.edu.cn  ?\n\n\n\n\nNingbo City College of Vocational Technology \n   Ningbo, ZJ 311300\n   China\n\n   Domain Name: NBCC.EDU.CN\n\n   Network Name:   NBCC-CN\n\n   Administrative Contact, Technical Contact:\n      Huanqiang Bian  (HB6-CER) \n\n   Domain Servers in listed order:\n\n   ns1.nbcc.edu.cn     \t60.190.19.122\t2001:250:6415::32\n   ns2.nbcc.edu.cn     \t42.247.33.30\t2001:250:6415::33\n   ns3.nbcc.edu.cn     \t60.12.29.68\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nbcc.edu.cn",
+  "address": [
+    "Ningbo, ZJ 311300",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.nbcc.edu.cn",
+      "ip": "60.190.19.122",
+      "ipv6": "2001:250:6415::32"
+    },
+    {
+      "host": "ns2.nbcc.edu.cn",
+      "ip": "42.247.33.30",
+      "ipv6": "2001:250:6415::33"
+    },
+    {
+      "host": "ns3.nbcc.edu.cn",
+      "ip": "60.12.29.68"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Ningbo City College of Vocational Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:53+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.nbcc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nbcc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 285354; DNS resolver receipt: 2026-12-27T14:49:53+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

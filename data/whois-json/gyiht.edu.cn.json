@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gyiht.edu.cn",
+  "type": "full_record",
+  "org_en": "Guiyang Institute of Humanities and Technology",
+  "org_cn": null,
+  "domain_name": "GYIHT.EDU.CN",
+  "network_name": "GYIHT-CN",
+  "admin_contact": "WenLiang Shan (WS11-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gyiht.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gyiht.edu.cn  ?\n\n\n\n\nGuiyang Institute of Humanities and Technology \n   Guiyang, GZ 550025\n   China\n\n   Domain Name: GYIHT.EDU.CN\n\n   Network Name:   GYIHT-CN\n\n   Administrative Contact:\n      WenLiang Shan  (WS11-CER) \n   Network Name:   GYIHT-CN\n\n   Technical Contact:\n      Zhang Wei  (ZW1-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gyiht.edu.cn",
+  "address": [
+    "Guiyang, GZ 550025",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.service.edu.cn",
+      "ip": "202.112.5.49",
+      "ipv6": "2001:da8:257:1111::8888"
+    },
+    {
+      "host": "ns2.service.edu.cn",
+      "ip": "202.112.4.49",
+      "ipv6": "2001:da8:257:2222::8888"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guiyang Institute of Humanities and Technology",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:49+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.service.edu.cn; ns2.service.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gyiht.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 125370; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189021; DNS resolver receipt: 2026-12-27T14:52:49+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

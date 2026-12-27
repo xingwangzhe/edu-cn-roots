@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zxx.edu.cn",
+  "type": "full_record",
+  "org_en": "Center for Educational and Resource Development，Ministry of Education,P.R.China(National Center for Educational Technology,NCET)",
+  "org_cn": null,
+  "domain_name": "ZXX.EDU.CN",
+  "network_name": "NCET-CN",
+  "admin_contact": "Huajun Liu (HL137-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zxx.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zxx.edu.cn  ?\n\n\n\n\nCenter for Educational and Resource Development，Ministry of Education,P.R.China(National Center for Educational Technology,NCET) \n   Beijing, BJ 100031\n   China\n\n   Domain Name: ZXX.EDU.CN\n\n   Network Name:   NCET-CN\n\n   Administrative Contact, Technical Contact:\n      Huajun Liu  (HL137-CER) \n\n   Domain Servers in listed order:\n\n   DNS.ZXX.EDU.CN      \t202.38.109.35\t2001:250:c006::35\n   dns2.zxx.edu.cn     \t101.4.62.203\t2001:250:62::203\n   NS2.CERNET.NET      \t103.137.60.203\t2001:dd9::203\n   vip3.alidns.com     \t121.40.6.163\t8.129.152.245\t47.116.84.178\t39.103.26.212\t47.108.36.163\t140.205.1.5\n   vip4.alidns.com     \t121.40.6.164\t8.129.152.246\t47.116.84.179\t39.103.26.213\t47.108.36.164\t140.205.1.6\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zxx.edu.cn",
+  "address": [
+    "Beijing, BJ 100031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.ZXX.EDU.CN",
+      "ip": "202.38.109.35",
+      "ipv6": "2001:250:c006::35"
+    },
+    {
+      "host": "dns2.zxx.edu.cn",
+      "ip": "101.4.62.203",
+      "ipv6": "2001:250:62::203"
+    },
+    {
+      "host": "NS2.CERNET.NET",
+      "ip": "103.137.60.203",
+      "ipv6": "2001:dd9::203"
+    },
+    {
+      "host": "vip3.alidns.com",
+      "ip": "121.40.6.163",
+      "addresses": [
+        "121.40.6.163",
+        "8.129.152.245",
+        "47.116.84.178",
+        "39.103.26.212",
+        "47.108.36.163",
+        "140.205.1.5"
+      ]
+    },
+    {
+      "host": "vip4.alidns.com",
+      "ip": "121.40.6.164",
+      "addresses": [
+        "121.40.6.164",
+        "8.129.152.246",
+        "47.116.84.179",
+        "39.103.26.213",
+        "47.108.36.164",
+        "140.205.1.6"
+      ]
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Center for Educational and Resource Development，Ministry of Education,P.R.China(National Center for Educational Technology,NCET)",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:09+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.zxx.edu.cn; dns2.zxx.edu.cn; ns2.cernet.net; ns3.cernet.net; vip3.alidns.com; vip4.alidns.com",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zxx.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 470832; DNS resolver receipt: 2026-12-27T14:52:09+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

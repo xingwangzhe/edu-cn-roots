@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hosting.edu.cn",
+  "type": "full_record",
+  "org_en": "CERNET Co.",
+  "org_cn": null,
+  "domain_name": "HOSTING.EDU.CN",
+  "network_name": "IDCVIP-CN",
+  "admin_contact": "Xinman Li (XL76-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hosting.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hosting.edu.cn  ?\n\n\n\n\nCERNET Co. \n   Beijing, BJ 100084\n   China\n\n   Domain Name: HOSTING.EDU.CN\n\n   Network Name:   IDCVIP-CN\n\n   Administrative Contact, Technical Contact:\n      Xinman Li  (XL76-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hosting.edu.cn  \t121.194.2.51\t2001:DA8:20D:40d2::151\n   ns2.hosting.edu.cn  \t121.194.2.55\t2001:DA8:20D:40d2::155\n   ns3.hosting.edu.cn  \t121.194.13.154\n   ns4.hosting.edu.cn  \t121.194.13.155\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hosting.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hosting.edu.cn",
+      "ip": "121.194.2.51",
+      "ipv6": "2001:DA8:20D:40d2::151"
+    },
+    {
+      "host": "ns2.hosting.edu.cn",
+      "ip": "121.194.2.55",
+      "ipv6": "2001:DA8:20D:40d2::155"
+    },
+    {
+      "host": "ns3.hosting.edu.cn",
+      "ip": "121.194.13.154"
+    },
+    {
+      "host": "ns4.hosting.edu.cn",
+      "ip": "121.194.13.155"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "CERNET Co.",
+    "collected_from": "Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:55:45+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.cernet.com; ns2.cernet.com",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hosting.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 157203; DNS resolver receipt: 2026-12-27T14:55:45+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

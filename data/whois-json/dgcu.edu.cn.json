@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "dgcu.edu.cn",
+  "type": "full_record",
+  "org_en": "Dongguan City College",
+  "org_cn": null,
+  "domain_name": "DGCU.EDU.CN",
+  "network_name": "CCDGUT-CN",
+  "admin_contact": "XianLong Chen (XC49-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for dgcu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois dgcu.edu.cn  ?\n\n\n\n\nDongguan City College \n   Dongguan, GD 523419\n   China\n\n   Domain Name: DGCU.EDU.CN\n\n   Network Name:   CCDGUT-CN\n\n   Administrative Contact, Technical Contact:\n      XianLong Chen  (XC49-CER) \n\n   Domain Servers in listed order:\n\n   ns1.dgcu.edu.cn     \t218.16.63.155\t2001:da8:2026:10::106\n   ns2.dgcu.edu.cn     \t218.16.63.156\t2001:da8:2026:10::107\n   ns3.dgcu.edu.cn     \t42.247.7.178\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=dgcu.edu.cn",
+  "address": [
+    "Dongguan, GD 523419",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.dgcu.edu.cn",
+      "ip": "218.16.63.155",
+      "ipv6": "2001:da8:2026:10::106"
+    },
+    {
+      "host": "ns2.dgcu.edu.cn",
+      "ip": "218.16.63.156",
+      "ipv6": "2001:da8:2026:10::107"
+    },
+    {
+      "host": "ns3.dgcu.edu.cn",
+      "ip": "42.247.7.178"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Dongguan City College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:44:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "dgcu.edu.cn; www.dgcu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 112439 | lcandy2 / MIT / 广东 | laosheng / public hyperlink fact only / 2444; DNS resolver receipt: 2026-12-27T14:44:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

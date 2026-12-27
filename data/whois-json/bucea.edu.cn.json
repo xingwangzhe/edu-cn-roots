@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bucea.edu.cn",
   "metadata": {
     "organization_or_record_name": "Beijing University of Civil Engineering and Architecture",
@@ -34,10 +34,10 @@
     "A_records": "10.90.2.183",
     "AAAA_records": "",
     "NS_records": "dns2.bucea.edu.cn; dns1.bucea.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "app.bucea.edu.cn; door.bucea.edu.cn; img.weixin.bucea.edu.cn; weixin.bucea.edu.cn; www.bucea.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for bucea.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bucea.edu.cn  ?\n\n\n\n\nBeijing University of Civil Engineering and Architecture \n   Beijing, BJ 100044\n   China\n\n   Domain Name: BUCEA.EDU.CN\n\n   Network Name:   BICEA-CN\n\n   Administrative Contact, Technical Contact:\n      Yanlong Ren  (YR7-CER) \n\n   Domain Servers in listed order:\n\n   dns1.bucea.edu.cn   \t219.242.56.10\t2001:da8:241:d685::16\n   dns2.bucea.edu.cn   \t211.145.48.2\t2001:da8:241:d685::15\n\n\n\n\n\n\n"

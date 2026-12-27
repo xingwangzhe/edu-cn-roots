@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ceae.edu.cn",
+  "type": "full_record",
+  "org_en": "National Academy Of Education Administration",
+  "org_cn": null,
+  "domain_name": "CEAE.EDU.CN",
+  "network_name": "NAEA-CN",
+  "admin_contact": "Ming Liu (ML30-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ceae.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ceae.edu.cn  ?\n\n\n\n\nNational Academy Of Education Administration \n   Beijing, BJ 102600\n   China\n\n   Domain Name: CEAE.EDU.CN\n\n   Network Name:   NAEA-CN\n\n   Administrative Contact:\n      Ming Liu  (ML30-CER) \n   Network Name:   NAEA-CN\n\n   Technical Contact:\n      Shenghua Tang  (ST6-CER) \n\n   Domain Servers in listed order:\n\n   dns1.resource.edu.cn\t202.205.109.1\t2001:da8:20d:22::8\n   dns2.resource.edu.cn\t202.205.109.10\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ceae.edu.cn",
+  "address": [
+    "Beijing, BJ 102600",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.resource.edu.cn",
+      "ip": "202.205.109.1",
+      "ipv6": "2001:da8:20d:22::8"
+    },
+    {
+      "host": "dns2.resource.edu.cn",
+      "ip": "202.205.109.10"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "National Academy Of Education Administration",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:08+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.resource.edu.cn; dns2.resource.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ceae.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 59669; DNS resolver receipt: 2026-12-27T14:47:08+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

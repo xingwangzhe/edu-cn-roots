@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cityu.edu.cn",
+  "type": "full_record",
+  "org_en": "City University of Hong Kong",
+  "org_cn": null,
+  "domain_name": "CITYU.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Adams Chan (AC4-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cityu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cityu.edu.cn  ?\n\n\n\n\nCity University of Hong Kong \n   Hong, HK 000000\n   China\n\n   Domain Name: CITYU.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact:\n      Adams Chan  (AC4-CER) \n   Network Name:   \n\n   Technical Contact:\n      Cyril Ha  (CH31-CER) \n\n   Domain Servers in listed order:\n\n   spain.cityu.edu.hk  \t144.214.2.1\n   cpccspc.cityu.edu.hk\t144.214.5.254\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cityu.edu.cn",
+  "address": [
+    "Hong, HK 000000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "spain.cityu.edu.hk",
+      "ip": "144.214.2.1"
+    },
+    {
+      "host": "cpccspc.cityu.edu.hk",
+      "ip": "144.214.5.254"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "City University of Hong Kong",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "cpccux0.cityu.edu.hk; dns1.cityu.edu.hk; dns2.cityu.edu.hk; vax.cityu.edu.hk",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cityu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 70034; DNS resolver receipt: 2026-12-27T14:47:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

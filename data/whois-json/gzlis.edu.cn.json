@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gzlis.edu.cn",
+  "type": "full_record",
+  "org_en": "Light Industry School Of Guangzhou",
+  "org_cn": null,
+  "domain_name": "GZLIS.EDU.CN",
+  "network_name": "GLIS-CN",
+  "admin_contact": "Renbo Yang (RY2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gzlis.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gzlis.edu.cn  ?\n\n\n\n\nLight Industry School Of Guangzhou \n   Guangzhou, GD 510650\n   China\n\n   Domain Name: GZLIS.EDU.CN\n\n   Network Name:   GLIS-CN\n\n   Administrative Contact:\n      Renbo Yang  (RY2-CER) \n   Network Name:   GLIS-CN\n\n   Technical Contact:\n      Shikun Ye  (SY13-CER) \n\n   Domain Servers in listed order:\n\n   GZLIS.GZLIS.EDU.CN  \t211.66.209.74\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gzlis.edu.cn",
+  "address": [
+    "Guangzhou, GD 510650",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "GZLIS.GZLIS.EDU.CN",
+      "ip": "211.66.209.74"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Light Industry School Of Guangzhou",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:48:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gzlis.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 164311; DNS resolver receipt: 2026-12-27T14:48:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

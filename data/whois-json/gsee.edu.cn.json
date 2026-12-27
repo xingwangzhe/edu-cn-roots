@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gsee.edu.cn",
+  "type": "full_record",
+  "org_en": "Gansu Provincial Office of Self-taught Higher Education",
+  "org_cn": null,
+  "domain_name": "GSEE.EDU.CN",
+  "network_name": "GSEO-CN",
+  "admin_contact": "Heping Wei (HW2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gsee.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gsee.edu.cn  ?\n\n\n\n\nGansu Provincial Office of Self-taught Higher Education \n   Lanzhou, GS 730010\n   China\n\n   Domain Name: GSEE.EDU.CN\n\n   Network Name:   GSEO-CN\n\n   Administrative Contact, Technical Contact:\n      Heping Wei  (HW2-CER) \n\n   Domain Servers in listed order:\n\n   mdns.gsee.edu.cn    \t210.26.32.1\n   ns1.gs.edu.cn       \t202.201.89.131\t2001:DA8:C001:B1::131\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gsee.edu.cn",
+  "address": [
+    "Lanzhou, GS 730010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "mdns.gsee.edu.cn",
+      "ip": "210.26.32.1"
+    },
+    {
+      "host": "ns1.gs.edu.cn",
+      "ip": "202.201.89.131",
+      "ipv6": "2001:DA8:C001:B1::131"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gansu Provincial Office of Self-taught Higher Education",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:54:59+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gsee.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188916; DNS resolver receipt: 2026-12-27T14:54:59+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

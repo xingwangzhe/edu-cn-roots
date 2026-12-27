@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gswzy.edu.cn",
+  "type": "full_record",
+  "org_en": "Gansu College of Health Professions",
+  "org_cn": null,
+  "domain_name": "GSWZY.EDU.CN",
+  "network_name": "GSWZY-CN",
+  "admin_contact": "Ryan Zhou (RZ22-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gswzy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gswzy.edu.cn  ?\n\n\n\n\nGansu College of Health Professions \n   Lanzhou, GS 730207\n   China\n\n   Domain Name: GSWZY.EDU.CN\n\n   Network Name:   GSWZY-CN\n\n   Administrative Contact, Technical Contact:\n      Ryan Zhou  (RZ22-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gs.edu.cn       \t202.201.89.131\t2001:DA8:C001:B1::131\n   ns2.gs.edu.cn       \t202.201.89.132\t2001:DA8:C001:B1::53\n   ns1.gswzy.edu.cn    \t42.247.108.58\t2001:250:1428:8::58\n   ns2.gswzy.edu.cn    \t42.247.108.59\t2001:250:1428:8::59\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gswzy.edu.cn",
+  "address": [
+    "Lanzhou, GS 730207",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gs.edu.cn",
+      "ip": "202.201.89.131",
+      "ipv6": "2001:DA8:C001:B1::131"
+    },
+    {
+      "host": "ns2.gs.edu.cn",
+      "ip": "202.201.89.132",
+      "ipv6": "2001:DA8:C001:B1::53"
+    },
+    {
+      "host": "ns1.gswzy.edu.cn",
+      "ip": "42.247.108.58",
+      "ipv6": "2001:250:1428:8::58"
+    },
+    {
+      "host": "ns2.gswzy.edu.cn",
+      "ip": "42.247.108.59",
+      "ipv6": "2001:250:1428:8::59"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gansu College of Health Professions",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:05+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.gswzy.edu.cn; ns1.gs.edu.cn; ns2.gs.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gswzy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 162195; DNS resolver receipt: 2026-12-27T14:48:05+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

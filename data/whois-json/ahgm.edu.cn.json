@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ahgm.edu.cn",
+  "type": "full_record",
+  "org_en": "AnHui Vocational College Of Industry & Commerce",
+  "org_cn": null,
+  "domain_name": "AHGM.EDU.CN",
+  "network_name": "AHGM-CN",
+  "admin_contact": "Jianguo Cao (JC68-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ahgm.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ahgm.edu.cn  ?\n\n\n\n\nAnHui Vocational College Of Industry & Commerce \n   Huainan, AH 232007\n   China\n\n   Domain Name: AHGM.EDU.CN\n\n   Network Name:   AHGM-CN\n\n   Administrative Contact, Technical Contact:\n      Jianguo Cao  (JC68-CER) \n\n   Domain Servers in listed order:\n\n   ns1.ahgm.edu.cn     \t210.45.224.14\t2001:da8:d800:300::14\n   ns2.ahgm.edu.cn     \t210.45.224.15\t2001:da8:d800:300::15\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ahgm.edu.cn",
+  "address": [
+    "Huainan, AH 232007",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.ahgm.edu.cn",
+      "ip": "210.45.224.14",
+      "ipv6": "2001:da8:d800:300::14"
+    },
+    {
+      "host": "ns2.ahgm.edu.cn",
+      "ip": "210.45.224.15",
+      "ipv6": "2001:da8:d800:300::15"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "AnHui Vocational College Of Industry & Commerce",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:44+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.ahgm.edu.cn; ns2.ahgm.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ahgm.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 8576; DNS resolver receipt: 2026-12-27T14:46:44+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

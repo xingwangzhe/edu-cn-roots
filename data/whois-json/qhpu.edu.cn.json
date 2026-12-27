@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "qhpu.edu.cn",
+  "type": "full_record",
+  "org_en": "Qinghai Polytechnic University",
+  "org_cn": null,
+  "domain_name": "QHPU.EDU.CN",
+  "network_name": "QHJZY-CN",
+  "admin_contact": "Jianmin Hu (JH1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for qhpu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois qhpu.edu.cn  ?\n\n\n\n\nQinghai Polytechnic University \n   Xining, QH 810003\n   China\n\n   Domain Name: QHPU.EDU.CN\n\n   Network Name:   QHJZY-CN\n\n   Administrative Contact, Technical Contact:\n      Jianmin Hu  (JH1-CER) \n\n   Domain Servers in listed order:\n\n   dns1.qhpu.edu.cn    \t219.247.199.9\t2001:250:1e03:108::199:9\n   dns2.qhpu.edu.cn    \t219.247.199.8\t2001:250:1e03:108::199:8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=qhpu.edu.cn",
+  "address": [
+    "Xining, QH 810003",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.qhpu.edu.cn",
+      "ip": "219.247.199.9",
+      "ipv6": "2001:250:1e03:108::199:9"
+    },
+    {
+      "host": "dns2.qhpu.edu.cn",
+      "ip": "219.247.199.8",
+      "ipv6": "2001:250:1e03:108::199:8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Qinghai Polytechnic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.qhpu.edu.cn; dns2.qhpu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "qhpu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 330841; DNS resolver receipt: 2026-12-27T14:50:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

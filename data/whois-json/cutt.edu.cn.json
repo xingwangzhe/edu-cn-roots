@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cutt.edu.cn",
+  "type": "full_record",
+  "org_en": "Science and Technology Development Center of the Ministry of",
+  "org_cn": null,
+  "domain_name": "CUTT.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Jie Yuan (JY30-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cutt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cutt.edu.cn  ?\n\n\n\n\nScience and Technology Development Center of the Ministry of \n   Beijing, BJ 100080\n   China\n\n   Domain Name: CUTT.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Jie Yuan  (JY30-CER) \n\n   Domain Servers in listed order:\n\n   dns.xanet.edu.cn    \t202.112.11.130\n   xanoc.xanet.edu.cn  \t202.112.11.139\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cutt.edu.cn",
+  "address": [
+    "Beijing, BJ 100080",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.xanet.edu.cn",
+      "ip": "202.112.11.130"
+    },
+    {
+      "host": "xanoc.xanet.edu.cn",
+      "ip": "202.112.11.139"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Science and Technology Development Center of the Ministry of",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:00:15+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cutt.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7180493; DNS resolver receipt: 2026-12-27T15:00:15+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

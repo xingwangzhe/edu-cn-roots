@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hbfs.edu.cn",
+  "type": "full_record",
+  "org_en": "College Of Law & Business, Of Hubei University of Econmics",
+  "org_cn": null,
+  "domain_name": "HBFS.EDU.CN",
+  "network_name": "CLHUE-CN",
+  "admin_contact": "Rong Fan (RF2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hbfs.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hbfs.edu.cn  ?\n\n\n\n\nCollege Of Law & Business, Of Hubei University of Econmics \n   WUHAN, HB 430205\n   China\n\n   Domain Name: HBFS.EDU.CN\n\n   Network Name:   CLHUE-CN\n\n   Administrative Contact, Technical Contact:\n      Rong Fan  (RF2-CER) \n\n   Domain Servers in listed order:\n\n   dns.hbue.edu.cn     \t218.197.80.8\t2001:DA8:3005:8888::8\n   dns1.hbue.edu.cn    \t218.197.80.18\t2001:DA8:3005:8888::18\n   dns2.hbue.edu.cn    \t183.95.135.124\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hbfs.edu.cn",
+  "address": [
+    "WUHAN, HB 430205",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.hbue.edu.cn",
+      "ip": "218.197.80.8",
+      "ipv6": "2001:DA8:3005:8888::8"
+    },
+    {
+      "host": "dns1.hbue.edu.cn",
+      "ip": "218.197.80.18",
+      "ipv6": "2001:DA8:3005:8888::18"
+    },
+    {
+      "host": "dns2.hbue.edu.cn",
+      "ip": "183.95.135.124"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "College Of Law & Business, Of Hubei University of Econmics",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:42:48+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.hbue.edu.cn; dns2.hbue.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hbfs.edu.cn; www.hbfs.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 167471 | lcandy2 / MIT / 湖北 | daosword / CC-BY-4.0 / 1690 | laosheng / public hyperlink fact only / 2124; DNS resolver receipt: 2026-12-27T14:42:48+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cernet2005.edu.cn",
+  "type": "full_record",
+  "org_en": "Dalian University of Technology",
+  "org_cn": null,
+  "domain_name": "CERNET2005.EDU.CN",
+  "network_name": "DLUTF-CN",
+  "admin_contact": "YingZhuang Li (YL3-CN)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cernet2005.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cernet2005.edu.cn  ?\n\n\n\n\nDalian University of Technology \n   Dalian, LN 116024\n   China\n\n   Domain Name: CERNET2005.EDU.CN\n\n   Network Name:   DLUTF-CN\n\n   Administrative Contact, Technical Contact:\n      YingZhuang Li  (YL3-CN) \n\n   Domain Servers in listed order:\n\n   dns1.dlut.edu.cn    \t202.118.66.8\n   dns2.dlut.edu.cn    \t202.118.66.6\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cernet2005.edu.cn",
+  "address": [
+    "Dalian, LN 116024",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.dlut.edu.cn",
+      "ip": "202.118.66.8"
+    },
+    {
+      "host": "dns2.dlut.edu.cn",
+      "ip": "202.118.66.6"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Dalian University of Technology",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:54:06+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "cedrus.dlut.edu.cn; gingko.dlut.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cernet2005.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188329; DNS resolver receipt: 2026-12-27T14:54:06+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

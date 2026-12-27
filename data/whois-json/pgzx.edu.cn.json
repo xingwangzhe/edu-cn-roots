@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pgzx.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "教育部高等教育教学评估中心",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20050308",
+  "raw_note": "域名 pgzx.edu.cn  已于20050308 在CERNIC注册 [教育部高等教育教学评估中心]",
+  "raw_text": "\nWhois Results for pgzx.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pgzx.edu.cn  ?\n\n\n\n域名 pgzx.edu.cn  已于20050308 在CERNIC注册 [教育部高等教育教学评估中心]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pgzx.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "教育部高等教育教学评估中心",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:57:15+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pgzx.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190381; DNS resolver receipt: 2026-12-27T14:57:15+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

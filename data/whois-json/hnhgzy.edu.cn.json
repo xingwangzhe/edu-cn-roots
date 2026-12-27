@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hnhgzy.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Chemical Vocational Technology College",
+  "org_cn": null,
+  "domain_name": "HNHGZY.EDU.CN",
+  "network_name": "HUNCVTC-CN",
+  "admin_contact": "Wuliang Guo (SG7-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hnhgzy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hnhgzy.edu.cn  ?\n\n\n\n\nHunan Chemical Vocational Technology College \n   Zhuzhou, HN 412000\n   China\n\n   Domain Name: HNHGZY.EDU.CN\n\n   Network Name:   HUNCVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Wuliang Guo  (SG7-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.HNHGZY.EDU.CN  \t210.43.44.4\t2001:250:4404::4\n   DNS2.HNHGZY.EDU.CN  \t42.247.100.1\n   DNS3.HNHGZY.EDU.CN  \t42.247.100.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hnhgzy.edu.cn",
+  "address": [
+    "Zhuzhou, HN 412000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.HNHGZY.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    },
+    {
+      "host": "DNS2.HNHGZY.EDU.CN",
+      "ip": "42.247.100.1"
+    },
+    {
+      "host": "DNS3.HNHGZY.EDU.CN",
+      "ip": "42.247.100.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Chemical Vocational Technology College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:46+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hn.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hnhgzy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172480; DNS resolver receipt: 2026-12-27T14:48:46+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

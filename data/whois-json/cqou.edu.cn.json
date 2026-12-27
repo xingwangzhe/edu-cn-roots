@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cqou.edu.cn",
+  "type": "full_record",
+  "org_en": "Chongqing Open University",
+  "org_cn": null,
+  "domain_name": "CQOU.EDU.CN",
+  "network_name": "CQRTVU-CN",
+  "admin_contact": "Li Zhang (LZ102-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cqou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cqou.edu.cn  ?\n\n\n\n\nChongqing Open University \n   Chongqing, CQ 400052\n   China\n\n   Domain Name: CQOU.EDU.CN\n\n   Network Name:   CQRTVU-CN\n\n   Administrative Contact, Technical Contact:\n      Li Zhang  (LZ102-CER) \n\n   Domain Servers in listed order:\n\n   dns1.cqou.edu.cn    \t219.221.49.65\t2001:250:241b:1:221:7:75:12\n   dns2.cqou.edu.cn    \t221.7.75.12\t2001:250:241b:1:221:7:75:12\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cqou.edu.cn",
+  "address": [
+    "Chongqing, CQ 400052",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.cqou.edu.cn",
+      "ip": "219.221.49.65",
+      "ipv6": "2001:250:241b:1:221:7:75:12"
+    },
+    {
+      "host": "dns2.cqou.edu.cn",
+      "ip": "221.7.75.12",
+      "ipv6": "2001:250:241b:1:221:7:75:12"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chongqing Open University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "no_public_answer (Google Public DNS; 2026-12-27T14:47:36+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cqou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 101190; DNS resolver receipt: 2026-12-27T14:47:36+08:00 (Google Public DNS).; A observed 0 public and 0 non-public answers (addresses deliberately not retained); AAAA observed 0 public and 0 non-public answers (addresses deliberately not retained); CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

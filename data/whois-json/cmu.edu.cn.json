@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cmu.edu.cn",
   "metadata": {
     "organization_or_record_name": "China Medical University",
@@ -34,10 +34,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "ns2.cmu.edu.cn; ns1.cmu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.cmu.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for cmu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cmu.edu.cn  ?\n\n\n\n\nChina Medical University \n   Shenyang, LN 110122\n   China\n\n   Domain Name: CMU.EDU.CN\n\n   Network Name:   CMU-CN\n\n   Administrative Contact, Technical Contact:\n      Wenyu Zhang  (WZ63-CER) \n\n   Domain Servers in listed order:\n\n   NS1.CMU.EDU.CN      \t202.118.40.2\t2001:da8:9004:101::2\n   NS2.CMU.EDU.CN      \t202.118.40.4\t2001:da8:9004:101::4\n\n\n\n\n\n\n"

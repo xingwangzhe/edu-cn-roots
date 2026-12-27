@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cuba.edu.cn",
+  "type": "full_record",
+  "org_en": "Basketball Branch of Federation University Sports of China",
+  "org_cn": null,
+  "domain_name": "CUBA.EDU.CN",
+  "network_name": "SJTU-CN",
+  "admin_contact": "Yang Dong (YD28-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cuba.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cuba.edu.cn  ?\n\n\n\n\nBasketball Branch of Federation University Sports of China \n   Shanghai, SH 200030\n   China\n\n   Domain Name: CUBA.EDU.CN\n\n   Network Name:   SJTU-CN\n\n   Administrative Contact, Technical Contact:\n      Yang Dong  (YD28-CER) \n\n   Domain Servers in listed order:\n\n   dns1.cuba.edu.cn    \t202.120.1.50\n   dns2.cuba.edu.cn    \t202.120.1.51\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cuba.edu.cn",
+  "address": [
+    "Shanghai, SH 200030",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.cuba.edu.cn",
+      "ip": "202.120.1.50"
+    },
+    {
+      "host": "dns2.cuba.edu.cn",
+      "ip": "202.120.1.51"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Basketball Branch of Federation University Sports of China",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:54:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cuba.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188543; DNS resolver receipt: 2026-12-27T14:54:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

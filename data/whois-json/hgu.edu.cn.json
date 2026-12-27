@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hgu.edu.cn",
+  "type": "full_record",
+  "org_en": "Hebei Geology University",
+  "org_cn": null,
+  "domain_name": "HGU.EDU.CN",
+  "network_name": "SJZEU-CN",
+  "admin_contact": "Chao Wang (CW50-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hgu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hgu.edu.cn  ?\n\n\n\n\nHebei Geology University \n   Shijiazhuang, HE 050031\n   China\n\n   Domain Name: HGU.EDU.CN\n\n   Network Name:   SJZEU-CN\n\n   Administrative Contact, Technical Contact:\n      Chao Wang  (CW50-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.HGU.EDU.CN     \t202.206.144.4\t2001:250:83d:1000::4\n   DNS2.HGU.EDU.CN     \t202.206.144.5\t2001:250:83d:1000::5\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hgu.edu.cn",
+  "address": [
+    "Shijiazhuang, HE 050031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.HGU.EDU.CN",
+      "ip": "202.206.144.4",
+      "ipv6": "2001:250:83d:1000::4"
+    },
+    {
+      "host": "DNS2.HGU.EDU.CN",
+      "ip": "202.206.144.5",
+      "ipv6": "2001:250:83d:1000::5"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hebei Geology University",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json; swot https://github.com/JetBrains/swot/blob/39a24e23eb74ad39fd2d60e6c5598e878d4b1fa3/lib/domains/cn/edu/hgu.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:41:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.hgu.edu.cn; dns2.hgu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hgu.edu.cn; www.hgu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 169963 | lcandy2 / MIT / 河北 | daosword / CC-BY-4.0 / 152 | swot / MIT / not specified | laosheng / public hyperlink fact only / 495; DNS resolver receipt: 2026-12-27T14:41:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

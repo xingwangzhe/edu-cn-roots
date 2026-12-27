@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gyu.edu.cn",
+  "type": "full_record",
+  "org_en": "Guiyang University",
+  "org_cn": null,
+  "domain_name": "GYU.EDU.CN",
+  "network_name": "GYJZU-CN",
+  "admin_contact": "Zhicheng Chai (ZC26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gyu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gyu.edu.cn  ?\n\n\n\n\nGuiyang University \n   Guiyang, GZ 550005\n   China\n\n   Domain Name: GYU.EDU.CN\n\n   Network Name:   GYJZU-CN\n\n   Administrative Contact, Technical Contact:\n      Zhicheng Chai  (ZC26-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.GYU.EDU.CN     \t218.194.240.33\n   DNS2.GYU.EDU.CN     \t218.194.241.1\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gyu.edu.cn",
+  "address": [
+    "Guiyang, GZ 550005",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.GYU.EDU.CN",
+      "ip": "218.194.240.33"
+    },
+    {
+      "host": "DNS2.GYU.EDU.CN",
+      "ip": "218.194.241.1"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guiyang University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:15+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gyu.edu.cn; ns2.gyu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gyu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 164166; DNS resolver receipt: 2026-12-27T14:48:15+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

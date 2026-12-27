@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ycac.edu.cn",
+  "type": "full_record",
+  "org_en": "Yancheng Agricultural College",
+  "org_cn": null,
+  "domain_name": "YCAC.EDU.CN",
+  "network_name": "YCAC-CN",
+  "admin_contact": "Shen Zhang (SZ74-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ycac.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ycac.edu.cn  ?\n\n\n\n\nYancheng Agricultural College \n   Yancheng, JS 224051\n   China\n\n   Domain Name: YCAC.EDU.CN\n\n   Network Name:   YCAC-CN\n\n   Administrative Contact:\n      Shen Zhang  (SZ74-CER) \n   Network Name:   YCAC-CN\n\n   Technical Contact:\n      Wei Wei  (WW20-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hosting.edu.cn  \t121.194.2.51\t2001:DA8:20D:40d2::151\n   ns2.hosting.edu.cn  \t121.194.2.55\t2001:DA8:20D:40d2::155\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ycac.edu.cn",
+  "address": [
+    "Yancheng, JS 224051",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hosting.edu.cn",
+      "ip": "121.194.2.51",
+      "ipv6": "2001:DA8:20D:40d2::151"
+    },
+    {
+      "host": "ns2.hosting.edu.cn",
+      "ip": "121.194.2.55",
+      "ipv6": "2001:DA8:20D:40d2::155"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yancheng Agricultural College",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:53:19+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.hosting.edu.cn; ns2.hosting.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ycac.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 125358; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191569; DNS resolver receipt: 2026-12-27T14:53:19+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

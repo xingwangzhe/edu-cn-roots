@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zjjc.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhangjiajie College",
+  "org_cn": null,
+  "domain_name": "ZJJC.EDU.CN",
+  "network_name": "ZJJC-CN",
+  "admin_contact": "Jinxia Gao (JG1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zjjc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zjjc.edu.cn  ?\n\n\n\n\nZhangjiajie College \n   Zhangjiajie, HN 427000\n   China\n\n   Domain Name: ZJJC.EDU.CN\n\n   Network Name:   ZJJC-CN\n\n   Administrative Contact, Technical Contact:\n      Jinxia Gao  (JG1-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.ZJJC.EDU.CN    \t210.43.44.4\t2001:250:4404::4\n   DNS2.ZJJC.EDU.CN    \t42.247.98.49\n   DNS3.ZJJC.EDU.CN    \t42.247.98.50\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zjjc.edu.cn",
+  "address": [
+    "Zhangjiajie, HN 427000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.ZJJC.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    },
+    {
+      "host": "DNS2.ZJJC.EDU.CN",
+      "ip": "42.247.98.49"
+    },
+    {
+      "host": "DNS3.ZJJC.EDU.CN",
+      "ip": "42.247.98.50"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhangjiajie College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hn.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.zjjc.edu.cn; zjjc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 469174 | laosheng / public hyperlink fact only / 2269; DNS resolver receipt: 2026-12-27T14:46:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

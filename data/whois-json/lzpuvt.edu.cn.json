@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "lzpuvt.edu.cn",
+  "type": "full_record",
+  "org_en": "Lanzhou Petrochemical University of Vocational Technology",
+  "org_cn": null,
+  "domain_name": "LZPUVT.EDU.CN",
+  "network_name": "LZPCVT-CN",
+  "admin_contact": "Liang Zhou (LZ112-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for lzpuvt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois lzpuvt.edu.cn  ?\n\n\n\n\nLanzhou Petrochemical University of Vocational Technology \n   Lanzhou, GS 730060\n   China\n\n   Domain Name: LZPUVT.EDU.CN\n\n   Network Name:   LZPCVT-CN\n\n   Administrative Contact, Technical Contact:\n      Liang Zhou  (LZ112-CER) \n\n   Domain Servers in listed order:\n\n   dns1.lzpuvt.edu.cn  \t59.76.156.6\t2001:250:1413:1::2:6\n   dns2.lzpuvt.edu.cn  \t59.76.156.8\t2001:250:1413:1::2:8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=lzpuvt.edu.cn",
+  "address": [
+    "Lanzhou, GS 730060",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.lzpuvt.edu.cn",
+      "ip": "59.76.156.6",
+      "ipv6": "2001:250:1413:1::2:6"
+    },
+    {
+      "host": "dns2.lzpuvt.edu.cn",
+      "ip": "59.76.156.8",
+      "ipv6": "2001:250:1413:1::2:8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Lanzhou Petrochemical University of Vocational Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:42+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.lzpuvt.edu.cn; dns2.lzpuvt.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "lzpuvt.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 244301; DNS resolver receipt: 2026-12-27T14:49:42+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

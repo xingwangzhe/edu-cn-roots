@@ -23,7 +23,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=wsyu.edu.cn",
   "metadata": {
     "organization_or_record_name": "Wuchang Shouyi University",
@@ -33,10 +33,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "dns.wsyu.edu.cn; dns2.wsyu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.wsyu.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for wsyu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois wsyu.edu.cn  ?\n\n\n\n\nWuchang Shouyi University \n   Wuhan, HB 430064\n   China\n\n   Domain Name: WSYU.EDU.CN\n\n   Network Name:   HUSTWC-CN\n\n   Administrative Contact, Technical Contact:\n      Ying Zhao  (YZ146-CER) \n\n   Domain Servers in listed order:\n\n   dns.wsyu.edu.cn     \t218.199.144.8\t2001:DA8:303C:200:218:199:144:8\n   dns2.wsyu.edu.cn    \t219.140.64.132\n\n\n\n\n\n\n"

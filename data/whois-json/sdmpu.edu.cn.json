@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sdmpu.edu.cn",
+  "type": "full_record",
+  "org_en": "ShanDong Medical and Pharmaceutical University",
+  "org_cn": null,
+  "domain_name": "SDMPU.EDU.CN",
+  "network_name": "BZMC-CN",
+  "admin_contact": "Kun Han (KH8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sdmpu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sdmpu.edu.cn  ?\n\n\n\n\nShanDong Medical and Pharmaceutical University \n   Yantai, SD 264003\n   China\n\n   Domain Name: SDMPU.EDU.CN\n\n   Network Name:   BZMC-CN\n\n   Administrative Contact:\n      Kun Han  (KH8-CER) \n   Network Name:   BZMC-CN\n\n   Technical Contact:\n      Yanning Cao  (YC86-CER) \n\n   Domain Servers in listed order:\n\n   dns1.sdmpu.edu.cn   \t211.87.240.1\t240c:ca0f:0:0:240::2\n   dns2.sdmpu.edu.cn   \t211.87.240.2\t240c:ca0f:0:0:240::3\n   dns3.sdmpu.edu.cn   \t211.87.240.3\t240c:ca0f:0:0:240::4\n   dns4.sdmpu.edu.cn   \t211.87.240.7\t240c:ca0f:0:0:240::7\n   dns5.sdmpu.edu.cn   \t211.87.240.8\t240c:ca0f:0:0:240::8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sdmpu.edu.cn",
+  "address": [
+    "Yantai, SD 264003",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.sdmpu.edu.cn",
+      "ip": "211.87.240.1",
+      "ipv6": "240c:ca0f:0:0:240::2"
+    },
+    {
+      "host": "dns2.sdmpu.edu.cn",
+      "ip": "211.87.240.2",
+      "ipv6": "240c:ca0f:0:0:240::3"
+    },
+    {
+      "host": "dns3.sdmpu.edu.cn",
+      "ip": "211.87.240.3",
+      "ipv6": "240c:ca0f:0:0:240::4"
+    },
+    {
+      "host": "dns4.sdmpu.edu.cn",
+      "ip": "211.87.240.7",
+      "ipv6": "240c:ca0f:0:0:240::7"
+    },
+    {
+      "host": "dns5.sdmpu.edu.cn",
+      "ip": "211.87.240.8",
+      "ipv6": "240c:ca0f:0:0:240::8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "ShanDong Medical and Pharmaceutical University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:41+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.sdmpu.edu.cn; dns2.sdmpu.edu.cn; dns3.sdmpu.edu.cn; dns4.sdmpu.edu.cn; dns5.sdmpu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sdmpu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 354465; DNS resolver receipt: 2026-12-27T14:50:41+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

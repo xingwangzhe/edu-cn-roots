@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hbjcxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Hebei Construction Material Vocational and",
+  "org_cn": null,
+  "domain_name": "HBJCXY.EDU.CN",
+  "network_name": "HCMVTC-CN",
+  "admin_contact": "Kebao Zhao (KZ17-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hbjcxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hbjcxy.edu.cn  ?\n\n\n\n\nHebei Construction Material Vocational and \n   Tangshan, HE 066004\n   China\n\n   Domain Name: HBJCXY.EDU.CN\n\n   Network Name:   HCMVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Kebao Zhao  (KZ17-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hbjcxy.edu.cn   \t42.247.30.66\t2001:250:849:d::6666\n   ns2.hbjcxy.edu.cn   \t42.247.30.67\t2001:250:849:d::8888\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hbjcxy.edu.cn",
+  "address": [
+    "Tangshan, HE 066004",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hbjcxy.edu.cn",
+      "ip": "42.247.30.66",
+      "ipv6": "2001:250:849:d::6666"
+    },
+    {
+      "host": "ns2.hbjcxy.edu.cn",
+      "ip": "42.247.30.67",
+      "ipv6": "2001:250:849:d::8888"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hebei Construction Material Vocational and",
+    "collected_from": "laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:48:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.hbjcxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: laosheng / public hyperlink fact only / 587; DNS resolver receipt: 2026-12-27T14:48:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

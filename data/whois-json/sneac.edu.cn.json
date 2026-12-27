@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sneac.edu.cn",
+  "type": "full_record",
+  "org_en": "Shaanxi Education Examinations Authority",
+  "org_cn": null,
+  "domain_name": "SNEAC.EDU.CN",
+  "network_name": "SNEC-CN",
+  "admin_contact": "Fei Wang (FW21-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sneac.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sneac.edu.cn  ?\n\n\n\n\nShaanxi Education Examinations Authority \n   Xi'an, SN 710068\n   China\n\n   Domain Name: SNEAC.EDU.CN\n\n   Network Name:   SNEC-CN\n\n   Administrative Contact, Technical Contact:\n      Fei Wang  (FW21-CER) \n\n   Domain Servers in listed order:\n\n   DNS.SNEAC.EDU.CN    \t202.200.0.5\t2001:250:1001:200::5\n   DNS2.SNEAC.EDU.CN   \t202.200.0.7\t2001:250:1001:200::7\n   dns1.sneac.edu.cn   \t124.114.203.115\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sneac.edu.cn",
+  "address": [
+    "Xi'an, SN 710068",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.SNEAC.EDU.CN",
+      "ip": "202.200.0.5",
+      "ipv6": "2001:250:1001:200::5"
+    },
+    {
+      "host": "DNS2.SNEAC.EDU.CN",
+      "ip": "202.200.0.7",
+      "ipv6": "2001:250:1001:200::7"
+    },
+    {
+      "host": "dns1.sneac.edu.cn",
+      "ip": "124.114.203.115"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shaanxi Education Examinations Authority",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:57+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.sneac.edu.cn; dns1.sneac.edu.cn; dns2.sneac.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sneac.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 393597; DNS resolver receipt: 2026-12-27T14:50:57+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

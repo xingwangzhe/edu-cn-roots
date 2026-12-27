@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ctu.edu.cn",
+  "type": "full_record",
+  "org_en": "China Textile University",
+  "org_cn": null,
+  "domain_name": "CTU.EDU.CN",
+  "network_name": "CTU-CN",
+  "admin_contact": "Xiaoming Chen (XC2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ctu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ctu.edu.cn  ?\n\n\n\n\nChina Textile University \n   Shanghai, SH 200051\n   China\n\n   Domain Name: CTU.EDU.CN\n\n   Network Name:   CTU-CN\n\n   Administrative Contact:\n      Xiaoming Chen  (XC2-CER) \n   Network Name:   CTU-CN\n\n   Technical Contact:\n      Yigang Wang  (YW5-CN) \n\n   Domain Servers in listed order:\n\n   SUNSHINE.CTU.EDU.CN \t202.120.144.2\n   mars.shnet.edu.cn   \t202.112.26.34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ctu.edu.cn",
+  "address": [
+    "Shanghai, SH 200051",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "SUNSHINE.CTU.EDU.CN",
+      "ip": "202.120.144.2"
+    },
+    {
+      "host": "mars.shnet.edu.cn",
+      "ip": "202.112.26.34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "China Textile University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:54:29+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ctu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188541; DNS resolver receipt: 2026-12-27T14:54:29+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

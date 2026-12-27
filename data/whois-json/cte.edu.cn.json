@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cte.edu.cn",
+  "type": "full_record",
+  "org_en": "Chinese Tibetan Education",
+  "org_cn": null,
+  "domain_name": "CTE.EDU.CN",
+  "network_name": "QHERNET-CN",
+  "admin_contact": "Xiujuan Du (XD9-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cte.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cte.edu.cn  ?\n\n\n\n\nChinese Tibetan Education \n   Xining, QH 810008\n   China\n\n   Domain Name: CTE.EDU.CN\n\n   Network Name:   QHERNET-CN\n\n   Administrative Contact, Technical Contact:\n      Xiujuan Du  (XD9-CER) \n\n   Domain Servers in listed order:\n\n   dns.qh.edu.cn       \t210.27.153.13\n   DNS.QHNU.EDU.CN     \t210.27.144.13\t2001:250:1e00:2::13\n   DHCP.QHNU.EDU.CN    \t210.27.144.8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cte.edu.cn",
+  "address": [
+    "Xining, QH 810008",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.qh.edu.cn",
+      "ip": "210.27.153.13"
+    },
+    {
+      "host": "DNS.QHNU.EDU.CN",
+      "ip": "210.27.144.13",
+      "ipv6": "2001:250:1e00:2::13"
+    },
+    {
+      "host": "DHCP.QHNU.EDU.CN",
+      "ip": "210.27.144.8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chinese Tibetan Education",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:00:15+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cte.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7180459; DNS resolver receipt: 2026-12-27T15:00:15+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

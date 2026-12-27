@@ -34,7 +34,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scfai.edu.cn",
   "metadata": {
     "organization_or_record_name": "Sichuan Fine Arts Institute",
@@ -44,10 +44,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "scfai-dns2.scfai.edu.cn; scfai-dns1.scfai.edu.cn; scfai-dns3.scfai.edu.cn; scfai-dns4.scfai.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "www.scfai.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for scfai.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scfai.edu.cn  ?\n\n\n\n\nSichuan Fine Arts Institute \n   Chongqing, CQ 400053\n   China\n\n   Domain Name: SCFAI.EDU.CN\n\n   Network Name:   SCFAI-CN\n\n   Administrative Contact:\n      Xiong Wei  (XW95-CER) \n   Network Name:   SCFAI-CN\n\n   Technical Contact:\n      Chengkai Xie  (CX9-CER) \n\n   Domain Servers in listed order:\n\n   scfai-dns1.SCFAI.EDU.CN\t210.41.63.33\t2001:DA8:C80E:801::33\n   scfai-dns2.SCFAI.EDU.CN\t210.41.63.34\t2001:DA8:C80E:801::34\n   scfai-dns3.SCFAI.EDU.CN\t183.69.156.213\t240E:9F:8580:7::213\n   scfai-dns4.SCFAI.EDU.CN\t183.69.156.214\t240E:9F:8580:7::214\n\n\n\n\n\n\n"

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jsj.edu.cn",
+  "type": "full_record",
+  "org_en": "International Education Affairs Supervision and Management",
+  "org_cn": null,
+  "domain_name": "JSJ.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Hongjian Tao (HT6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jsj.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jsj.edu.cn  ?\n\n\n\n\nInternational Education Affairs Supervision and Management \n   XIDAN,, BJ 100816\n   China\n\n   Domain Name: JSJ.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Hongjian Tao  (HT6-CER) \n\n   Domain Servers in listed order:\n\n   dns1.service.edu.cn \t202.205.109.1\n   dns2.service.edu.cn \t202.205.11.9\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jsj.edu.cn",
+  "address": [
+    "XIDAN,, BJ 100816",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.service.edu.cn",
+      "ip": "202.205.109.1"
+    },
+    {
+      "host": "dns2.service.edu.cn",
+      "ip": "202.205.11.9"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "International Education Affairs Supervision and Management",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:35+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.service.edu.cn; dns2.service.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jsj.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 170240 | Majestic Million / CC BY 3.0 Unported / GlobalRank 41085 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189755; DNS resolver receipt: 2026-12-27T14:52:35+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

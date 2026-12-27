@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hnyys-hryz.edu.cn",
+  "type": "full_record",
+  "org_en": "The First Middle School Of Huarong County",
+  "org_cn": null,
+  "domain_name": "HNYYS-HRYZ.EDU.CN",
+  "network_name": "HESNC-CN",
+  "admin_contact": "Jing Zhang (JZ130-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hnyys-hryz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hnyys-hryz.edu.cn  ?\n\n\n\n\nThe First Middle School Of Huarong County \n   Yueyang, HN 414200\n   China\n\n   Domain Name: HNYYS-HRYZ.EDU.CN\n\n   Network Name:   HESNC-CN\n\n   Administrative Contact, Technical Contact:\n      Jing Zhang  (JZ130-CER) \n\n   Domain Servers in listed order:\n\n   dns1.hunan.edu.cn   \t211.69.50.250\t2001:da8:d01d::6666\n   dns2.hunan.edu.cn   \t210.43.44.9\t2001:250:4404::6666\n   dns3.hunan.edu.cn   \t122.207.2.1\t2001:da8:d024::6666\n   dns4.hunan.edu.cn   \t125.221.198.1\t2001:da8:d010:8800::6666\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hnyys-hryz.edu.cn",
+  "address": [
+    "Yueyang, HN 414200",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.hunan.edu.cn",
+      "ip": "211.69.50.250",
+      "ipv6": "2001:da8:d01d::6666"
+    },
+    {
+      "host": "dns2.hunan.edu.cn",
+      "ip": "210.43.44.9",
+      "ipv6": "2001:250:4404::6666"
+    },
+    {
+      "host": "dns3.hunan.edu.cn",
+      "ip": "122.207.2.1",
+      "ipv6": "2001:da8:d024::6666"
+    },
+    {
+      "host": "dns4.hunan.edu.cn",
+      "ip": "125.221.198.1",
+      "ipv6": "2001:da8:d010:8800::6666"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "The First Middle School Of Huarong County",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:00:59+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hnyys-hryz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181279; DNS resolver receipt: 2026-12-27T15:00:59+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

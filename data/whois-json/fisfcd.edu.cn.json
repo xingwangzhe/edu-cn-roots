@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "fisfcd.edu.cn",
+  "type": "full_record",
+  "org_en": "Fudan Institution of Sichuan Finance, Chendu",
+  "org_cn": null,
+  "domain_name": "FISFCD.EDU.CN",
+  "network_name": "FISFCD-CN",
+  "admin_contact": "Yun Lin (YL245-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for fisfcd.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois fisfcd.edu.cn  ?\n\n\n\n\nFudan Institution of Sichuan Finance, Chendu \n   Shanghai, SH 200433\n   China\n\n   Domain Name: FISFCD.EDU.CN\n\n   Network Name:   FISFCD-CN\n\n   Administrative Contact, Technical Contact:\n      Yun Lin  (YL245-CER) \n\n   Domain Servers in listed order:\n\n   ns1.fisfcd.edu.cn   \t42.247.81.224\t2001:da8:257:1111::8888\n   ns2.fisfcd.edu.cn   \t140.205.1.5\n   ns3.fisfcd.edu.cn   \t47.113.183.35\n   ns4.fisfcd.edu.cn   \t203.119.159.121\n   ns5.fisfcd.edu.cn   \t106.11.41.153\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=fisfcd.edu.cn",
+  "address": [
+    "Shanghai, SH 200433",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.fisfcd.edu.cn",
+      "ip": "42.247.81.224",
+      "ipv6": "2001:da8:257:1111::8888"
+    },
+    {
+      "host": "ns2.fisfcd.edu.cn",
+      "ip": "140.205.1.5"
+    },
+    {
+      "host": "ns3.fisfcd.edu.cn",
+      "ip": "47.113.183.35"
+    },
+    {
+      "host": "ns4.fisfcd.edu.cn",
+      "ip": "203.119.159.121"
+    },
+    {
+      "host": "ns5.fisfcd.edu.cn",
+      "ip": "106.11.41.153"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Fudan Institution of Sichuan Finance, Chendu",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:52+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "vip3.alidns.com; vip4.alidns.com",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "fisfcd.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 144154; DNS resolver receipt: 2026-12-27T14:47:52+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

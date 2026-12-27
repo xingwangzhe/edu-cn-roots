@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "htcrh.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Technical College of Railway High-Speed",
+  "org_cn": null,
+  "domain_name": "HTCRH.EDU.CN",
+  "network_name": "HTCCE-CN",
+  "admin_contact": "Jiale Liu (JL197-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for htcrh.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois htcrh.edu.cn  ?\n\n\n\n\nHunan Technical College of Railway High-Speed \n   Hengyang, HN 421002\n   China\n\n   Domain Name: HTCRH.EDU.CN\n\n   Network Name:   HTCCE-CN\n\n   Administrative Contact, Technical Contact:\n      Jiale Liu  (JL197-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n   DNS3.htcrh.EDU.CN   \t210.43.44.4\t2001:250:4404::4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=htcrh.edu.cn",
+  "address": [
+    "Hengyang, HN 421002",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.service.edu.cn",
+      "ip": "202.112.5.49",
+      "ipv6": "2001:da8:257:1111::8888"
+    },
+    {
+      "host": "ns2.service.edu.cn",
+      "ip": "202.112.4.49",
+      "ipv6": "2001:da8:257:2222::8888"
+    },
+    {
+      "host": "DNS3.htcrh.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Technical College of Railway High-Speed",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:59+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.service.edu.cn; ns2.service.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "htcrh.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 176244; DNS resolver receipt: 2026-12-27T14:48:59+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

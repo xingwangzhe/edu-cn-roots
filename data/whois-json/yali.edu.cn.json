@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "yali.edu.cn",
+  "type": "full_record",
+  "org_en": "Yali High School",
+  "org_cn": null,
+  "domain_name": "YALI.EDU.CN",
+  "network_name": "YLZX-CN",
+  "admin_contact": "Peng Yu (PY18-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for yali.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois yali.edu.cn  ?\n\n\n\n\nYali High School \n   Changsha, HN 410007\n   China\n\n   Domain Name: YALI.EDU.CN\n\n   Network Name:   YLZX-CN\n\n   Administrative Contact, Technical Contact:\n      Peng Yu  (PY18-CER) \n\n   Domain Servers in listed order:\n\n   DNS.HN.EDU.CN       \t210.43.44.4\t2001:250:4404::4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=yali.edu.cn",
+  "address": [
+    "Changsha, HN 410007",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.HN.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yali High School",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:52+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hn.edu.cn; pdns.hn.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "yali.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 463381; DNS resolver receipt: 2026-12-27T14:51:52+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

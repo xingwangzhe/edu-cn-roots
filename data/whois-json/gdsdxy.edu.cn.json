@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gdsdxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangdong Water Conservancy Vocational College",
+  "org_cn": null,
+  "domain_name": "GDSDXY.EDU.CN",
+  "network_name": "GDSDXY-CN",
+  "admin_contact": "Bo Li (BL9-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gdsdxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gdsdxy.edu.cn  ?\n\n\n\n\nGuangdong Water Conservancy Vocational College \n   Guangzhou, GD 510610\n   China\n\n   Domain Name: GDSDXY.EDU.CN\n\n   Network Name:   GDSDXY-CN\n\n   Administrative Contact:\n      Bo Li  (BL9-CER) \n   Network Name:   GDSDXY-CN\n\n   Technical Contact:\n      LieYong Wu  (LW18-CER) \n\n   Domain Servers in listed order:\n\n   DNS.GDSDXY.EDU.CN   \t211.66.199.249\t2001:250:3022:199::249\n   DNS1.GDSDXY.EDU.CN  \t211.66.199.250\t2001:250:3022:199::250\n   DNS2.GDSDXY.EDU.CN  \t183.6.147.249\n   DNS3.GDSDXY.EDU.CN  \t183.6.147.250\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gdsdxy.edu.cn",
+  "address": [
+    "Guangzhou, GD 510610",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.GDSDXY.EDU.CN",
+      "ip": "211.66.199.249",
+      "ipv6": "2001:250:3022:199::249"
+    },
+    {
+      "host": "DNS1.GDSDXY.EDU.CN",
+      "ip": "211.66.199.250",
+      "ipv6": "2001:250:3022:199::250"
+    },
+    {
+      "host": "DNS2.GDSDXY.EDU.CN",
+      "ip": "183.6.147.249"
+    },
+    {
+      "host": "DNS3.GDSDXY.EDU.CN",
+      "ip": "183.6.147.250"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangdong Water Conservancy Vocational College",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8-%E4%B8%AD%E8%81%8C%E5%AD%A6%E6%A0%A1.csv; daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:42:29+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gdsdxy.edu.cn; www.gdsdxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 153058 | lcandy2 / MIT / 广东 | daosword / CC-BY-4.0 / 1964 | daosword / CC-BY-4.0 / 3578 | laosheng / public hyperlink fact only / 2450; DNS resolver receipt: 2026-12-27T14:42:29+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cose.edu.cn",
+  "type": "full_record",
+  "org_en": "Center of Space Exploration, Ministry of Education of",
+  "org_cn": null,
+  "domain_name": "COSE.EDU.CN",
+  "network_name": "HNCC-CN",
+  "admin_contact": "Liubo Ouyang (LO1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cose.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cose.edu.cn  ?\n\n\n\n\nCenter of Space Exploration, Ministry of Education of \n   Changsha, HN 410082\n   China\n\n   Domain Name: COSE.EDU.CN\n\n   Network Name:   HNCC-CN\n\n   Administrative Contact, Technical Contact:\n      Liubo Ouyang  (LO1-CER) \n\n   Domain Servers in listed order:\n\n   pridns.cqu.edu.cn   \t202.202.0.33\t2001:da8:c800::33\n   secdns.cqu.edu.cn   \t202.202.0.34\t2001:da8:c800::34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cose.edu.cn",
+  "address": [
+    "Changsha, HN 410082",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "pridns.cqu.edu.cn",
+      "ip": "202.202.0.33",
+      "ipv6": "2001:da8:c800::33"
+    },
+    {
+      "host": "secdns.cqu.edu.cn",
+      "ip": "202.202.0.34",
+      "ipv6": "2001:da8:c800::34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Center of Space Exploration, Ministry of Education of",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:28+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "pridns.cqu.edu.cn; secdns.cqu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cose.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 83684; DNS resolver receipt: 2026-12-27T14:47:28+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

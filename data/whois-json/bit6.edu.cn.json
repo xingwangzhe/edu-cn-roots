@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bit6.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Institute of Technology",
+  "org_cn": null,
+  "domain_name": "BIT6.EDU.CN",
+  "network_name": "BJIT-CN",
+  "admin_contact": "Tianbing Lv (TL20-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bit6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bit6.edu.cn  ?\n\n\n\n\nBeijing Institute of Technology \n   Beijing, BJ 100081\n   China\n\n   Domain Name: BIT6.EDU.CN\n\n   Network Name:   BJIT-CN\n\n   Administrative Contact, Technical Contact:\n      Tianbing Lv  (TL20-CER) \n\n   Domain Servers in listed order:\n\n   dns1.bit6.edu.cn    \t2001:da8:204:2001::11\n   DNS.BIT.EDU.CN      \t202.204.80.16\t2001:da8:204:1205::e\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bit6.edu.cn",
+  "address": [
+    "Beijing, BJ 100081",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.bit6.edu.cn",
+      "ip": "2001:da8:204:2001::11",
+      "ipv6": "2001:da8:204:2001::11"
+    },
+    {
+      "host": "DNS.BIT.EDU.CN",
+      "ip": "202.204.80.16",
+      "ipv6": "2001:da8:204:1205::e"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Institute of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:51+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.bit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bit6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 40560; DNS resolver receipt: 2026-12-27T14:46:51+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

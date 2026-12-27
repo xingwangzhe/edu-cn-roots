@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zdnc.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhengding Advanced Normal College of Hebei",
+  "org_cn": null,
+  "domain_name": "ZDNC.EDU.CN",
+  "network_name": "SKGY-CN",
+  "admin_contact": "Hongguang Li (HL80-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zdnc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zdnc.edu.cn  ?\n\n\n\n\nZhengding Advanced Normal College of Hebei \n   Shijiazhuang, HE 050800\n   China\n\n   Domain Name: ZDNC.EDU.CN\n\n   Network Name:   SKGY-CN\n\n   Administrative Contact, Technical Contact:\n      Hongguang Li  (HL80-CER) \n\n   Domain Servers in listed order:\n\n   dns1.zdnc.edu.cn    \t121.193.221.2\t2001:250:82E::2\n   dns2.zdnc.edu.cn    \t121.193.221.3\t2001:250:82E::3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zdnc.edu.cn",
+  "address": [
+    "Shijiazhuang, HE 050800",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.zdnc.edu.cn",
+      "ip": "121.193.221.2",
+      "ipv6": "2001:250:82E::2"
+    },
+    {
+      "host": "dns2.zdnc.edu.cn",
+      "ip": "121.193.221.3",
+      "ipv6": "2001:250:82E::3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhengding Advanced Normal College of Hebei",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:53:25+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zdnc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 131379; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191695; DNS resolver receipt: 2026-12-27T14:53:25+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

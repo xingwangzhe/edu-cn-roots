@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ngmylife.edu.cn",
+  "type": "full_record",
+  "org_en": "Tsinghua University",
+  "org_cn": null,
+  "domain_name": "NGMYLIFE.EDU.CN",
+  "network_name": "TSINGHUAB-CN",
+  "admin_contact": "Fenghua Li (FL17-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ngmylife.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ngmylife.edu.cn  ?\n\n\n\n\nTsinghua University \n   Beijing, BJ 100084\n   China\n\n   Domain Name: NGMYLIFE.EDU.CN\n\n   Network Name:   TSINGHUAB-CN\n\n   Administrative Contact, Technical Contact:\n      Fenghua Li  (FL17-CER) \n\n   Domain Servers in listed order:\n\n   dns.ngmylife.edu.cn \t101.6.24.5\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ngmylife.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.ngmylife.edu.cn",
+      "ip": "101.6.24.5"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tsinghua University",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:01:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ngmylife.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181913; DNS resolver receipt: 2026-12-27T15:01:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

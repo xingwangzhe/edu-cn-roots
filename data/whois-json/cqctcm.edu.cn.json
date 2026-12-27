@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cqctcm.edu.cn",
+  "type": "full_record",
+  "org_en": "Chongqing College of Traditional Chinese Medicine",
+  "org_cn": null,
+  "domain_name": "CQCTCM.EDU.CN",
+  "network_name": "CQCTCM-CN",
+  "admin_contact": "Mengzhou Wang (MW3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cqctcm.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cqctcm.edu.cn  ?\n\n\n\n\nChongqing College of Traditional Chinese Medicine \n   Chongqing, CQ 402760\n   China\n\n   Domain Name: CQCTCM.EDU.CN\n\n   Network Name:   CQCTCM-CN\n\n   Administrative Contact:\n      Mengzhou Wang  (MW3-CER) \n   Network Name:   CQCTCM-CN\n\n   Technical Contact:\n      Guoping Hou  (GH17-CER) \n\n   Domain Servers in listed order:\n\n   ns1.cqctcm.edu.cn   \t42.247.61.61\t2001:250:2438::42:247:61:61\n   ns2.cqctcm.edu.cn   \t42.247.61.62\t2001:250:2438::42:247:61:62\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cqctcm.edu.cn",
+  "address": [
+    "Chongqing, CQ 402760",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.cqctcm.edu.cn",
+      "ip": "42.247.61.61",
+      "ipv6": "2001:250:2438::42:247:61:61"
+    },
+    {
+      "host": "ns2.cqctcm.edu.cn",
+      "ip": "42.247.61.62",
+      "ipv6": "2001:250:2438::42:247:61:62"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chongqing College of Traditional Chinese Medicine",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:32+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.cqctcm.edu.cn; ns2.cqctcm.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cqctcm.edu.cn; www.cqctcm.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 101124 | lcandy2 / MIT / 重庆 | laosheng / public hyperlink fact only / 2692; DNS resolver receipt: 2026-12-27T14:44:32+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

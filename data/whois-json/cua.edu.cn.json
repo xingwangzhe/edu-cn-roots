@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cua.edu.cn",
+  "type": "full_record",
+  "org_en": "City Management University Of Anhui",
+  "org_cn": null,
+  "domain_name": "CUA.EDU.CN",
+  "network_name": "AVCCM-CN",
+  "admin_contact": "Baozhi Wang (BW28-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cua.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cua.edu.cn  ?\n\n\n\n\nCity Management University Of Anhui \n   Hefei, AH 231635\n   China\n\n   Domain Name: CUA.EDU.CN\n\n   Network Name:   AVCCM-CN\n\n   Administrative Contact, Technical Contact:\n      Baozhi Wang  (BW28-CER) \n\n   Domain Servers in listed order:\n\n   ns1.cua.edu.cn      \t42.247.24.222\n   ns2.cua.edu.cn      \t218.106.82.14\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cua.edu.cn",
+  "address": [
+    "Hefei, AH 231635",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.cua.edu.cn",
+      "ip": "42.247.24.222"
+    },
+    {
+      "host": "ns2.cua.edu.cn",
+      "ip": "218.106.82.14"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "City Management University Of Anhui",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "gtm01.cua.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cua.edu.cn; www.cua.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 103979 | daosword / CC-BY-4.0 / 1085 | laosheng / public hyperlink fact only / 1443; DNS resolver receipt: 2026-12-27T14:44:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

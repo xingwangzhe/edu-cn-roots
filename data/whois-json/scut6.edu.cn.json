@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "scut6.edu.cn",
+  "type": "full_record",
+  "org_en": "South China University Of Technology",
+  "org_cn": null,
+  "domain_name": "SCUT6.EDU.CN",
+  "network_name": "SCUT-CN",
+  "admin_contact": "Ling Zhang (LZ1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for scut6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scut6.edu.cn  ?\n\n\n\n\nSouth China University Of Technology \n   Guangzhou, GD 510641\n   China\n\n   Domain Name: SCUT6.EDU.CN\n\n   Network Name:   SCUT-CN\n\n   Administrative Contact:\n      Ling Zhang  (LZ1-CER) \n   Network Name:   SCUT-CN\n\n   Technical Contact:\n      Shoubin Dong  (SD5-CER) \n\n   Domain Servers in listed order:\n\n   SCUTSV33.SCUT6.EDU.CN\t202.38.193.33\n   ORANGE.SCUT6.EDU.CN \t2001:da8:2000:2017::33\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scut6.edu.cn",
+  "address": [
+    "Guangzhou, GD 510641",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "SCUTSV33.SCUT6.EDU.CN",
+      "ip": "202.38.193.33"
+    },
+    {
+      "host": "ORANGE.SCUT6.EDU.CN",
+      "ip": "2001:da8:2000:2017::33",
+      "ipv6": "2001:da8:2000:2017::33"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "South China University Of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:35+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "orange.scut6.edu.cn; scutsv33.scut6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "scut6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 352911; DNS resolver receipt: 2026-12-27T14:50:35+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

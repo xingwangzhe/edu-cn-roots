@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xauat6.edu.cn",
+  "type": "full_record",
+  "org_en": "Xi'an University of Architecture and Technology",
+  "org_cn": null,
+  "domain_name": "XAUAT6.EDU.CN",
+  "network_name": "XAUAT-CN",
+  "admin_contact": "Hao Dou (HD3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xauat6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xauat6.edu.cn  ?\n\n\n\n\nXi'an University of Architecture and Technology \n   Xi'an, SN 710055\n   China\n\n   Domain Name: XAUAT6.EDU.CN\n\n   Network Name:   XAUAT-CN\n\n   Administrative Contact, Technical Contact:\n      Hao Dou  (HD3-CER) \n\n   Domain Servers in listed order:\n\n   cloud1.xauat6.edu.cn\t59.75.56.82\t2001:250:100d:a::82\n   cloud2.xauat6.edu.cn\t59.75.56.83\t2001:250:100d:a::83\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xauat6.edu.cn",
+  "address": [
+    "Xi'an, SN 710055",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "cloud1.xauat6.edu.cn",
+      "ip": "59.75.56.82",
+      "ipv6": "2001:250:100d:a::82"
+    },
+    {
+      "host": "cloud2.xauat6.edu.cn",
+      "ip": "59.75.56.83",
+      "ipv6": "2001:250:100d:a::83"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xi'an University of Architecture and Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:51:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xauat6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 461419; DNS resolver receipt: 2026-12-27T14:51:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

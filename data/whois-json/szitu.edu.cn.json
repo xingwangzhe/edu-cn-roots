@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "szitu.edu.cn",
+  "type": "full_record",
+  "org_en": "SuZhou College of Information Technology",
+  "org_cn": null,
+  "domain_name": "SZITU.EDU.CN",
+  "network_name": "NYWJXY-CN",
+  "admin_contact": "Linxing Yu (LY58-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for szitu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois szitu.edu.cn  ?\n\n\n\n\nSuZhou College of Information Technology \n   Suzhou, JS 215200\n   China\n\n   Domain Name: SZITU.EDU.CN\n\n   Network Name:   NYWJXY-CN\n\n   Administrative Contact, Technical Contact:\n      Linxing Yu  (LY58-CER) \n\n   Domain Servers in listed order:\n\n   ns1.szitu.edu.cn    \t219.230.16.16\n   ns2.szitu.edu.cn    \t219.230.16.13\n   ns3.szitu.edu.cn    \t2001:250:506A::1\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=szitu.edu.cn",
+  "address": [
+    "Suzhou, JS 215200",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.szitu.edu.cn",
+      "ip": "219.230.16.16"
+    },
+    {
+      "host": "ns2.szitu.edu.cn",
+      "ip": "219.230.16.13"
+    },
+    {
+      "host": "ns3.szitu.edu.cn",
+      "ip": "2001:250:506A::1",
+      "ipv6": "2001:250:506A::1"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "SuZhou College of Information Technology",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json; swot https://github.com/JetBrains/swot/blob/39a24e23eb74ad39fd2d60e6c5598e878d4b1fa3/lib/domains/cn/edu/szitu.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:41:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.szitu.edu.cn; ns2.szitu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "szitu.edu.cn; www.szitu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 411848 | lcandy2 / MIT / 江苏 | daosword / CC-BY-4.0 / 885 | swot / MIT / not specified | laosheng / public hyperlink fact only / 1226; DNS resolver receipt: 2026-12-27T14:41:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

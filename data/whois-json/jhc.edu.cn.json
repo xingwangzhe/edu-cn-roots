@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jhc.edu.cn",
+  "type": "full_record",
+  "org_en": "Jinhua University of Vocational Technology",
+  "org_cn": null,
+  "domain_name": "JHC.EDU.CN",
+  "network_name": "JHC-CN",
+  "admin_contact": "Tao Deng (TD6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jhc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jhc.edu.cn  ?\n\n\n\n\nJinhua University of Vocational Technology \n   Jinhua, ZJ 321017\n   China\n\n   Domain Name: JHC.EDU.CN\n\n   Network Name:   JHC-CN\n\n   Administrative Contact, Technical Contact:\n      Tao Deng  (TD6-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jhc.edu.cn     \t210.32.68.3\t2001:250:6411:41::5\n   dns2.jhc.edu.cn     \t122.227.41.195\t2001:250:6411:41::5\n   dns3.jhc.edu.cn     \t211.140.143.3\t2001:250:6411:41::5\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jhc.edu.cn",
+  "address": [
+    "Jinhua, ZJ 321017",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.jhc.edu.cn",
+      "ip": "210.32.68.3",
+      "ipv6": "2001:250:6411:41::5"
+    },
+    {
+      "host": "dns2.jhc.edu.cn",
+      "ip": "122.227.41.195",
+      "ipv6": "2001:250:6411:41::5"
+    },
+    {
+      "host": "dns3.jhc.edu.cn",
+      "ip": "211.140.143.3",
+      "ipv6": "2001:250:6411:41::5"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jinhua University of Vocational Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:54+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.jhc.edu.cn; dns2.jhc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jhc.edu.cn; www.jhc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 209842 | laosheng / public hyperlink fact only / 1327; DNS resolver receipt: 2026-12-27T14:45:54+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

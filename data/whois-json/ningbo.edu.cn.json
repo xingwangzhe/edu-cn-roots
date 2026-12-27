@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ningbo.edu.cn",
+  "type": "full_record",
+  "org_en": "Ningbo Educational Bureau",
+  "org_cn": null,
+  "domain_name": "NINGBO.EDU.CN",
+  "network_name": "NBEDU-CN",
+  "admin_contact": "Jiajun Li (JL189-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ningbo.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ningbo.edu.cn  ?\n\n\n\n\nNingbo Educational Bureau \n   Ningbo, ZJ 315010\n   China\n\n   Domain Name: NINGBO.EDU.CN\n\n   Network Name:   NBEDU-CN\n\n   Administrative Contact, Technical Contact:\n      Jiajun Li  (JL189-CER) \n\n   Domain Servers in listed order:\n\n   dns.ningbo.edu.cn   \t210.32.223.254\t2001:DA8:E006:210::254\n   dns2.ningbo.edu.cn  \t210.32.223.253\t2001:DA8:E006:210::253\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ningbo.edu.cn",
+  "address": [
+    "Ningbo, ZJ 315010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.ningbo.edu.cn",
+      "ip": "210.32.223.254",
+      "ipv6": "2001:DA8:E006:210::254"
+    },
+    {
+      "host": "dns2.ningbo.edu.cn",
+      "ip": "210.32.223.253",
+      "ipv6": "2001:DA8:E006:210::253"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Ningbo Educational Bureau",
+    "collected_from": "cernet-2003 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81531.shtml",
+    "source_last_observed": "2003",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:56:54+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.ningbo.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ningbo.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2003 / CERNET official published factual domain listing; no republication licence / HTML table row 126; DNS resolver receipt: 2026-12-27T14:56:54+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

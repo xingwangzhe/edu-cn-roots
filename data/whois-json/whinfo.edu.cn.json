@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "whinfo.edu.cn",
+  "type": "full_record",
+  "org_en": "Wuhan Vocational College Of Information Transmission",
+  "org_cn": null,
+  "domain_name": "WHINFO.EDU.CN",
+  "network_name": "WHINFO-CN",
+  "admin_contact": "Rui Ren (RR2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for whinfo.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois whinfo.edu.cn  ?\n\n\n\n\nWuhan Vocational College Of Information Transmission \n   Wuhan, HB 430223\n   China\n\n   Domain Name: WHINFO.EDU.CN\n\n   Network Name:   WHINFO-CN\n\n   Administrative Contact, Technical Contact:\n      Rui Ren  (RR2-CER) \n\n   Domain Servers in listed order:\n\n   dns.whinfo.edu.cn   \t125.221.20.8\n   dns2.whinfo.edu.cn  \t125.221.20.18\n   dns3.whinfo.edu.cn  \t119.97.221.88\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=whinfo.edu.cn",
+  "address": [
+    "Wuhan, HB 430223",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.whinfo.edu.cn",
+      "ip": "125.221.20.8"
+    },
+    {
+      "host": "dns2.whinfo.edu.cn",
+      "ip": "125.221.20.18"
+    },
+    {
+      "host": "dns3.whinfo.edu.cn",
+      "ip": "119.97.221.88"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Wuhan Vocational College Of Information Transmission",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:02:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "whinfo.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7182915; DNS resolver receipt: 2026-12-27T15:02:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

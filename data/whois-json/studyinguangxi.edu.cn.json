@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "studyinguangxi.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangxi Education Technology and Information Center",
+  "org_cn": null,
+  "domain_name": "STUDYINGUANGXI.EDU.CN",
+  "network_name": "CETGZAR-CN",
+  "admin_contact": "Zhanhong Liang (ZL150-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for studyinguangxi.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois studyinguangxi.edu.cn  ?\n\n\n\n\nGuangxi Education Technology and Information Center \n   Nanning, GX 530021\n   China\n\n   Domain Name: STUDYINGUANGXI.EDU.CN\n\n   Network Name:   CETGZAR-CN\n\n   Administrative Contact, Technical Contact:\n      Zhanhong Liang  (ZL150-CER) \n\n   Domain Servers in listed order:\n\n   NS1.GXEDUYUN.EDU.CN \t210.36.1.1\t2001:250:341E:A002::88\n   NS2.GXEDUYUN.EDU.CN \t210.36.2.1\t2001:250:341E:A002::66\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=studyinguangxi.edu.cn",
+  "address": [
+    "Nanning, GX 530021",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.GXEDUYUN.EDU.CN",
+      "ip": "210.36.1.1",
+      "ipv6": "2001:250:341E:A002::88"
+    },
+    {
+      "host": "NS2.GXEDUYUN.EDU.CN",
+      "ip": "210.36.2.1",
+      "ipv6": "2001:250:341E:A002::66"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangxi Education Technology and Information Center",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:59+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gxeduyun.edu.cn; ns2.gxeduyun.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "studyinguangxi.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 407263; DNS resolver receipt: 2026-12-27T14:50:59+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

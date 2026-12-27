@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pkuph.edu.cn",
+  "type": "full_record",
+  "org_en": "People's Hospital Of Beijing Peking University",
+  "org_cn": null,
+  "domain_name": "PKUPH.EDU.CN",
+  "network_name": "BJMU-CN",
+  "admin_contact": "Donghu Zhang (DZ20-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for pkuph.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pkuph.edu.cn  ?\n\n\n\n\nPeople's Hospital Of Beijing Peking University \n   Beijing, BJ 100044\n   China\n\n   Domain Name: PKUPH.EDU.CN\n\n   Network Name:   BJMU-CN\n\n   Administrative Contact, Technical Contact:\n      Donghu Zhang  (DZ20-CER) \n\n   Domain Servers in listed order:\n\n   INDY.BJMU.EDU.CN    \t202.112.176.3\n   dns1.pkuph.edu.cn   \t202.112.185.10\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pkuph.edu.cn",
+  "address": [
+    "Beijing, BJ 100044",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "INDY.BJMU.EDU.CN",
+      "ip": "202.112.176.3"
+    },
+    {
+      "host": "dns1.pkuph.edu.cn",
+      "ip": "202.112.185.10"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "People's Hospital Of Beijing Peking University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:17+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.bjmu.edu.cn; indy.bjmu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pkuph.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 318090; DNS resolver receipt: 2026-12-27T14:50:17+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

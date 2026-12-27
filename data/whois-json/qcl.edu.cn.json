@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "qcl.edu.cn",
+  "type": "full_record",
+  "org_en": "Quan Cheng Laboratory",
+  "org_cn": null,
+  "domain_name": "QCL.EDU.CN",
+  "network_name": "QCLAB-CN",
+  "admin_contact": "Mingwei Xu (MX6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for qcl.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois qcl.edu.cn  ?\n\n\n\n\nQuan Cheng Laboratory \n   JiNan, SD 250103\n   China\n\n   Domain Name: QCL.EDU.CN\n\n   Network Name:   QCLAB-CN\n\n   Administrative Contact, Technical Contact:\n      Mingwei Xu  (MX6-CER) \n\n   Domain Servers in listed order:\n\n   ns.qcl.edu.cn       \t121.250.51.51\t240C:CAA1:0:12:121:250:51:51\n   ns2.qcl.edu.cn      \t211.64.85.185\t240C:CAA1:0:18:211:64:85:185\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=qcl.edu.cn",
+  "address": [
+    "JiNan, SD 250103",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns.qcl.edu.cn",
+      "ip": "121.250.51.51",
+      "ipv6": "240C:CAA1:0:12:121:250:51:51"
+    },
+    {
+      "host": "ns2.qcl.edu.cn",
+      "ip": "211.64.85.185",
+      "ipv6": "240C:CAA1:0:18:211:64:85:185"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Quan Cheng Laboratory",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:50:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "qcl.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 330619; DNS resolver receipt: 2026-12-27T14:50:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

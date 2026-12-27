@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "shnyu.edu.cn",
+  "type": "full_record",
+  "org_en": "Shanghai New York University",
+  "org_cn": null,
+  "domain_name": "SHNYU.EDU.CN",
+  "network_name": "SNU-CN",
+  "admin_contact": "Pan Chang (PC15-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for shnyu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois shnyu.edu.cn  ?\n\n\n\n\nShanghai New York University \n   Shanghai, SH 200122\n   China\n\n   Domain Name: SHNYU.EDU.CN\n\n   Network Name:   SNU-CN\n\n   Administrative Contact, Technical Contact:\n      Pan Chang  (PC15-CER) \n\n   Domain Servers in listed order:\n\n   dns1.shnyu.edu.cn   \t59.79.127.100\n   dns2.shnyu.edu.cn   \t59.79.127.200\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=shnyu.edu.cn",
+  "address": [
+    "Shanghai, SH 200122",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.shnyu.edu.cn",
+      "ip": "59.79.127.100"
+    },
+    {
+      "host": "dns2.shnyu.edu.cn",
+      "ip": "59.79.127.200"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shanghai New York University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.shnyu.edu.cn; dns2.shnyu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "shnyu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 366253; DNS resolver receipt: 2026-12-27T14:50:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

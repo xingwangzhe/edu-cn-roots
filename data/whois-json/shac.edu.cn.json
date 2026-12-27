@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "shac.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "上海农学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "19980407",
+  "raw_note": "域名 shac.edu.cn  已于19980407 在CERNIC注册 [上海农学院]",
+  "raw_text": "\nWhois Results for shac.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois shac.edu.cn  ?\n\n\n\n域名 shac.edu.cn  已于19980407 在CERNIC注册 [上海农学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=shac.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "上海农学院",
+    "collected_from": "cernet-1998summer https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml",
+    "source_last_observed": "1998",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:57:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "shac.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-1998summer / CERNET official published factual domain listing; no republication licence / HTML table row 25; DNS resolver receipt: 2026-12-27T14:57:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

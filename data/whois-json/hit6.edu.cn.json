@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hit6.edu.cn",
+  "type": "full_record",
+  "org_en": "Harbin Institute of Technology",
+  "org_cn": null,
+  "domain_name": "HIT6.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Dong Yongping (DY3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hit6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hit6.edu.cn  ?\n\n\n\n\nHarbin Institute of Technology \n   Harbin, HL 150001\n   China\n\n   Domain Name: HIT6.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Dong Yongping  (DY3-CER) \n\n   Domain Servers in listed order:\n\n   dns.hit6.edu.cn     \t2001:da8:ab:253::101\n   hit02.hit.edu.cn    \t202.118.224.101\n   hit01.hit.edu.cn    \t202.118.224.100\n   hit1.hit.edu.cn     \t61.167.60.101\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hit6.edu.cn",
+  "address": [
+    "Harbin, HL 150001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.hit6.edu.cn",
+      "ip": "2001:da8:ab:253::101",
+      "ipv6": "2001:da8:ab:253::101"
+    },
+    {
+      "host": "hit02.hit.edu.cn",
+      "ip": "202.118.224.101"
+    },
+    {
+      "host": "hit01.hit.edu.cn",
+      "ip": "202.118.224.100"
+    },
+    {
+      "host": "hit1.hit.edu.cn",
+      "ip": "61.167.60.101"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Harbin Institute of Technology",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:00:50+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hit6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181170; DNS resolver receipt: 2026-12-27T15:00:50+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

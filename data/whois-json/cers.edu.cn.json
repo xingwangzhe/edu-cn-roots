@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cers.edu.cn",
+  "type": "full_record",
+  "org_en": "Tsinghua University",
+  "org_cn": null,
+  "domain_name": "CERS.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Shuang Zhu (SZ1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cers.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cers.edu.cn  ?\n\n\n\n\nTsinghua University \n   Beijing, BJ 100084\n   China\n\n   Domain Name: CERS.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Shuang Zhu  (SZ1-CER) \n\n   Domain Servers in listed order:\n\n   dns.cers.edu.cn     \t202.38.109.35\n   dns2.cers.edu.cn    \t166.111.8.30\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cers.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.cers.edu.cn",
+      "ip": "202.38.109.35"
+    },
+    {
+      "host": "dns2.cers.edu.cn",
+      "ip": "166.111.8.30"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tsinghua University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:20+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.cers.edu.cn; dns2.cers.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cers.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 62522; DNS resolver receipt: 2026-12-27T14:47:20+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

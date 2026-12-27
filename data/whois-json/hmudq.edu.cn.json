@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hmudq.edu.cn",
+  "type": "full_record",
+  "org_en": "DaQing College of Harbin Medical University",
+  "org_cn": null,
+  "domain_name": "HMUDQ.EDU.CN",
+  "network_name": "HRBMU-CN",
+  "admin_contact": "He Ying (HY5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hmudq.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hmudq.edu.cn  ?\n\n\n\n\nDaQing College of Harbin Medical University \n   DAQING, HL 150081\n   China\n\n   Domain Name: HMUDQ.EDU.CN\n\n   Network Name:   HRBMU-CN\n\n   Administrative Contact, Technical Contact:\n      He Ying  (HY5-CER) \n\n   Domain Servers in listed order:\n\n   dns1.hmudq.edu.cn   \t210.46.80.2\n   dns2.hmudq.edu.cn   \t210.46.80.3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hmudq.edu.cn",
+  "address": [
+    "DAQING, HL 150081",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.hmudq.edu.cn",
+      "ip": "210.46.80.2"
+    },
+    {
+      "host": "dns2.hmudq.edu.cn",
+      "ip": "210.46.80.3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "DaQing College of Harbin Medical University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:44+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hmudq.edu.cn; dns1.hmudq.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hmudq.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172326; DNS resolver receipt: 2026-12-27T14:48:44+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

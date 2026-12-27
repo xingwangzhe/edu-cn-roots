@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "lzu6.edu.cn",
+  "type": "full_record",
+  "org_en": "Lanzhou University",
+  "org_cn": null,
+  "domain_name": "LZU6.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Qingguo Zhou (QZ8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for lzu6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois lzu6.edu.cn  ?\n\n\n\n\nLanzhou University \n   Lanzhou, GS 730000\n   China\n\n   Domain Name: LZU6.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Qingguo Zhou  (QZ8-CER) \n\n   Domain Servers in listed order:\n\n   ns0.lzu6.edu.cn     \t202.201.0.254\t2001:da8:c000::53\n   ns1.lzu6.edu.cn     \t202.201.0.244\t2001:da8:c000::131\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=lzu6.edu.cn",
+  "address": [
+    "Lanzhou, GS 730000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns0.lzu6.edu.cn",
+      "ip": "202.201.0.254",
+      "ipv6": "2001:da8:c000::53"
+    },
+    {
+      "host": "ns1.lzu6.edu.cn",
+      "ip": "202.201.0.244",
+      "ipv6": "2001:da8:c000::131"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Lanzhou University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:48+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns0.lzu6.edu.cn; ns1.lzu6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "lzu6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 244318; DNS resolver receipt: 2026-12-27T14:49:48+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

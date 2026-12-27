@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jnjyw.edu.cn",
+  "type": "full_record",
+  "org_en": "Jining Educational Hi-ech Centre",
+  "org_cn": null,
+  "domain_name": "JNJYW.EDU.CN",
+  "network_name": "JININGEDU-CN",
+  "admin_contact": "Cunjun Li (CL14-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jnjyw.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jnjyw.edu.cn  ?\n\n\n\n\nJining Educational Hi-ech Centre \n   Jining, SD 272000\n   China\n\n   Domain Name: JNJYW.EDU.CN\n\n   Network Name:   JININGEDU-CN\n\n   Administrative Contact, Technical Contact:\n      Cunjun Li  (CL14-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jnjyw.edu.cn   \t219.218.80.66\t240C:CA47::66\n   dns2.jnjyw.edu.cn   \t219.218.80.70\t240C:CA47::70\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jnjyw.edu.cn",
+  "address": [
+    "Jining, SD 272000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.jnjyw.edu.cn",
+      "ip": "219.218.80.66",
+      "ipv6": "240C:CA47::66"
+    },
+    {
+      "host": "dns2.jnjyw.edu.cn",
+      "ip": "219.218.80.70",
+      "ipv6": "240C:CA47::70"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jining Educational Hi-ech Centre",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; cernet-2003 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81531.shtml",
+    "source_last_observed": "2003; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:53:02+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jnjyw.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2003 / CERNET official published factual domain listing; no republication licence / HTML table row 87 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189718; DNS resolver receipt: 2026-12-27T14:53:02+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

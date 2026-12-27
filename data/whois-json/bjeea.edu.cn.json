@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bjeea.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Education Examinations Authority",
+  "org_cn": null,
+  "domain_name": "BJEEA.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Zhiming Wang (ZW37-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bjeea.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bjeea.edu.cn  ?\n\n\n\n\nBeijing Education Examinations Authority \n   Beijing, BJ 100081\n   China\n\n   Domain Name: BJEEA.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Zhiming Wang  (ZW37-CER) \n\n   Domain Servers in listed order:\n\n   ns1.myedu.edu.cn    \t211.71.253.1\n   ns2.myedu.edu.cn    \t211.71.253.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bjeea.edu.cn",
+  "address": [
+    "Beijing, BJ 100081",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.myedu.edu.cn",
+      "ip": "211.71.253.1"
+    },
+    {
+      "host": "ns2.myedu.edu.cn",
+      "ip": "211.71.253.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Education Examinations Authority",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv",
+    "source_last_observed": "2026-12-21; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:46+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bjeea.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Majestic Million / CC BY 3.0 Unported / GlobalRank 525553 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188126; DNS resolver receipt: 2026-12-27T14:52:46+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

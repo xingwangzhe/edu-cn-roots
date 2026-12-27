@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gdipu.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangdong Industry Polytechnic University",
+  "org_cn": null,
+  "domain_name": "GDIPU.EDU.CN",
+  "network_name": "GDQY-CN",
+  "admin_contact": "Min Hu (MH5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gdipu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gdipu.edu.cn  ?\n\n\n\n\nGuangdong Industry Polytechnic University \n   Guangzhou, GD 510300\n   China\n\n   Domain Name: GDIPU.EDU.CN\n\n   Network Name:   GDQY-CN\n\n   Administrative Contact, Technical Contact:\n      Min Hu  (MH5-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.GDIPU.EDU.CN   \t211.66.184.33\t2001:250:3010:2019::33\n   DNS2.GDIPU.EDU.CN   \t211.66.184.35\t2001:250:3010:2019::35\n   DNS3.GDIPU.EDU.CN   \t121.33.251.16\n   DNS4.GDIPU.EDU.CN   \t121.33.251.17\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gdipu.edu.cn",
+  "address": [
+    "Guangzhou, GD 510300",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.GDIPU.EDU.CN",
+      "ip": "211.66.184.33",
+      "ipv6": "2001:250:3010:2019::33"
+    },
+    {
+      "host": "DNS2.GDIPU.EDU.CN",
+      "ip": "211.66.184.35",
+      "ipv6": "2001:250:3010:2019::35"
+    },
+    {
+      "host": "DNS3.GDIPU.EDU.CN",
+      "ip": "121.33.251.16"
+    },
+    {
+      "host": "DNS4.GDIPU.EDU.CN",
+      "ip": "121.33.251.17"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangdong Industry Polytechnic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.gdipu.edu.cn; dns2.gdipu.edu.cn; dns3.gdipu.edu.cn; dns4.gdipu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gdipu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 152896; DNS resolver receipt: 2026-12-27T14:48:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

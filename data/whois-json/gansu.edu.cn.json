@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gansu.edu.cn",
+  "type": "full_record",
+  "org_en": "Gansu Provincial Educational Television Center",
+  "org_cn": null,
+  "domain_name": "GANSU.EDU.CN",
+  "network_name": "GSETC-CN",
+  "admin_contact": "Daosheng Wang (DW2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gansu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gansu.edu.cn  ?\n\n\n\n\nGansu Provincial Educational Television Center \n   Lanzhou, GS 730000\n   China\n\n   Domain Name: GANSU.EDU.CN\n\n   Network Name:   GSETC-CN\n\n   Administrative Contact, Technical Contact:\n      Daosheng Wang  (DW2-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gansu.edu.cn    \t222.23.81.1\t2001:250:1426:100::1\n   ns2.gansu.edu.cn    \t61.178.20.45\t2409:8774:158::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gansu.edu.cn",
+  "address": [
+    "Lanzhou, GS 730000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gansu.edu.cn",
+      "ip": "222.23.81.1",
+      "ipv6": "2001:250:1426:100::1"
+    },
+    {
+      "host": "ns2.gansu.edu.cn",
+      "ip": "61.178.20.45",
+      "ipv6": "2409:8774:158::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gansu Provincial Educational Television Center",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:54:51+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gansu.edu.cn; ns2.gansu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gansu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188787; DNS resolver receipt: 2026-12-27T14:54:51+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

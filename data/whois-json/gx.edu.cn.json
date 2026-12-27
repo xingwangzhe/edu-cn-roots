@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gx.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangxi Education and Research Network",
+  "org_cn": null,
+  "domain_name": "gx.edu.cn",
+  "network_name": "GXERNET-CN",
+  "admin_contact": "Lin Mo (LM3-CN)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gx.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gx.edu.cn  ?\n\n\n\n\nGuangxi Education and Research Network \n   Nanning, GX 530004\n   China\n\n   Domain Name: gx.edu.cn\n\n   Network Name:   GXERNET-CN\n\n   Administrative Contact:\n      Lin Mo  (LM3-CN) \n   Network Name:   GXERNET-CN\n\n   Technical Contact:\n      Yikun Wu  (YW4-CN) \n\n   Domain Servers in listed order:\n\n   coco.gx.edu.cn      \t210.36.4.33\n   olive.gx.edu.cn     \t210.36.4.34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gx.edu.cn",
+  "address": [
+    "Nanning, GX 530004",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "coco.gx.edu.cn",
+      "ip": "210.36.4.33"
+    },
+    {
+      "host": "olive.gx.edu.cn",
+      "ip": "210.36.4.34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangxi Education and Research Network",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:55:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gx.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188958; DNS resolver receipt: 2026-12-27T14:55:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

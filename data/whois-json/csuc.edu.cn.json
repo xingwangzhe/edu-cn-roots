@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "csuc.edu.cn",
+  "type": "full_record",
+  "org_en": "Cyberspace Security University of China",
+  "org_cn": null,
+  "domain_name": "CSUC.EDU.CN",
+  "network_name": "WHUCSPO-CN",
+  "admin_contact": "Ke Li (KL28-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for csuc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois csuc.edu.cn  ?\n\n\n\n\nCyberspace Security University of China \n   Wuhan, HB 430040\n   China\n\n   Domain Name: CSUC.EDU.CN\n\n   Network Name:   WHUCSPO-CN\n\n   Administrative Contact, Technical Contact:\n      Ke Li  (KL28-CER) \n\n   Domain Servers in listed order:\n\n   dns1.csuc.edu.cn    \t42.247.105.132\t2001:250:4051:0:42:247:105:132\n   dns2.csuc.edu.cn    \t111.46.2.253\t2409:874C:0E10:200:111:46:2:253\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=csuc.edu.cn",
+  "address": [
+    "Wuhan, HB 430040",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.csuc.edu.cn",
+      "ip": "42.247.105.132",
+      "ipv6": "2001:250:4051:0:42:247:105:132"
+    },
+    {
+      "host": "dns2.csuc.edu.cn",
+      "ip": "111.46.2.253",
+      "ipv6": "2409:874C:0E10:200:111:46:2:253"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Cyberspace Security University of China",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:44+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.csuc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "csuc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 121297; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188531; DNS resolver receipt: 2026-12-27T14:52:44+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sxz.edu.cn",
+  "type": "full_record",
+  "org_en": "Higher Education Press",
+  "org_cn": null,
+  "domain_name": "SXZ.EDU.CN",
+  "network_name": "HEP-CN",
+  "admin_contact": "Peigeng Cao (PC12-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sxz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sxz.edu.cn  ?\n\n\n\n\nHigher Education Press \n   Beijing, BJ 100120\n   China\n\n   Domain Name: SXZ.EDU.CN\n\n   Network Name:   HEP-CN\n\n   Administrative Contact, Technical Contact:\n      Peigeng Cao  (PC12-CER) \n\n   Domain Servers in listed order:\n\n   dns1.hep.edu.cn     \t202.205.144.68\n   dns2.hep.edu.cn     \t219.143.218.18\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sxz.edu.cn",
+  "address": [
+    "Beijing, BJ 100120",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.hep.edu.cn",
+      "ip": "202.205.144.68"
+    },
+    {
+      "host": "dns2.hep.edu.cn",
+      "ip": "219.143.218.18"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Higher Education Press",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:58:04+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.hep.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sxz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190977; DNS resolver receipt: 2026-12-27T14:58:04+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

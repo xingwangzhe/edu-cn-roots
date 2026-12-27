@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jsbys.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "江苏省高校招生就业指导服务中心",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20060718",
+  "raw_note": "域名 jsbys.edu.cn  已于20060718 在CERNIC注册 [江苏省高校招生就业指导服务中心]",
+  "raw_text": "\nWhois Results for jsbys.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jsbys.edu.cn  ?\n\n\n\n域名 jsbys.edu.cn  已于20060718 在CERNIC注册 [江苏省高校招生就业指导服务中心]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jsbys.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "江苏省高校招生就业指导服务中心",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T15:01:05+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jsbys.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181527; DNS resolver receipt: 2026-12-27T15:01:05+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

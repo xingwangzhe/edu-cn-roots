@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "etc.edu.cn",
+  "type": "full_record",
+  "org_en": "Institute Of Modern Educational Technology, Beijing Normal",
+  "org_cn": null,
+  "domain_name": "ETC.EDU.CN",
+  "network_name": "BNUD-CN",
+  "admin_contact": "Shengquan Yu (SY8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for etc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois etc.edu.cn  ?\n\n\n\n\nInstitute Of Modern Educational Technology, Beijing Normal \n   Beijing, BJ 100875\n   China\n\n   Domain Name: ETC.EDU.CN\n\n   Network Name:   BNUD-CN\n\n   Administrative Contact, Technical Contact:\n      Shengquan Yu  (SY8-CER) \n\n   Domain Servers in listed order:\n\n   YDETC.ETC.EDU.CN    \t202.112.80.106\n   YDETC2.ETC.EDU.CN   \t202.112.80.168\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=etc.edu.cn",
+  "address": [
+    "Beijing, BJ 100875",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "YDETC.ETC.EDU.CN",
+      "ip": "202.112.80.106"
+    },
+    {
+      "host": "YDETC2.ETC.EDU.CN",
+      "ip": "202.112.80.168"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Institute Of Modern Educational Technology, Beijing Normal",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:52+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.bnu.edu.cn; ns2.bnu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "etc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 137078; DNS resolver receipt: 2026-12-27T14:47:52+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hnist.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Institute of Science and Technology",
+  "org_cn": null,
+  "domain_name": "HNIST.EDU.CN",
+  "network_name": "YYNU-CN",
+  "admin_contact": "Wei Huang (WH64-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hnist.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hnist.edu.cn  ?\n\n\n\n\nHunan Institute of Science and Technology \n   Yueyang, HN 414006\n   China\n\n   Domain Name: HNIST.EDU.CN\n\n   Network Name:   YYNU-CN\n\n   Administrative Contact, Technical Contact:\n      Wei Huang  (WH64-CER) \n\n   Domain Servers in listed order:\n\n   dns.hnist.edu.cn    \t211.69.224.2\t2001:DA8:D010:8101::200\n   dns2.hnist.edu.cn   \t211.69.224.1\t2001:DA8:D010:8101::200\n   dns3.hnist.edu.cn   \t210.43.44.4\t2001:250:4404::4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hnist.edu.cn",
+  "address": [
+    "Yueyang, HN 414006",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.hnist.edu.cn",
+      "ip": "211.69.224.2",
+      "ipv6": "2001:DA8:D010:8101::200"
+    },
+    {
+      "host": "dns2.hnist.edu.cn",
+      "ip": "211.69.224.1",
+      "ipv6": "2001:DA8:D010:8101::200"
+    },
+    {
+      "host": "dns3.hnist.edu.cn",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Institute of Science and Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:49+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hnist.edu.cn; dns2.hnist.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hnist.edu.cn; www.hnist.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172499 | laosheng / public hyperlink fact only / 2262; DNS resolver receipt: 2026-12-27T14:45:49+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

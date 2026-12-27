@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "scemi.edu.cn",
+  "type": "full_record",
+  "org_en": "Sichuan Electromechanical Institute of Vocation and Technology",
+  "org_cn": null,
+  "domain_name": "SCEMI.EDU.CN",
+  "network_name": "SCEMI-CN",
+  "admin_contact": "Weihua He (WH3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for scemi.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scemi.edu.cn  ?\n\n\n\n\nSichuan Electromechanical Institute of Vocation and Technology \n   Panzhihua, SC 617000\n   China\n\n   Domain Name: SCEMI.EDU.CN\n\n   Network Name:   SCEMI-CN\n\n   Administrative Contact, Technical Contact:\n      Weihua He  (WH3-CER) \n\n   Domain Servers in listed order:\n\n   dns1.scemi.edu.cn   \t202.115.254.250\t2001:da8:6030:14:202:115:254:250\n   dns2.scemi.edu.cn   \t202.115.254.251\t2001:da8:6030:14:202:115:254:251\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scemi.edu.cn",
+  "address": [
+    "Panzhihua, SC 617000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.scemi.edu.cn",
+      "ip": "202.115.254.250",
+      "ipv6": "2001:da8:6030:14:202:115:254:250"
+    },
+    {
+      "host": "dns2.scemi.edu.cn",
+      "ip": "202.115.254.251",
+      "ipv6": "2001:da8:6030:14:202:115:254:251"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Sichuan Electromechanical Institute of Vocation and Technology",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:57:28+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.scemi.edu.cn; dns2.scemi.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "scemi.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190548; DNS resolver receipt: 2026-12-27T14:57:28+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

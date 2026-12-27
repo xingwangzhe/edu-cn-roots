@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xatzy.edu.cn",
+  "type": "full_record",
+  "org_en": "Xi'an Railway Vocational & Technical Institue",
+  "org_cn": null,
+  "domain_name": "XATZY.EDU.CN",
+  "network_name": "XATZY-CN",
+  "admin_contact": "Yingyi zhang (YZ135-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xatzy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xatzy.edu.cn  ?\n\n\n\n\nXi'an Railway Vocational & Technical Institue \n   Xi'an, SN 710014\n   China\n\n   Domain Name: XATZY.EDU.CN\n\n   Network Name:   XATZY-CN\n\n   Administrative Contact:\n      Yingyi zhang  (YZ135-CER) \n   Network Name:   XATZY-CN\n\n   Technical Contact:\n      Yiqi Zou  (YZ137-CER) \n\n   Domain Servers in listed order:\n\n   DNS.XATZY.EDU.CN    \t42.247.6.140\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xatzy.edu.cn",
+  "address": [
+    "Xi'an, SN 710014",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.XATZY.EDU.CN",
+      "ip": "42.247.6.140"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xi'an Railway Vocational & Technical Institue",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:51:36+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xatzy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 461417; DNS resolver receipt: 2026-12-27T14:51:36+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

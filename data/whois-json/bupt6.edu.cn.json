@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bupt6.edu.cn",
+  "type": "full_record",
+  "org_en": "Information Network Center of Beijing University of Posts",
+  "org_cn": null,
+  "domain_name": "BUPT6.EDU.CN",
+  "network_name": "BUPTEI-CN",
+  "admin_contact": "Zhenhua Wang (ZW64-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bupt6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bupt6.edu.cn  ?\n\n\n\n\nInformation Network Center of Beijing University of Posts \n   Beijing, BJ 100876\n   China\n\n   Domain Name: BUPT6.EDU.CN\n\n   Network Name:   BUPTEI-CN\n\n   Administrative Contact, Technical Contact:\n      Zhenhua Wang  (ZW64-CER) \n\n   Domain Servers in listed order:\n\n   dns1.bupt6.edu.cn   \t202.112.10.36\n   dns2.bupt6.edu.cn   \t2001:da8:202:10::37\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bupt6.edu.cn",
+  "address": [
+    "Beijing, BJ 100876",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.bupt6.edu.cn",
+      "ip": "202.112.10.36"
+    },
+    {
+      "host": "dns2.bupt6.edu.cn",
+      "ip": "2001:da8:202:10::37",
+      "ipv6": "2001:da8:202:10::37"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Information Network Center of Beijing University of Posts",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:58+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.bupt6.edu.cn; dns2.bupt6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bupt6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 48110; DNS resolver receipt: 2026-12-27T14:46:58+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

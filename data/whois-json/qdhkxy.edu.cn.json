@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "qdhkxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Qingdao Vocational College of Aeronautical Science and Technology Co., Ltd",
+  "org_cn": null,
+  "domain_name": "QDHKXY.EDU.CN",
+  "network_name": "QDHKXY-CN",
+  "admin_contact": "Xiaokai Man (XM4-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for qdhkxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois qdhkxy.edu.cn  ?\n\n\n\n\nQingdao Vocational College of Aeronautical Science and Technology Co., Ltd \n   Qingdao, SD 266607\n   China\n\n   Domain Name: QDHKXY.EDU.CN\n\n   Network Name:   QDHKXY-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaokai Man  (XM4-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.SD.EDU.CN      \t202.194.97.150\t2001:Da8:7002:f801:202:197:97:150\n   DNS2.SD.EDU.CN      \t202.194.97.151\t2001:Da8:7002:f801:202:197:97:151\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=qdhkxy.edu.cn",
+  "address": [
+    "Qingdao, SD 266607",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.SD.EDU.CN",
+      "ip": "202.194.97.150",
+      "ipv6": "2001:Da8:7002:f801:202:197:97:150"
+    },
+    {
+      "host": "DNS2.SD.EDU.CN",
+      "ip": "202.194.97.151",
+      "ipv6": "2001:Da8:7002:f801:202:197:97:151"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Qingdao Vocational College of Aeronautical Science and Technology Co., Ltd",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:18+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.sd.edu.cn; dns2.sd.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "qdhkxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 330664; DNS resolver receipt: 2026-12-27T14:50:18+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

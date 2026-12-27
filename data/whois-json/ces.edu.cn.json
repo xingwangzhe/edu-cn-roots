@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ces.edu.cn",
+  "type": "full_record",
+  "org_en": "China Educational Software Center",
+  "org_cn": null,
+  "domain_name": "CES.EDU.CN",
+  "network_name": "SECCET-CN",
+  "admin_contact": "Long Fei (LF2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ces.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ces.edu.cn  ?\n\n\n\n\nChina Educational Software Center \n   Beijing, BJ 100031\n   China\n\n   Domain Name: CES.EDU.CN\n\n   Network Name:   SECCET-CN\n\n   Administrative Contact, Technical Contact:\n      Long Fei  (LF2-CER) \n\n   Domain Servers in listed order:\n\n   DNS.CES.EDU.CN      \t202.205.164.100\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ces.edu.cn",
+  "address": [
+    "Beijing, BJ 100031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.CES.EDU.CN",
+      "ip": "202.205.164.100"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "China Educational Software Center",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; cernet-1998summer https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml",
+    "source_last_observed": "1998; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:44+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ces.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-1998summer / CERNET official published factual domain listing; no republication licence / HTML table row 34 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188338; DNS resolver receipt: 2026-12-27T14:52:44+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

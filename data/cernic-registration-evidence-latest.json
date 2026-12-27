@@ -1,0 +1,167 @@
+{
+  "schema_version": "registration-evidence-1.0",
+  "batch": "20261227-150244",
+  "query_date": "2026-12-27",
+  "count": 11,
+  "scope": "Explicit registration claims from real CERNIC raw responses with missing fields or unsupported incomplete layout. Excluded from schema 2.0 canonical data and counts. No contact details included.",
+  "records": [
+    {
+      "root_domain": "bjau.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": null,
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bjau.edu.cn",
+      "response_statement": "域名 bjau.edu.cn 在 CERNIC 数据库中已有注册。",
+      "missing_required_fields": [
+        "organization_name",
+        "registration_date"
+      ],
+      "reason": "cn_status missing organization and date required by existing schema",
+      "raw_sha256": "77843969f2efe8adf115f528cd8206edf4ac38332554ff51860af173f4c6a7be",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "bjie.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": null,
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bjie.edu.cn",
+      "response_statement": "域名 bjie.edu.cn 在 CERNIC 数据库中已有注册。",
+      "missing_required_fields": [
+        "organization_name",
+        "registration_date"
+      ],
+      "reason": "cn_status missing organization and date required by existing schema",
+      "raw_sha256": "d86790f052b6e9f420ddb92fbf95a89d78ec84ff10cdf1a26c37c158505d709a",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "changjiang.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "2007-02-13",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=changjiang.edu.cn",
+      "response_statement": "域名 changjiang.edu.cn 已于20070213 在CERNIC注册.",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "39e306d3275fabce7baba98c48baea458b18cb22d2703da6984d33a775c25799",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "csct.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "1997-02-28",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=csct.edu.cn",
+      "response_statement": "域名 csct.edu.cn 已于19970228 在CERNIC注册 []",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "6e7b63106df24182582dc885732e9378c2d1d8844824a9235a5ce42f7220caec",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "pjlab.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "2022-02-28",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pjlab.edu.cn",
+      "response_statement": "域名 pjlab.edu.cn 已于20220228 在CERNIC注册.",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "cf33ac32fca8a4bb108aafa841746e7fe76f82f0d64c792cdb11f398a9ecbed0",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "rcoe.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": null,
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=rcoe.edu.cn",
+      "response_statement": "Domain Name: RCOE.EDU.CN",
+      "missing_required_fields": [
+        "nameservers_section"
+      ],
+      "reason": "English domain/organization record lacks nameserver section required by the original Python parser",
+      "raw_sha256": "9ad50833383bc718a92eed7bab123b153d967f414f56c9547461b408864e3733",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "sjz2hs.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": null,
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sjz2hs.edu.cn",
+      "response_statement": "域名 sjz2hs.edu.cn 在 CERNIC 数据库中已有注册。",
+      "missing_required_fields": [
+        "organization_name",
+        "registration_date"
+      ],
+      "reason": "cn_status missing organization and date required by existing schema",
+      "raw_sha256": "bdc882f2804b9326745045576fadba24a5911eb11c2407b3eb6fba35f0f0737f",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "tianjinjuilliard.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "2019-04-28",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tianjinjuilliard.edu.cn",
+      "response_statement": "域名 tianjinjuilliard.edu.cn 已于20190428 在CERNIC注册 []",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "d50be622da3611bd7d54e41ed1b177f02cefcd677caff0e7e4268e4b5067c859",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "xwyjs.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": null,
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xwyjs.edu.cn",
+      "response_statement": "域名 xwyjs.edu.cn 在 CERNIC 数据库中已有注册。",
+      "missing_required_fields": [
+        "organization_name",
+        "registration_date"
+      ],
+      "reason": "cn_status missing organization and date required by existing schema",
+      "raw_sha256": "92a03107bfbc3bc9230fb2727e12992663b6c59d6ad2a4022e0f9a673342e15f",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "zgclab.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "2022-03-22",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zgclab.edu.cn",
+      "response_statement": "域名 zgclab.edu.cn 已于20220322 在CERNIC注册.",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "d3689c57e5c4efd6dfe8696bb23baf84ea0d0366c27d89e51626867c8848f2d6",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    },
+    {
+      "root_domain": "zhejianglab.edu.cn",
+      "registered_asserted": true,
+      "query_date": "2026-12-27",
+      "registration_date_if_returned": "2018-12-13",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zhejianglab.edu.cn",
+      "response_statement": "域名 zhejianglab.edu.cn 已于20181213 在CERNIC注册.",
+      "missing_required_fields": [
+        "organization_name"
+      ],
+      "reason": "cn_status missing required nonempty organization name",
+      "raw_sha256": "b9cfd00233724edf15955d9ec2b6caa0275fdf28a1c1676ab7e2291df1e82414",
+      "evidence_basis": "original native runner reached parsing and saved the last raw response; explicit registration statement, not a canonical record"
+    }
+  ]
+}

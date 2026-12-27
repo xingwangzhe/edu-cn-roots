@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "yuznu.edu.cn",
+  "type": "full_record",
+  "org_en": "Yu Zhang Normal University",
+  "org_cn": null,
+  "domain_name": "YUZNU.EDU.CN",
+  "network_name": "NCTC-CN",
+  "admin_contact": "Hongqi Bi (HB5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for yuznu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois yuznu.edu.cn  ?\n\n\n\n\nYu Zhang Normal University \n   Nanchang, JX 330103\n   China\n\n   Domain Name: YUZNU.EDU.CN\n\n   Network Name:   NCTC-CN\n\n   Administrative Contact, Technical Contact:\n      Hongqi Bi  (HB5-CER) \n\n   Domain Servers in listed order:\n\n   ns1.yuznu.edu.cn    \t121.192.131.10\t2001:250:6c1c:f000::8\n   ns2.yuznu.edu.cn    \t218.204.132.116\t2001:250:6c1c:f000::9\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=yuznu.edu.cn",
+  "address": [
+    "Nanchang, JX 330103",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.yuznu.edu.cn",
+      "ip": "121.192.131.10",
+      "ipv6": "2001:250:6c1c:f000::8"
+    },
+    {
+      "host": "ns2.yuznu.edu.cn",
+      "ip": "218.204.132.116",
+      "ipv6": "2001:250:6c1c:f000::9"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yu Zhang Normal University",
+    "collected_from": "dami https://github.com/damitheswitch/china-universities-dataset/blob/8c4401c9415f1d996dade888729bca27879915d7/data/universities.json; daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026; 2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:41:53+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.yuznu.edu.cn; ns2.yuznu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.yuznu.edu.cn; yuznu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 467017 | lcandy2 / MIT / 江西 | dami / MIT / 569 | daosword / CC-BY-4.0 / 1261 | laosheng / public hyperlink fact only / 1612; DNS resolver receipt: 2026-12-27T14:41:53+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

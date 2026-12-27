@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gxmzu.edu.cn",
+  "type": "full_record",
+  "org_en": "GuangXi Minzu University",
+  "org_cn": null,
+  "domain_name": "GXMZU.EDU.CN",
+  "network_name": "GXUN-CN",
+  "admin_contact": "Wu Hua (WH58-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gxmzu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gxmzu.edu.cn  ?\n\n\n\n\nGuangXi Minzu University \n   Nanning, GX 530006\n   China\n\n   Domain Name: GXMZU.EDU.CN\n\n   Network Name:   GXUN-CN\n\n   Administrative Contact, Technical Contact:\n      Wu Hua  (WH58-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gxmzu.edu.cn    \t210.36.64.33\t240C:CE8F::7:210:36:64:33\n   ns2.gxmzu.edu.cn    \t210.36.64.34\t240C:CE8F::7:210:36:64:34\n   ns3.gxmzu.edu.cn    \t219.159.82.3\t240C:CE8F::7:219:159:82:3\n   ns4.gxmzu.edu.cn    \t219.159.83.201\t240C:CE8F::7:219:159:83:201\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gxmzu.edu.cn",
+  "address": [
+    "Nanning, GX 530006",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gxmzu.edu.cn",
+      "ip": "210.36.64.33",
+      "ipv6": "240C:CE8F::7:210:36:64:33"
+    },
+    {
+      "host": "ns2.gxmzu.edu.cn",
+      "ip": "210.36.64.34",
+      "ipv6": "240C:CE8F::7:210:36:64:34"
+    },
+    {
+      "host": "ns3.gxmzu.edu.cn",
+      "ip": "219.159.82.3",
+      "ipv6": "240C:CE8F::7:219:159:82:3"
+    },
+    {
+      "host": "ns4.gxmzu.edu.cn",
+      "ip": "219.159.83.201",
+      "ipv6": "240C:CE8F::7:219:159:83:201"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "GuangXi Minzu University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "210.36.64.33; 210.36.64.34; 219.159.82.3; 219.159.83.201",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gxmzu.edu.cn; www.gxmzu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 163828 | lcandy2 / MIT / 广西 | laosheng / public hyperlink fact only / 2544; DNS resolver receipt: 2026-12-27T14:44:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

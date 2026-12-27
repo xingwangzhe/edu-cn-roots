@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gz.edu.cn",
+  "type": "full_record",
+  "org_en": "Guizhou Education And Research Network",
+  "org_cn": null,
+  "domain_name": "GZ.EDU.CN",
+  "network_name": "GZERNET-CN",
+  "admin_contact": "Yang Shiping (YS5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gz.edu.cn  ?\n\n\n\n\nGuizhou Education And Research Network \n   Guiyang, GZ 550025\n   China\n\n   Domain Name: GZ.EDU.CN\n\n   Network Name:   GZERNET-CN\n\n   Administrative Contact:\n      Yang Shiping  (YS5-CER) \n   Network Name:   GZERNET-CN\n\n   Technical Contact:\n      Gao Hongfeng  (GH1-CER) \n\n   Domain Servers in listed order:\n\n   DNS.GZ.EDU.CN       \t210.40.112.33\n   SEC-DNS.GZ.EDU.CN   \t210.40.112.34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gz.edu.cn",
+  "address": [
+    "Guiyang, GZ 550025",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.GZ.EDU.CN",
+      "ip": "210.40.112.33"
+    },
+    {
+      "host": "SEC-DNS.GZ.EDU.CN",
+      "ip": "210.40.112.34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guizhou Education And Research Network",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; cernet-2000autumn https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3832.shtml",
+    "source_last_observed": "2000; 2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:53+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2000autumn / CERNET official published factual domain listing; no republication licence / HTML table row 29 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189029; DNS resolver receipt: 2026-12-27T14:52:53+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

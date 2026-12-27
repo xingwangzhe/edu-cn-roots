@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hnrpc.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Railway Professional Technology College",
+  "org_cn": null,
+  "domain_name": "HNRPC.EDU.CN",
+  "network_name": "HNRPC-CN",
+  "admin_contact": "Hui Cao (HC8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hnrpc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hnrpc.edu.cn  ?\n\n\n\n\nHunan Railway Professional Technology College \n   Zhuzhou, HN 412001\n   China\n\n   Domain Name: HNRPC.EDU.CN\n\n   Network Name:   HNRPC-CN\n\n   Administrative Contact, Technical Contact:\n      Hui Cao  (HC8-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.HNRPC.EDU.CN   \t210.43.44.4\t2001:250:4404::4\n   DNS.HNRPC.EDU.CN    \t218.196.4.1\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hnrpc.edu.cn",
+  "address": [
+    "Zhuzhou, HN 412001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.HNRPC.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    },
+    {
+      "host": "DNS.HNRPC.EDU.CN",
+      "ip": "218.196.4.1"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Railway Professional Technology College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:50+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hn.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hnrpc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172572; DNS resolver receipt: 2026-12-27T14:48:50+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

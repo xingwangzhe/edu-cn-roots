@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "pxu.edu.cn",
+  "type": "full_record",
+  "org_en": "Pingxiang University",
+  "org_cn": null,
+  "domain_name": "PXU.EDU.CN",
+  "network_name": "PXC-CN",
+  "admin_contact": "Junyu Xiao (JX8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for pxu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois pxu.edu.cn  ?\n\n\n\n\nPingxiang University \n   Pingxiang, JX 337055\n   China\n\n   Domain Name: PXU.EDU.CN\n\n   Network Name:   PXC-CN\n\n   Administrative Contact, Technical Contact:\n      Junyu Xiao  (JX8-CER) \n\n   Domain Servers in listed order:\n\n   ns1.pxu.edu.cn      \t222.204.100.1\t2001:250:6C31::1\n   ns2.pxu.edu.cn      \t117.40.229.11\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=pxu.edu.cn",
+  "address": [
+    "Pingxiang, JX 337055",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.pxu.edu.cn",
+      "ip": "222.204.100.1",
+      "ipv6": "2001:250:6C31::1"
+    },
+    {
+      "host": "ns2.pxu.edu.cn",
+      "ip": "117.40.229.11"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Pingxiang University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:57+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.pxu.edu.cn; ns2.pxu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "pxu.edu.cn; www.pxu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 330239 | lcandy2 / MIT / 江西 | laosheng / public hyperlink fact only / 1634; DNS resolver receipt: 2026-12-27T14:44:57+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sasu.edu.cn",
   "metadata": {
     "organization_or_record_name": "Sichuan Arts and Science University",
@@ -34,10 +34,10 @@
     "A_records": "222.208.232.166",
     "AAAA_records": "2001:da8:601b::1:8",
     "NS_records": "dns1.sasu.edu.cn; dns2.sasu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "AAAA overlaps CERNIC-published IPv6 address/peering list: 2001:da8:601b::1:8",
     "evidence_hostnames": "www.sasu.edu.cn",
-    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Direct *.edu.cn root candidate discovered via community-maintained China university domain index; not registry-verified. Included regardless of organization type.; DNS checked 2026-09-26 via Google Public DNS DoH.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; Only one-label-under-edu.cn roots are listed; deeper hostnames roll up to this root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for sasu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sasu.edu.cn  ?\n\n\n\n\nSichuan Arts and Science University \n   Dazhou, SC 635000\n   China\n\n   Domain Name: SASU.EDU.CN\n\n   Network Name:   DXSZ-CN\n\n   Administrative Contact, Technical Contact:\n      Li Lin  (LL89-CER) \n\n   Domain Servers in listed order:\n\n   dns1.sasu.edu.cn    \t211.83.79.210\t2001:DA8:601B::1:20\n   dns2.sasu.edu.cn    \t211.83.79.211\t2001:DA8:601B::1:21\n\n\n\n\n\n\n"

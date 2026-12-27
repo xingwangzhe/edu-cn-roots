@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cadal.edu.cn",
+  "type": "full_record",
+  "org_en": "CERNET Zhejiang Center",
+  "org_cn": null,
+  "domain_name": "CADAL.EDU.CN",
+  "network_name": "ZJU-CN",
+  "admin_contact": "Guo Ye (GY17-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cadal.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cadal.edu.cn  ?\n\n\n\n\nCERNET Zhejiang Center \n   Hangzhou, ZJ 310027\n   China\n\n   Domain Name: CADAL.EDU.CN\n\n   Network Name:   ZJU-CN\n\n   Administrative Contact, Technical Contact:\n      Guo Ye  (GY17-CER) \n\n   Domain Servers in listed order:\n\n   alpha.zju.edu.cn    \t210.32.0.7\t2001:da8:e000:77::7\n   ldns.zju.edu.cn     \t210.32.0.8\t2001:da8:e000:88::8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cadal.edu.cn",
+  "address": [
+    "Hangzhou, ZJ 310027",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "alpha.zju.edu.cn",
+      "ip": "210.32.0.7",
+      "ipv6": "2001:da8:e000:77::7"
+    },
+    {
+      "host": "ldns.zju.edu.cn",
+      "ip": "210.32.0.8",
+      "ipv6": "2001:da8:e000:88::8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "CERNET Zhejiang Center",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:00+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ldns.zju.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cadal.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 49916; DNS resolver receipt: 2026-12-27T14:47:00+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

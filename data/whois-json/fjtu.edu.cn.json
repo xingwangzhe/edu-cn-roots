@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "fjtu.edu.cn",
+  "type": "full_record",
+  "org_en": "Fujian Normal University",
+  "org_cn": null,
+  "domain_name": "FJTU.EDU.CN",
+  "network_name": "FJTU-CN",
+  "admin_contact": "Xu Li (XL141-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for fjtu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois fjtu.edu.cn  ?\n\n\n\n\nFujian Normal University \n   Fuzhou, FJ 350007\n   China\n\n   Domain Name: FJTU.EDU.CN\n\n   Network Name:   FJTU-CN\n\n   Administrative Contact:\n      Xu Li  (XL141-CER) \n   Network Name:   FJTU-CN\n\n   Technical Contact:\n      Chen Song  (CS6-CER) \n\n   Domain Servers in listed order:\n\n   dns.fjtu.edu.cn     \t59.77.192.66\t2001:da8:e802:1100:250:56ff:feb0:6b18\n   cnet.fjtu.edu.cn    \t210.34.32.220\t2001:da8:e802:1100:250:56ff:fe9d:868b\n   dns3.fjtu.edu.cn    \t27.150.16.53\t240e:980:8520:8f:8c47:692a:2d9b:8cbc\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=fjtu.edu.cn",
+  "address": [
+    "Fuzhou, FJ 350007",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.fjtu.edu.cn",
+      "ip": "59.77.192.66",
+      "ipv6": "2001:da8:e802:1100:250:56ff:feb0:6b18"
+    },
+    {
+      "host": "cnet.fjtu.edu.cn",
+      "ip": "210.34.32.220",
+      "ipv6": "2001:da8:e802:1100:250:56ff:fe9d:868b"
+    },
+    {
+      "host": "dns3.fjtu.edu.cn",
+      "ip": "27.150.16.53",
+      "ipv6": "240e:980:8520:8f:8c47:692a:2d9b:8cbc"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Fujian Normal University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "cnet.fjtu.edu.cn; dns.fjtu.edu.cn; dns3.fjtu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "fjtu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 415944 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188749; DNS resolver receipt: 2026-12-27T14:52:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

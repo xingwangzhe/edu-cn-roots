@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "immc.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "内蒙古医学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20020412",
+  "raw_note": "域名 immc.edu.cn  已于20020412 在CERNIC注册 [内蒙古医学院]",
+  "raw_text": "\nWhois Results for immc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois immc.edu.cn  ?\n\n\n\n域名 immc.edu.cn  已于20020412 在CERNIC注册 [内蒙古医学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=immc.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "内蒙古医学院",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; cernet-2002 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81530.shtml",
+    "source_last_observed": "2002; 2026-12-21; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:52:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "immc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Majestic Million / CC BY 3.0 Unported / GlobalRank 669738 | cernet-2002 / CERNET official published factual domain listing; no republication licence / HTML table row 202 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189616; DNS resolver receipt: 2026-12-27T14:52:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

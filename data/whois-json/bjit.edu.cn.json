@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bjit.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Institute Of Technology",
+  "org_cn": null,
+  "domain_name": "BJIT.EDU.CN",
+  "network_name": "BJIT-CN",
+  "admin_contact": "Furen Xue (FX1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bjit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bjit.edu.cn  ?\n\n\n\n\nBeijing Institute Of Technology \n   Beijing, BJ 100081\n   China\n\n   Domain Name: BJIT.EDU.CN\n\n   Network Name:   BJIT-CN\n\n   Administrative Contact, Technical Contact:\n      Furen Xue  (FX1-CER) \n\n   Domain Servers in listed order:\n\n   DNS.BJIT.EDU.CN     \t202.204.80.1\n   DNS2.BJIT.EDU.CN    \t202.204.80.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bjit.edu.cn",
+  "address": [
+    "Beijing, BJ 100081",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.BJIT.EDU.CN",
+      "ip": "202.204.80.1"
+    },
+    {
+      "host": "DNS2.BJIT.EDU.CN",
+      "ip": "202.204.80.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Institute Of Technology",
+    "collected_from": "cernet-1997winter https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3823.shtml",
+    "source_last_observed": "1997winter",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:59:45+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bjit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-1997winter / CERNET official published factual domain listing; no republication licence / HTML table row 149; DNS resolver receipt: 2026-12-27T14:59:45+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

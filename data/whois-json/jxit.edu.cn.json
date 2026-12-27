@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jxit.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangxi Institute of Technology",
+  "org_cn": null,
+  "domain_name": "JXIT.EDU.CN",
+  "network_name": "BLUESKY-CN",
+  "admin_contact": "Lixin Lin (LL8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jxit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jxit.edu.cn  ?\n\n\n\n\nJiangxi Institute of Technology \n   Nanchang, JX 330098\n   China\n\n   Domain Name: JXIT.EDU.CN\n\n   Network Name:   BLUESKY-CN\n\n   Administrative Contact, Technical Contact:\n      Lixin Lin  (LL8-CER) \n\n   Domain Servers in listed order:\n\n   dns2.jxit.edu.cn    \t210.35.172.2\t2001:250:6C08:100::6666\n   dns3.jxit.edu.cn    \t111.75.206.2\t2001:250:6C08:100::8888\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jxit.edu.cn",
+  "address": [
+    "Nanchang, JX 330098",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns2.jxit.edu.cn",
+      "ip": "210.35.172.2",
+      "ipv6": "2001:250:6C08:100::6666"
+    },
+    {
+      "host": "dns3.jxit.edu.cn",
+      "ip": "111.75.206.2",
+      "ipv6": "2001:250:6C08:100::8888"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangxi Institute of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:23+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "sdns.jxit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jxit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 214114; DNS resolver receipt: 2026-12-27T14:49:23+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

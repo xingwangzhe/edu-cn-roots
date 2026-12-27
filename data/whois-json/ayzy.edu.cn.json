@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ayzy.edu.cn",
+  "type": "full_record",
+  "org_en": "Anyang Vocational and Technical College",
+  "org_cn": null,
+  "domain_name": "AYZY.EDU.CN",
+  "network_name": "AVTC-CN",
+  "admin_contact": "Jingqi Yan (JY75-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ayzy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ayzy.edu.cn  ?\n\n\n\n\nAnyang Vocational and Technical College \n   Anyang, HA 455000\n   China\n\n   Domain Name: AYZY.EDU.CN\n\n   Network Name:   AVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Jingqi Yan  (JY75-CER) \n\n   Domain Servers in listed order:\n\n   ns1.ayzy.edu.cn     \t117.158.237.99\n   ns2.ayzy.edu.cn     \t42.247.36.67\n   nsv6.ayzy.edu.cn    \t2001:DA8:5063:100::45\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ayzy.edu.cn",
+  "address": [
+    "Anyang, HA 455000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.ayzy.edu.cn",
+      "ip": "117.158.237.99"
+    },
+    {
+      "host": "ns2.ayzy.edu.cn",
+      "ip": "42.247.36.67"
+    },
+    {
+      "host": "nsv6.ayzy.edu.cn",
+      "ip": "2001:DA8:5063:100::45",
+      "ipv6": "2001:DA8:5063:100::45"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Anyang Vocational and Technical College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:30+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.ayzy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ayzy.edu.cn; www.ayzy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 28941 | lcandy2 / MIT / 河南 | laosheng / public hyperlink fact only / 2031; DNS resolver receipt: 2026-12-27T14:44:30+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

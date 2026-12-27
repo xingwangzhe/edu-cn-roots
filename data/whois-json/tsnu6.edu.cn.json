@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "tsnu6.edu.cn",
+  "type": "full_record",
+  "org_en": "Tianshui Normal University",
+  "org_cn": null,
+  "domain_name": "TSNU6.EDU.CN",
+  "network_name": "TSNC-CN",
+  "admin_contact": "Zhixian Wen (ZW87-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for tsnu6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois tsnu6.edu.cn  ?\n\n\n\n\nTianshui Normal University \n   Tianshui, GS 741000\n   China\n\n   Domain Name: TSNU6.EDU.CN\n\n   Network Name:   TSNC-CN\n\n   Administrative Contact, Technical Contact:\n      Zhixian Wen  (ZW87-CER) \n\n   Domain Servers in listed order:\n\n   TSSNS.TSNU.EDU.CN   \t210.26.24.1\t2001:250:1409:24::1\n   TSPNS.TSNU6.EDU.CN  \t2001:250:1409:24::1\n   TSSNS2.TSNU6.EDU.CN \t2001:250:1409:24::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tsnu6.edu.cn",
+  "address": [
+    "Tianshui, GS 741000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "TSSNS.TSNU.EDU.CN",
+      "ip": "210.26.24.1",
+      "ipv6": "2001:250:1409:24::1"
+    },
+    {
+      "host": "TSPNS.TSNU6.EDU.CN",
+      "ip": "2001:250:1409:24::1",
+      "ipv6": "2001:250:1409:24::1"
+    },
+    {
+      "host": "TSSNS2.TSNU6.EDU.CN",
+      "ip": "2001:250:1409:24::2",
+      "ipv6": "2001:250:1409:24::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tianshui Normal University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:18+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "tspns.tsnu6.edu.cn; tssns2.tsnu6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "tsnu6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 432608; DNS resolver receipt: 2026-12-27T14:51:18+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

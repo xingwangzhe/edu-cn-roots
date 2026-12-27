@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "szns.edu.cn",
+  "type": "full_record",
+  "org_en": "Nanshan Educational Science Research Institute Of Shenzhen",
+  "org_cn": null,
+  "domain_name": "SZNS.EDU.CN",
+  "network_name": "SZNSEB-CN",
+  "admin_contact": "Yong Deng (YD22-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for szns.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois szns.edu.cn  ?\n\n\n\n\nNanshan Educational Science Research Institute Of Shenzhen \n   Shenzhen, GD 518052\n   China\n\n   Domain Name: SZNS.EDU.CN\n\n   Network Name:   SZNSEB-CN\n\n   Administrative Contact, Technical Contact:\n      Yong Deng  (YD22-CER) \n\n   Domain Servers in listed order:\n\n   dns1.szns.edu.cn    \t219.223.0.2\t2001:250:3c0b::A:2\n   dns2.szns.edu.cn    \t61.144.235.235\t2001:250:3c0b::B:235\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=szns.edu.cn",
+  "address": [
+    "Shenzhen, GD 518052",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.szns.edu.cn",
+      "ip": "219.223.0.2",
+      "ipv6": "2001:250:3c0b::A:2"
+    },
+    {
+      "host": "dns2.szns.edu.cn",
+      "ip": "61.144.235.235",
+      "ipv6": "2001:250:3c0b::B:235"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nanshan Educational Science Research Institute Of Shenzhen",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8-%E4%B8%AD%E8%81%8C%E5%AD%A6%E6%A0%A1.csv",
+    "source_last_observed": "2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.szns.edu.cn; dns2.szns.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "blzx.szns.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: daosword / CC-BY-4.0 / 3404; DNS resolver receipt: 2026-12-27T14:51:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

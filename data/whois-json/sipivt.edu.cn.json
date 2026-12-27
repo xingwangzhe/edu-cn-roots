@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sipivt.edu.cn",
+  "type": "full_record",
+  "org_en": "Suzhou Industrial Park Institute of Vocational",
+  "org_cn": null,
+  "domain_name": "SIPIVT.EDU.CN",
+  "network_name": "SIPIVT-CN",
+  "admin_contact": "Yongqing Huang (YH27-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sipivt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sipivt.edu.cn  ?\n\n\n\n\nSuzhou Industrial Park Institute of Vocational \n   Suzhou, JS 215021\n   China\n\n   Domain Name: SIPIVT.EDU.CN\n\n   Network Name:   SIPIVT-CN\n\n   Administrative Contact:\n      Yongqing Huang  (YH27-CER) \n   Network Name:   SIPIVT-CN\n\n   Technical Contact:\n      Jian Zheng  (JZ41-CER) \n\n   Domain Servers in listed order:\n\n   dns1.sipivt.edu.cn  \t219.219.12.2\n   dns2.sipivt.edu.cn  \t219.219.13.2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sipivt.edu.cn",
+  "address": [
+    "Suzhou, JS 215021",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.sipivt.edu.cn",
+      "ip": "219.219.12.2"
+    },
+    {
+      "host": "dns2.sipivt.edu.cn",
+      "ip": "219.219.13.2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Suzhou Industrial Park Institute of Vocational",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:49+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.ivt.edu.cn; dns1.sipivt.edu.cn; dns2.ivt.edu.cn; dns2.sipivt.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sipivt.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 369333; DNS resolver receipt: 2026-12-27T14:50:49+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

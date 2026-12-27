@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "scqec.edu.cn",
+  "type": "full_record",
+  "org_en": "Sichuan Vocational and Technical College of Quality Engineering",
+  "org_cn": null,
+  "domain_name": "SCQEC.EDU.CN",
+  "network_name": "SCQEC-CN",
+  "admin_contact": "Linlin Ye (LY4-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for scqec.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scqec.edu.cn  ?\n\n\n\n\nSichuan Vocational and Technical College of Quality Engineering \n   Leshan, SC 614201\n   China\n\n   Domain Name: SCQEC.EDU.CN\n\n   Network Name:   SCQEC-CN\n\n   Administrative Contact, Technical Contact:\n      Linlin Ye  (LY4-CER) \n\n   Domain Servers in listed order:\n\n   dns1.scqec.edu.cn   \t202.115.254.250\t2001:da8:6030:14:202:115:254:250\n   dns2.scqec.edu.cn   \t202.115.254.251\t2001:da8:6030:14:202:115:254:251\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scqec.edu.cn",
+  "address": [
+    "Leshan, SC 614201",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.scqec.edu.cn",
+      "ip": "202.115.254.250",
+      "ipv6": "2001:da8:6030:14:202:115:254:250"
+    },
+    {
+      "host": "dns2.scqec.edu.cn",
+      "ip": "202.115.254.251",
+      "ipv6": "2001:da8:6030:14:202:115:254:251"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Sichuan Vocational and Technical College of Quality Engineering",
+    "collected_from": "laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.scqec.edu.cn; dns2.scqec.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.scqec.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: laosheng / public hyperlink fact only / 2804; DNS resolver receipt: 2026-12-27T14:50:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

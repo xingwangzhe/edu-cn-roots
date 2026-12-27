@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jsspu.edu.cn",
+  "type": "full_record",
+  "org_en": "Suzhou Polytechnic University (Suzhou Open University)",
+  "org_cn": null,
+  "domain_name": "JSSPU.EDU.CN",
+  "network_name": "SZVU-CN",
+  "admin_contact": "JingBo Yang (JY77-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jsspu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jsspu.edu.cn  ?\n\n\n\n\nSuzhou Polytechnic University (Suzhou Open University) \n   Suzhou, JS 215104\n   China\n\n   Domain Name: JSSPU.EDU.CN\n\n   Network Name:   SZVU-CN\n\n   Administrative Contact, Technical Contact:\n      JingBo Yang  (JY77-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jsspu.edu.cn   \t219.219.168.18\t2001:DA8:100C:2000:219:219:168:18\n   dns2.jsspu.edu.cn   \t219.219.168.28\t2001:DA8:100C:2000:219:219:168:28\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jsspu.edu.cn",
+  "address": [
+    "Suzhou, JS 215104",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.jsspu.edu.cn",
+      "ip": "219.219.168.18",
+      "ipv6": "2001:DA8:100C:2000:219:219:168:18"
+    },
+    {
+      "host": "dns2.jsspu.edu.cn",
+      "ip": "219.219.168.28",
+      "ipv6": "2001:DA8:100C:2000:219:219:168:28"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Suzhou Polytechnic University (Suzhou Open University)",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:19+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.jsspu.edu.cn; dns2.jsspu.edu.cn; ns.jsspu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jsspu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 212804; DNS resolver receipt: 2026-12-27T14:49:19+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

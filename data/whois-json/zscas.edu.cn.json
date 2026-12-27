@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zscas.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "绍兴文理学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "19990315",
+  "raw_note": "域名 zscas.edu.cn  已于19990315 在CERNIC注册 [绍兴文理学院]",
+  "raw_text": "\nWhois Results for zscas.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zscas.edu.cn  ?\n\n\n\n域名 zscas.edu.cn  已于19990315 在CERNIC注册 [绍兴文理学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zscas.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "绍兴文理学院",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; cernet-2000autumn https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3832.shtml",
+    "source_last_observed": "2000; 2026-12-21",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:53:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zscas.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2000autumn / CERNET official published factual domain listing; no republication licence / HTML table row 37 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191797; DNS resolver receipt: 2026-12-27T14:53:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

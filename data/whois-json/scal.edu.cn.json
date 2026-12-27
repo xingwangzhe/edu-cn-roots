@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "scal.edu.cn",
+  "type": "full_record",
+  "org_en": "Steering Committee for Academic Libraries of China",
+  "org_cn": null,
+  "domain_name": "SCAL.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Qiang Zhu (QZ7-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for scal.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scal.edu.cn  ?\n\n\n\n\nSteering Committee for Academic Libraries of China \n   Beijing, BJ 100871\n   China\n\n   Domain Name: SCAL.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact:\n      Qiang Zhu  (QZ7-CER) \n   Network Name:   \n\n   Technical Contact:\n      Bo Wang  (BW5-CER) \n\n   Domain Servers in listed order:\n\n   dns1.scal.edu.cn    \t162.105.140.111\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scal.edu.cn",
+  "address": [
+    "Beijing, BJ 100871",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.scal.edu.cn",
+      "ip": "162.105.140.111"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Steering Committee for Academic Libraries of China",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:50:32+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "scal.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 350929; DNS resolver receipt: 2026-12-27T14:50:32+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

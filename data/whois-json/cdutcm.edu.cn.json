@@ -28,7 +28,7 @@
     "China"
   ],
   "raw_note": null,
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cdutcm.edu.cn",
   "raw_text": "\nWhois Results for cdutcm.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cdutcm.edu.cn  ?\n\n\n\n\nChengdu University Of Traditional Chinese Medicine \n   Chengdu, SC 610075\n   China\n\n   Domain Name: CDUTCM.EDU.CN\n\n   Network Name:   CDUTCM-CN\n\n   Administrative Contact:\n      Shuguang Yu  (SY45-CER) \n   Network Name:   CDUTCM-CN\n\n   Technical Contact:\n      Chuanbiao Wen  (CW35-CER) \n\n   Domain Servers in listed order:\n\n   PRIDNS.CDUTCM.EDU.CN\t210.41.222.32\t2001:250:200a:4::3\n   SECDNS.CDUTCM.EDU.CN\t210.41.208.33\n   THIDNS.CDUTCM.EDU.CN\t222.210.27.187\n\n\n\n\n\n\n",
   "metadata": {
@@ -39,9 +39,9 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "",
     "evidence_hostnames": "cdutcm.edu.cn; www.cdutcm.edu.cn",
-    "review_notes": "Hipo source labels: Chengdu University of Traditional Chinese Medicine. Source commit 603e10f51b67c6553b9bca9aecc0db4c2417ed10. CERNIC queried in system Chrome on 2026-10-04. Source organization labels are not substituted for CERNIC names. Current DNS and CERNET address association not checked. No organization-type filtering; subdomains rolled up.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Hipo source labels: Chengdu University of Traditional Chinese Medicine. Source commit 603e10f51b67c6553b9bca9aecc0db4c2417ed10. CERNIC queried in system Chrome on 2026-10-04. Source organization labels are not substituted for CERNIC names. Current DNS and CERNET address association not checked. No organization-type filtering; subdomains rolled up.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   }
 }

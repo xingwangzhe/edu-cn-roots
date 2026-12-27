@@ -1,0 +1,264 @@
+{
+  "query_date": "2026-12-27",
+  "legacy_count": 1439,
+  "new_public_candidates": 3429,
+  "total_unique_candidates_including_legacy": 4868,
+  "discovery_batch_counts": [
+    1831,
+    1116,
+    482
+  ],
+  "discovery_input_sha256": "0d3e35aded0c99118cc557ca61c518178f0eba4a7b2015d2f921e015171c064a",
+  "dns_observations": {
+    "ns_present": 1754,
+    "public_address": 20,
+    "no_public_answer": 15,
+    "resolver_error": 310,
+    "nxdomain": 1330
+  },
+  "dns_public_positive": 1774,
+  "dns_note": "Public DNS responses, not registration or current website availability. No live site probing from DNS discovery. Legacy WHOIS-only refresh preserved earlier DNS evidence.",
+  "new_native_batch": {
+    "batch": "20261227-150244",
+    "actual_reported_schema_valid": 3417,
+    "localized_duplicate_correction": 1,
+    "unmodeled_registration_evidence_count": 11,
+    "raw_report_sha256": "9ba75342b4de5a3745a84b4c531c63c215ddfc86b7bac9aee4d6fc7bb7e741a6"
+  },
+  "repaired_records": [
+    {
+      "root_domain": "njevc.edu.cn",
+      "query_date": "2026-12-27",
+      "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=njevc.edu.cn",
+      "raw_sha256": "41b6e686f21b9fcdc6cc51b8292a0f8bf761cf3681842a6a3279a3f532186d00",
+      "original_error": "duplicate nameserver address elements",
+      "repair": "removed exactly one duplicate address from the same nameserver addresses array; preserved order, all unique address values, WHOIS fields and raw_text",
+      "validated_result_type": "full_record",
+      "evidence_basis": "original native runner had reached parser/schema validation after HTTP response; saved raw response re-parsed locally"
+    }
+  ],
+  "new_canonical_result_types": {
+    "full_record": 2082,
+    "cn_status": 724,
+    "not_found": 612
+  },
+  "canonical_count": 4857,
+  "canonical_result_types": {
+    "full_record": 3273,
+    "not_found": 635,
+    "cn_status": 949
+  },
+  "canonical_registered_response_count": 4222,
+  "canonical_not_found_count": 635,
+  "separate_registered_evidence_count": 11,
+  "source_attribution": [
+    {
+      "source": "Cisco Umbrella",
+      "source_category": "Passive public DNS popularity list",
+      "source_license": "free public download; redistribution licence not separately stated",
+      "reference_url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip",
+      "source_observed": "2026-12-27",
+      "source_commit": null,
+      "observed_new_candidate_count": 2
+    },
+    {
+      "source": "Common Crawl Web Graph 2022 May-Aug",
+      "source_category": "Public domain graph / hyperlinks (including dangling nodes)",
+      "source_license": "Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use)",
+      "reference_url": "https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+      "source_observed": "2022-09-23",
+      "source_commit": null,
+      "observed_new_candidate_count": 442
+    },
+    {
+      "source": "Common Crawl Web Graph 2026 Q4",
+      "source_category": "Public domain graph / hyperlinks (including dangling nodes)",
+      "source_license": "Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use)",
+      "reference_url": "https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+      "source_observed": "2026-12-21",
+      "source_commit": null,
+      "observed_new_candidate_count": 1020
+    },
+    {
+      "source": "Majestic Million",
+      "source_category": "Web link-based root-domain popularity directory",
+      "source_license": "CC BY 3.0 Unported",
+      "reference_url": "https://downloads.majestic.com/majestic_million.csv",
+      "source_observed": "2026-12-27T14:45:50+08:00",
+      "source_commit": null,
+      "observed_new_candidate_count": 68
+    },
+    {
+      "source": "ROR v2.17",
+      "source_category": "Research Organization Registry official domains and website",
+      "source_license": "CC0 1.0",
+      "reference_url": "https://doi.org/10.5281/zenodo.25205091",
+      "source_observed": "2026-12-14",
+      "source_commit": null,
+      "observed_new_candidate_count": 27
+    },
+    {
+      "source": "Tranco",
+      "source_category": "Web popularity research list; multiple source providers",
+      "source_license": "source-specific terms apply (https://tranco-list.eu/methodology)",
+      "reference_url": "https://tranco-list.eu/top-1m.csv.zip",
+      "source_observed": "2026-12-27",
+      "source_commit": null,
+      "observed_new_candidate_count": 19
+    },
+    {
+      "source": "Wikidata",
+      "source_category": "Public knowledge graph China official website property",
+      "source_license": "CC0 1.0",
+      "reference_url": "https://query.wikidata.org/sparql",
+      "source_observed": "2026-12-27T14:48:27.347897+08:00",
+      "source_commit": null,
+      "observed_new_candidate_count": 4
+    },
+    {
+      "source": "cernet-1997winter",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3823.shtml",
+      "source_observed": "1997winter",
+      "source_commit": null,
+      "observed_new_candidate_count": 19
+    },
+    {
+      "source": "cernet-1998spring",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3825.shtml",
+      "source_observed": "1998",
+      "source_commit": null,
+      "observed_new_candidate_count": 13
+    },
+    {
+      "source": "cernet-1998summer",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml",
+      "source_observed": "1998",
+      "source_commit": null,
+      "observed_new_candidate_count": 28
+    },
+    {
+      "source": "cernet-2000autumn",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3832.shtml",
+      "source_observed": "2000",
+      "source_commit": null,
+      "observed_new_candidate_count": 15
+    },
+    {
+      "source": "cernet-2000winter",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_3836.shtml",
+      "source_observed": "2000winter",
+      "source_commit": null,
+      "observed_new_candidate_count": 17
+    },
+    {
+      "source": "cernet-2001q1",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_3837.shtml",
+      "source_observed": "2001q1",
+      "source_commit": null,
+      "observed_new_candidate_count": 13
+    },
+    {
+      "source": "cernet-2002",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81530.shtml",
+      "source_observed": "2002",
+      "source_commit": null,
+      "observed_new_candidate_count": 71
+    },
+    {
+      "source": "cernet-2003",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81531.shtml",
+      "source_observed": "2003",
+      "source_commit": null,
+      "observed_new_candidate_count": 32
+    },
+    {
+      "source": "cernet-2006-members",
+      "source_category": "Historical official CERNET membership/domain registration notice",
+      "source_license": "CERNET official published factual domain listing; no republication licence",
+      "reference_url": "https://www.cernet.edu.cn/cernet_fu_wu/cernet_news/zui_xin_bo_bao/200603/t20060323_70234.shtml",
+      "source_observed": "2006-members",
+      "source_commit": null,
+      "observed_new_candidate_count": 4
+    },
+    {
+      "source": "dami",
+      "source_category": "community current university ranking directory",
+      "source_license": "MIT",
+      "reference_url": "https://github.com/damitheswitch/china-universities-dataset/blob/8c4401c9415f1d996dade888729bca27879915d7/data/universities.json",
+      "source_observed": "2026",
+      "source_commit": "8c4401c9415f1d996dade888729bca27879915d7",
+      "observed_new_candidate_count": 57
+    },
+    {
+      "source": "daosword",
+      "source_category": "public higher-education dataset",
+      "source_license": "CC-BY-4.0",
+      "reference_url": "https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv",
+      "source_observed": "2026-12-27T14:40:43+08:00",
+      "source_commit": "2a810d061b4670964e8ff845accc32942531f0aa",
+      "observed_new_candidate_count": 647
+    },
+    {
+      "source": "gov",
+      "source_category": "research passive DNS; A/AAAA liveness from seven sites",
+      "source_license": "GPL-3.0",
+      "reference_url": "https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+      "source_observed": "2026-05",
+      "source_commit": "03fbe5d3101e328d41579878f481f8e8c04249fb",
+      "observed_new_candidate_count": 1796
+    },
+    {
+      "source": "laosheng",
+      "source_category": "community educational directory",
+      "source_license": "public hyperlink fact only",
+      "reference_url": "https://laosheng.top/fuwu/yuanxiao",
+      "source_observed": "2026-12-27T14:40:03.681238+08:00",
+      "source_commit": null,
+      "observed_new_candidate_count": 794
+    },
+    {
+      "source": "laosheng-adult",
+      "source_category": "community educational directory",
+      "source_license": "public hyperlink fact only",
+      "reference_url": "https://laosheng.top/fuwu/gaokao",
+      "source_observed": "2026-12-27T14:40:11.995006+08:00",
+      "source_commit": null,
+      "observed_new_candidate_count": 14
+    },
+    {
+      "source": "lcandy2",
+      "source_category": "community higher-education directory",
+      "source_license": "MIT",
+      "reference_url": "https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+      "source_observed": "2026-12-27T14:40:43+08:00",
+      "source_commit": "4df1e87acceca03685f3d0ac1127b94874d16b4b",
+      "observed_new_candidate_count": 627
+    },
+    {
+      "source": "swot",
+      "source_category": "updated educational email domain directory",
+      "source_license": "MIT",
+      "reference_url": "https://github.com/JetBrains/swot/blob/39a24e23eb74ad39fd2d60e6c5598e878d4b1fa3/lib/domains/cn/edu/hgu.txt",
+      "source_observed": "2026-12-27T14:40:43+08:00",
+      "source_commit": "39a24e23eb74ad39fd2d60e6c5598e878d4b1fa3",
+      "observed_new_candidate_count": 4
+    }
+  ],
+  "source_note": "Per-domain source URL/observation and evidence hostnames are in the original metadata. Candidate lists were used as public factual discovery leads; only independently checked CERNIC results enter canonical data. Independent sources may overlap and third-party content retains its respective licenses. No source list/archive republished wholesale."
+}

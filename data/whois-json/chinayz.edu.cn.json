@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "chinayz.edu.cn",
+  "type": "full_record",
+  "org_en": "National Information and Career center for University",
+  "org_cn": null,
+  "domain_name": "CHINAYZ.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Xiaohua Ning (XN2-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for chinayz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois chinayz.edu.cn  ?\n\n\n\n\nNational Information and Career center for University \n   Beijing, BJ 100083\n   China\n\n   Domain Name: CHINAYZ.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Xiaohua Ning  (XN2-CER) \n\n   Domain Servers in listed order:\n\n   dns.online.edu.cn   \t202.205.0.1\t2001:DA8:20D:40d2::101\n   dns2.online.edu.cn  \t202.205.0.2\t2001:DA8:20D:40d2::102\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=chinayz.edu.cn",
+  "address": [
+    "Beijing, BJ 100083",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.online.edu.cn",
+      "ip": "202.205.0.1",
+      "ipv6": "2001:DA8:20D:40d2::101"
+    },
+    {
+      "host": "dns2.online.edu.cn",
+      "ip": "202.205.0.2",
+      "ipv6": "2001:DA8:20D:40d2::102"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "National Information and Career center for University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:54:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "chinayz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188365; DNS resolver receipt: 2026-12-27T14:54:12+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

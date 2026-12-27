@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "niso.edu.cn",
+  "type": "full_record",
+  "org_en": "National Human Resources Institute for Service",
+  "org_cn": null,
+  "domain_name": "NISO.EDU.CN",
+  "network_name": "TNTS-CN",
+  "admin_contact": "Qiao Wu (QW20-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for niso.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois niso.edu.cn  ?\n\n\n\n\nNational Human Resources Institute for Service \n   Beijing, BJ 100084\n   China\n\n   Domain Name: NISO.EDU.CN\n\n   Network Name:   TNTS-CN\n\n   Administrative Contact, Technical Contact:\n      Qiao Wu  (QW20-CER) \n\n   Domain Servers in listed order:\n\n   dns.online.edu.cn   \t202.205.0.1\t2001:DA8:20D:40d2::101\n   dns2.online.edu.cn  \t202.205.0.2\t2001:DA8:20D:40d2::102\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=niso.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.online.edu.cn",
+      "ip": "202.205.0.1",
+      "ipv6": "2001:DA8:20D:40d2::101"
+    },
+    {
+      "host": "dns2.online.edu.cn",
+      "ip": "202.205.0.2",
+      "ipv6": "2001:DA8:20D:40d2::102"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "National Human Resources Institute for Service",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:01:21+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "niso.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181926; DNS resolver receipt: 2026-12-27T15:01:21+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

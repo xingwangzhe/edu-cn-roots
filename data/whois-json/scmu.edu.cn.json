@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "scmu.edu.cn",
+  "type": "full_record",
+  "org_en": "South-Central Minzu University",
+  "org_cn": null,
+  "domain_name": "SCMU.EDU.CN",
+  "network_name": "CSUN-CN",
+  "admin_contact": "Hong Liu (HL147-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for scmu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois scmu.edu.cn  ?\n\n\n\n\nSouth-Central Minzu University \n   Wuhan, HB 430074\n   China\n\n   Domain Name: SCMU.EDU.CN\n\n   Network Name:   CSUN-CN\n\n   Administrative Contact, Technical Contact:\n      Hong Liu  (HL147-CER) \n\n   Domain Servers in listed order:\n\n   dns1.scmu.edu.cn    \t210.42.144.30\t2001:da8:3003:2::30\n   dns2.scmu.edu.cn    \t210.42.159.30\t2001:da8:3003:1::30\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=scmu.edu.cn",
+  "address": [
+    "Wuhan, HB 430074",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.scmu.edu.cn",
+      "ip": "210.42.144.30",
+      "ipv6": "2001:da8:3003:2::30"
+    },
+    {
+      "host": "dns2.scmu.edu.cn",
+      "ip": "210.42.159.30",
+      "ipv6": "2001:da8:3003:1::30"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "South-Central Minzu University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.scmu.edu.cn; dns2.scmu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "scmu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 352182; DNS resolver receipt: 2026-12-27T14:50:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

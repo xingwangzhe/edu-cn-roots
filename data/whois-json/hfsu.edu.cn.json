@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hfsu.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "河北外国语学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20150708",
+  "raw_note": "域名 hfsu.edu.cn  已于20150708 在CERNIC注册 [河北外国语学院]",
+  "raw_text": "\nWhois Results for hfsu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hfsu.edu.cn  ?\n\n\n\n域名 hfsu.edu.cn  已于20150708 在CERNIC注册 [河北外国语学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hfsu.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "河北外国语学院",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:48:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hfsu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 169844; DNS resolver receipt: 2026-12-27T14:48:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hpl.edu.cn",
+  "type": "full_record",
+  "org_en": "Hainan Vocational College of Political Science and Law",
+  "org_cn": null,
+  "domain_name": "HPL.EDU.CN",
+  "network_name": "HPLC-CN",
+  "admin_contact": "Yun Liu (YL237-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hpl.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hpl.edu.cn  ?\n\n\n\n\nHainan Vocational College of Political Science and Law \n   haikou, HI 571100\n   China\n\n   Domain Name: HPL.EDU.CN\n\n   Network Name:   HPLC-CN\n\n   Administrative Contact:\n      Yun Liu  (YL237-CER) \n   Network Name:   HPLC-CN\n\n   Technical Contact:\n      Zhe Shi  (ZS44-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hpl.edu.cn      \t125.217.112.110\t2001:250:380C::6E\n   ns2.hpl.edu.cn      \t125.217.112.111\t2001:250:380C::6F\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hpl.edu.cn",
+  "address": [
+    "haikou, HI 571100",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hpl.edu.cn",
+      "ip": "125.217.112.110",
+      "ipv6": "2001:250:380C::6E"
+    },
+    {
+      "host": "ns2.hpl.edu.cn",
+      "ip": "125.217.112.111",
+      "ipv6": "2001:250:380C::6F"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hainan Vocational College of Political Science and Law",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:51+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.hpl.edu.cn; ns2.hpl.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hpl.edu.cn; www.hpl.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 175351 | laosheng / public hyperlink fact only / 2646; DNS resolver receipt: 2026-12-27T14:45:51+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

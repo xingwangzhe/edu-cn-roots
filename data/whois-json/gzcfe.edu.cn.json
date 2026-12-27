@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gzcfe.edu.cn",
+  "type": "full_record",
+  "org_en": "Guizhou Vocational College of Finance and Economics",
+  "org_cn": null,
+  "domain_name": "GZCFE.EDU.CN",
+  "network_name": "GZCFE-CN",
+  "admin_contact": "Yvyv Qiu (YQ26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gzcfe.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gzcfe.edu.cn  ?\n\n\n\n\nGuizhou Vocational College of Finance and Economics \n   Guiyang, GZ 551400\n   China\n\n   Domain Name: GZCFE.EDU.CN\n\n   Network Name:   GZCFE-CN\n\n   Administrative Contact, Technical Contact:\n      Yvyv Qiu  (YQ26-CER) \n\n   Domain Servers in listed order:\n\n   ns.gzcfe.edu.cn     \t42.247.76.192\t2001:0250:2C31::1\n   ns1.gzcfe.edu.cn    \t42.247.76.193\t2001:0250:2C31::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gzcfe.edu.cn",
+  "address": [
+    "Guiyang, GZ 551400",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns.gzcfe.edu.cn",
+      "ip": "42.247.76.192",
+      "ipv6": "2001:0250:2C31::1"
+    },
+    {
+      "host": "ns1.gzcfe.edu.cn",
+      "ip": "42.247.76.193",
+      "ipv6": "2001:0250:2C31::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guizhou Vocational College of Finance and Economics",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:48:20+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gzcfe.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 164218; DNS resolver receipt: 2026-12-27T14:48:20+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

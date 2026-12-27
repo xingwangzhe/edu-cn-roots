@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hljucm.edu.cn",
+  "type": "full_record",
+  "org_en": "HeiLongJiang University Of Chinese Medicine",
+  "org_cn": null,
+  "domain_name": "HLJUCM.EDU.CN",
+  "network_name": "HLJUCM-CN",
+  "admin_contact": "Liheng Li (LL39-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hljucm.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hljucm.edu.cn  ?\n\n\n\n\nHeiLongJiang University Of Chinese Medicine \n   HARBin, HL 150040\n   China\n\n   Domain Name: HLJUCM.EDU.CN\n\n   Network Name:   HLJUCM-CN\n\n   Administrative Contact, Technical Contact:\n      Liheng Li  (LL39-CER) \n\n   Domain Servers in listed order:\n\n   ns2.hosting.edu.cn  \t121.194.2.55\t2001:DA8:20D:40d2::155\n   dns1.hljucm.edu.cn  \t58.155.1.10\n   dns2.hljucm.edu.cn  \t58.155.1.11\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hljucm.edu.cn",
+  "address": [
+    "HARBin, HL 150040",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns2.hosting.edu.cn",
+      "ip": "121.194.2.55",
+      "ipv6": "2001:DA8:20D:40d2::155"
+    },
+    {
+      "host": "dns1.hljucm.edu.cn",
+      "ip": "58.155.1.10"
+    },
+    {
+      "host": "dns2.hljucm.edu.cn",
+      "ip": "58.155.1.11"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "HeiLongJiang University Of Chinese Medicine",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:44+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.cernet.com; ns2.cernet.com",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hljucm.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172044; DNS resolver receipt: 2026-12-27T14:48:44+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "blcu6.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Language And Culture University",
+  "org_cn": null,
+  "domain_name": "BLCU6.EDU.CN",
+  "network_name": "BLCU-CN",
+  "admin_contact": "XiaoYu Jing (XJ1-CN)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for blcu6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois blcu6.edu.cn  ?\n\n\n\n\nBeijing Language And Culture University \n   Beijing, BJ 100083\n   China\n\n   Domain Name: BLCU6.EDU.CN\n\n   Network Name:   BLCU-CN\n\n   Administrative Contact:\n      XiaoYu Jing  (XJ1-CN) \n   Network Name:   BLCU-CN\n\n   Technical Contact:\n      Jinghai Pi  (JP8-CER) \n\n   Domain Servers in listed order:\n\n   dns.blcu6.edu.cn    \t202.112.192.20\t2001:da8:22d:e000::10\n   dns2.blcu6.edu.cn   \t202.112.192.21\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=blcu6.edu.cn",
+  "address": [
+    "Beijing, BJ 100083",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.blcu6.edu.cn",
+      "ip": "202.112.192.20",
+      "ipv6": "2001:da8:22d:e000::10"
+    },
+    {
+      "host": "dns2.blcu6.edu.cn",
+      "ip": "202.112.192.21"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Language And Culture University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:53+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.blcu6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "blcu6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 41456; DNS resolver receipt: 2026-12-27T14:46:53+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

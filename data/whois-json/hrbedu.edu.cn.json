@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hrbedu.edu.cn",
+  "type": "not_found",
+  "org_en": null,
+  "org_cn": null,
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": null,
+  "raw_note": "Whois Results for hrbedu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hrbedu.edu.cn  ?\n\n\n\n在 CERNIC 数据库中没有找到关键字hrbedu.edu.cn 的域名/地址记录\n\n\n\n\nBack",
+  "raw_text": "\nWhois Results for hrbedu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hrbedu.edu.cn  ?\n\n\n\n在 CERNIC 数据库中没有找到关键字hrbedu.edu.cn 的域名/地址记录\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hrbedu.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T15:00:56+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: not_found (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hrbedu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7181293; DNS resolver receipt: 2026-12-27T15:00:56+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

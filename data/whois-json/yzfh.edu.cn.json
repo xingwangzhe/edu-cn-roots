@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "yzfh.edu.cn",
+  "type": "full_record",
+  "org_en": "Office of Internatinoal Relations, Peking University",
+  "org_cn": null,
+  "domain_name": "YZFH.EDU.CN",
+  "network_name": "PKU-CN",
+  "admin_contact": "Yan Bai (YB9-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for yzfh.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois yzfh.edu.cn  ?\n\n\n\n\nOffice of Internatinoal Relations, Peking University \n   Beijing, BJ 100871\n   China\n\n   Domain Name: YZFH.EDU.CN\n\n   Network Name:   PKU-CN\n\n   Administrative Contact, Technical Contact:\n      Yan Bai  (YB9-CER) \n\n   Domain Servers in listed order:\n\n   dns1.yzfh.edu.cn    \t222.29.81.149\n   dns2.yzfh.edu.cn    \t222.29.81.234\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=yzfh.edu.cn",
+  "address": [
+    "Beijing, BJ 100871",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.yzfh.edu.cn",
+      "ip": "222.29.81.149"
+    },
+    {
+      "host": "dns2.yzfh.edu.cn",
+      "ip": "222.29.81.234"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Office of Internatinoal Relations, Peking University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:59:08+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.yzfh.edu.cn; dns2.yzfh.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "yzfh.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191678; DNS resolver receipt: 2026-12-27T14:59:08+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

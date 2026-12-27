@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zmuzh.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhuhai Campus Of Zunyi Medical University",
+  "org_cn": null,
+  "domain_name": "ZMUZH.EDU.CN",
+  "network_name": "ZMUZH-CN",
+  "admin_contact": "Chaoqun Yao (CY43-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zmuzh.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zmuzh.edu.cn  ?\n\n\n\n\nZhuhai Campus Of Zunyi Medical University \n   Zhuhai, GD 519041\n   China\n\n   Domain Name: ZMUZH.EDU.CN\n\n   Network Name:   ZMUZH-CN\n\n   Administrative Contact, Technical Contact:\n      Chaoqun Yao  (CY43-CER) \n\n   Domain Servers in listed order:\n\n   ns1.zmuzh.edu.cn    \t42.247.83.158\t2001:250:3085:0:42:247:83:158\n   ns2.zmuzh.edu.cn    \t219.128.81.92\t2001:250:3085:0:42:247:83:159\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zmuzh.edu.cn",
+  "address": [
+    "Zhuhai, GD 519041",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.zmuzh.edu.cn",
+      "ip": "42.247.83.158",
+      "ipv6": "2001:250:3085:0:42:247:83:158"
+    },
+    {
+      "host": "ns2.zmuzh.edu.cn",
+      "ip": "219.128.81.92",
+      "ipv6": "2001:250:3085:0:42:247:83:159"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhuhai Campus Of Zunyi Medical University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.zmuzh.edu.cn; ns2.zmuzh.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zmuzh.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 469503; DNS resolver receipt: 2026-12-27T14:52:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "whvtu.edu.cn",
+  "type": "full_record",
+  "org_en": "Wuhan Vocational and Technical University",
+  "org_cn": null,
+  "domain_name": "WHVTU.EDU.CN",
+  "network_name": "WHIT-CN",
+  "admin_contact": "Shengwen Ma (SM8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for whvtu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois whvtu.edu.cn  ?\n\n\n\n\nWuhan Vocational and Technical University \n   Wuhan, HB 430072\n   China\n\n   Domain Name: WHVTU.EDU.CN\n\n   Network Name:   WHIT-CN\n\n   Administrative Contact, Technical Contact:\n      Shengwen Ma  (SM8-CER) \n\n   Domain Servers in listed order:\n\n   dns.whvtu.edu.cn    \t125.220.160.8\t2001:da8:3013:80:200::2\n   dns2.whvtu.edu.cn   \t125.220.161.8\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=whvtu.edu.cn",
+  "address": [
+    "Wuhan, HB 430072",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.whvtu.edu.cn",
+      "ip": "125.220.160.8",
+      "ipv6": "2001:da8:3013:80:200::2"
+    },
+    {
+      "host": "dns2.whvtu.edu.cn",
+      "ip": "125.220.161.8"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Wuhan Vocational and Technical University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:27+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.whvtu.edu.cn; dns2.whvtu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "whvtu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 457657; DNS resolver receipt: 2026-12-27T14:51:27+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

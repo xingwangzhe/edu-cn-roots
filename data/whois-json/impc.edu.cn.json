@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "impc.edu.cn",
+  "type": "full_record",
+  "org_en": "Inner Mongolia Police College",
+  "org_cn": null,
+  "domain_name": "IMPC.EDU.CN",
+  "network_name": "IMPC-CN",
+  "admin_contact": "Yujun Liu (YL26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for impc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois impc.edu.cn  ?\n\n\n\n\nInner Mongolia Police College \n   呼和浩特市, NM 010051\n   China\n\n   Domain Name: IMPC.EDU.CN\n\n   Network Name:   IMPC-CN\n\n   Administrative Contact, Technical Contact:\n      Yujun Liu  (YL26-CER) \n\n   Domain Servers in listed order:\n\n   ns1.impc.edu.cn     \t116.136.244.2\t2001:250:E29:FFFF::1\n   ns2.impc.edu.cn     \t42.247.111.11\t2001:250:E29:FFFF::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=impc.edu.cn",
+  "address": [
+    "呼和浩特市, NM 010051",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.impc.edu.cn",
+      "ip": "116.136.244.2",
+      "ipv6": "2001:250:E29:FFFF::1"
+    },
+    {
+      "host": "ns2.impc.edu.cn",
+      "ip": "42.247.111.11",
+      "ipv6": "2001:250:E29:FFFF::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Inner Mongolia Police College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:06+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.impc.edu.cn; ns2.impc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "impc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 193580; DNS resolver receipt: 2026-12-27T14:49:06+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

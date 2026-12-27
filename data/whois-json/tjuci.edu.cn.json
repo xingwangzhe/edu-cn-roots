@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "tjuci.edu.cn",
+  "type": "full_record",
+  "org_en": "Tianjin Urban Construction Institute",
+  "org_cn": null,
+  "domain_name": "TJUCI.EDU.CN",
+  "network_name": "TJUCI-CN",
+  "admin_contact": "Xuequn Liu (XL2-AP)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for tjuci.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois tjuci.edu.cn  ?\n\n\n\n\nTianjin Urban Construction Institute \n   Tianjin, TJ 300381\n   China\n\n   Domain Name: TJUCI.EDU.CN\n\n   Network Name:   TJUCI-CN\n\n   Administrative Contact, Technical Contact:\n      Xuequn Liu  (XL2-AP) \n\n   Domain Servers in listed order:\n\n   DNS.TJUCI.EDU.CN    \t202.113.88.10\n   CENTER.TJUCI.EDU.CN \t202.113.88.11\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tjuci.edu.cn",
+  "address": [
+    "Tianjin, TJ 300381",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.TJUCI.EDU.CN",
+      "ip": "202.113.88.10"
+    },
+    {
+      "host": "CENTER.TJUCI.EDU.CN",
+      "ip": "202.113.88.11"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tianjin Urban Construction Institute",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.tjuci.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "tjuci.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 721663 | Majestic Million / CC BY 3.0 Unported / GlobalRank 381321 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191111; DNS resolver receipt: 2026-12-27T14:52:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "shmeea.edu.cn",
+  "type": "full_record",
+  "org_en": "Shanghai Municipal Educational Examination Authority",
+  "org_cn": null,
+  "domain_name": "SHMEEA.EDU.CN",
+  "network_name": "SHMEEA-CN",
+  "admin_contact": "Changkun Liu (CL47-AP)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for shmeea.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois shmeea.edu.cn  ?\n\n\n\n\nShanghai Municipal Educational Examination Authority \n   Shanghai, SH 200233\n   China\n\n   Domain Name: SHMEEA.EDU.CN\n\n   Network Name:   SHMEEA-CN\n\n   Administrative Contact:\n      Changkun Liu  (CL47-AP) \n   Network Name:   SHMEEA-CN\n\n   Technical Contact:\n      Xiaohang Chen  (XC6-AP) \n\n   Domain Servers in listed order:\n\n   DNS.SHMEEA.EDU.CN   \t202.121.149.22\n   KSY.SHMEEA.EDU.CN   \t180.169.96.132\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=shmeea.edu.cn",
+  "address": [
+    "Shanghai, SH 200233",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.SHMEEA.EDU.CN",
+      "ip": "202.121.149.22"
+    },
+    {
+      "host": "KSY.SHMEEA.EDU.CN",
+      "ip": "180.169.96.132"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shanghai Municipal Educational Examination Authority",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng-adult https://laosheng.top/fuwu/gaokao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:11.995006+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:18+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.shmeea.edu.cn; ksy.shmeea.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "shmeea.edu.cn; www.shmeea.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 366213 | laosheng-adult / public hyperlink fact only / 49; DNS resolver receipt: 2026-12-27T14:46:18+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

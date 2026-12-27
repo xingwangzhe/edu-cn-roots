@@ -8,14 +8,14 @@
   "admin_contact": "Xuewen Zhu (XZ131-CER)",
   "nameservers": [
     {
-      "host": "ns1.service.edu.cn",
-      "ip": "202.112.5.49",
-      "ipv6": "2001:da8:257:1111::8888"
+      "host": "dns1.sdpt.edu.cn",
+      "ip": "219.222.145.2",
+      "ipv6": "2001:250:303f:f001::2"
     },
     {
-      "host": "ns2.service.edu.cn",
-      "ip": "202.112.4.49",
-      "ipv6": "2001:da8:257:2222::8888"
+      "host": "dns2.sdpt.edu.cn",
+      "ip": "218.13.33.190",
+      "ipv6": "2001:250:303f:f001::3"
     }
   ],
   "address": [
@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sdpt.edu.cn",
   "metadata": {
     "organization_or_record_name": "SHUNDE POLYTECHNIC UNIVERSITY",
@@ -34,11 +34,11 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "ns2.service.edu.cn; ns1.service.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "app.sdpt.edu.cn; cas.sdpt.edu.cn; mail.sdpt.edu.cn; sdpt.edu.cn; weixin.sdpt.edu.cn; www.sdpt.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
-  "raw_text": "\nWhois Results for sdpt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sdpt.edu.cn  ?\n\n\n\n\nSHUNDE POLYTECHNIC UNIVERSITY \n   FoShan, GD 528333\n   China\n\n   Domain Name: SDPT.EDU.CN\n\n   Network Name:   SDPT-CN\n\n   Administrative Contact, Technical Contact:\n      Xuewen Zhu  (XZ131-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n\n\n\n\n\n\n"
+  "raw_text": "\nWhois Results for sdpt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sdpt.edu.cn  ?\n\n\n\n\nSHUNDE POLYTECHNIC UNIVERSITY \n   FoShan, GD 528333\n   China\n\n   Domain Name: SDPT.EDU.CN\n\n   Network Name:   SDPT-CN\n\n   Administrative Contact, Technical Contact:\n      Xuewen Zhu  (XZ131-CER) \n\n   Domain Servers in listed order:\n\n   dns1.sdpt.edu.cn    \t219.222.145.2\t2001:250:303f:f001::2\n   dns2.sdpt.edu.cn    \t218.13.33.190\t2001:250:303f:f001::3\n\n\n\n\n\n\n"
 }

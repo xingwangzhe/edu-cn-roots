@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "china-language.edu.cn",
+  "type": "full_record",
+  "org_en": "Institute of Applied Linguistics Ministry of Education",
+  "org_cn": null,
+  "domain_name": "CHINA-LANGUAGE.EDU.CN",
+  "network_name": "SECINFO-CN",
+  "admin_contact": "Ting Zhang (TZ23-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for china-language.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois china-language.edu.cn  ?\n\n\n\n\nInstitute of Applied Linguistics Ministry of Education \n   Beijing, BJ 100010\n   China\n\n   Domain Name: CHINA-LANGUAGE.EDU.CN\n\n   Network Name:   SECINFO-CN\n\n   Administrative Contact, Technical Contact:\n      Ting Zhang  (TZ23-CER) \n\n   Domain Servers in listed order:\n\n   dnssec.moe.edu.cn   \t202.205.177.4\n   dnsprim.moe.edu.cn  \t202.205.177.3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=china-language.edu.cn",
+  "address": [
+    "Beijing, BJ 100010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dnssec.moe.edu.cn",
+      "ip": "202.205.177.4"
+    },
+    {
+      "host": "dnsprim.moe.edu.cn",
+      "ip": "202.205.177.3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Institute of Applied Linguistics Ministry of Education",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dnsprim.moe.edu.cn; dnssec.moe.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "china-language.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 66455; DNS resolver receipt: 2026-12-27T14:47:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

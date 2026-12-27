@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zzcit.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhengzhou Vocational College of Intelligent Technology",
+  "org_cn": null,
+  "domain_name": "ZZCIT.EDU.CN",
+  "network_name": "ZZCIT-CN",
+  "admin_contact": "Xiaoyun Han (XH64-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zzcit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zzcit.edu.cn  ?\n\n\n\n\nZhengzhou Vocational College of Intelligent Technology \n   Zhengzhou, HA 451161\n   China\n\n   Domain Name: ZZCIT.EDU.CN\n\n   Network Name:   ZZCIT-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaoyun Han  (XH64-CER) \n\n   Domain Servers in listed order:\n\n   NS1.ZZCIT.EDU.CN    \t42.247.87.35\t2001:250:483e::3\n   NS2.ZZCIT.EDU.CN    \t42.247.87.35\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zzcit.edu.cn",
+  "address": [
+    "Zhengzhou, HA 451161",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.ZZCIT.EDU.CN",
+      "ip": "42.247.87.35",
+      "ipv6": "2001:250:483e::3"
+    },
+    {
+      "host": "NS2.ZZCIT.EDU.CN",
+      "ip": "42.247.87.35"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhengzhou Vocational College of Intelligent Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:39+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.zzcit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.zzcit.edu.cn; zzcit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 470950 | laosheng / public hyperlink fact only / 2007; DNS resolver receipt: 2026-12-27T14:46:39+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

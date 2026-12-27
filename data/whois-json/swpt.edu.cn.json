@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "swpt.edu.cn",
+  "type": "full_record",
+  "org_en": "Shanwei Polytechnic",
+  "org_cn": null,
+  "domain_name": "SWPT.EDU.CN",
+  "network_name": "SWVTC-CN",
+  "admin_contact": "Xiaoru Chen (XC60-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for swpt.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois swpt.edu.cn  ?\n\n\n\n\nShanwei Polytechnic \n   Shanwei, GD 516600\n   China\n\n   Domain Name: SWPT.EDU.CN\n\n   Network Name:   SWVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaoru Chen  (XC60-CER) \n\n   Domain Servers in listed order:\n\n   ns1.hosting.edu.cn  \t121.194.2.51\t2001:DA8:20D:40d2::151\n   ns2.hosting.edu.cn  \t121.194.2.55\t2001:DA8:20D:40d2::155\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=swpt.edu.cn",
+  "address": [
+    "Shanwei, GD 516600",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.hosting.edu.cn",
+      "ip": "121.194.2.51",
+      "ipv6": "2001:DA8:20D:40d2::151"
+    },
+    {
+      "host": "ns2.hosting.edu.cn",
+      "ip": "121.194.2.55",
+      "ipv6": "2001:DA8:20D:40d2::155"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shanwei Polytechnic",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.hosting.edu.cn; ns2.hosting.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "swpt.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 410716; DNS resolver receipt: 2026-12-27T14:51:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

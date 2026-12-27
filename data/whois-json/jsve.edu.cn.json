@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jsve.edu.cn",
+  "type": "full_record",
+  "org_en": "Nanjing Institute of Railway Technology",
+  "org_cn": null,
+  "domain_name": "JSVE.EDU.CN",
+  "network_name": "NJRTS-CN",
+  "admin_contact": "Minghua Jiang (MJ3-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jsve.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jsve.edu.cn  ?\n\n\n\n\nNanjing Institute of Railway Technology \n   nanjing, JS 210015\n   China\n\n   Domain Name: JSVE.EDU.CN\n\n   Network Name:   NJRTS-CN\n\n   Administrative Contact, Technical Contact:\n      Minghua Jiang  (MJ3-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.JSVE.EDU.CN    \t202.119.133.1\n   DNS2.JSVE.EDU.CN    \t58.213.155.162\n   DNS3.JSVE.EDU.CN    \t2001:da8:102e:1000::10\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jsve.edu.cn",
+  "address": [
+    "nanjing, JS 210015",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.JSVE.EDU.CN",
+      "ip": "202.119.133.1"
+    },
+    {
+      "host": "DNS2.JSVE.EDU.CN",
+      "ip": "58.213.155.162"
+    },
+    {
+      "host": "DNS3.JSVE.EDU.CN",
+      "ip": "2001:da8:102e:1000::10",
+      "ipv6": "2001:da8:102e:1000::10"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nanjing Institute of Railway Technology",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "no_public_answer (Google Public DNS; 2026-12-27T14:56:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jsve.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10189780; DNS resolver receipt: 2026-12-27T14:56:22+08:00 (Google Public DNS).; A observed 0 public and 0 non-public answers (addresses deliberately not retained); AAAA observed 0 public and 0 non-public answers (addresses deliberately not retained); CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

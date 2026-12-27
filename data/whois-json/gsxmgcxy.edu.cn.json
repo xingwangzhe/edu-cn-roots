@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gsxmgcxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Gansu Polytechnic College of Animal Husbandry & Engineering",
+  "org_cn": null,
+  "domain_name": "GSXMGCXY.EDU.CN",
+  "network_name": "GSXMGCXY-CN",
+  "admin_contact": "Zheng Yang (ZY26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gsxmgcxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gsxmgcxy.edu.cn  ?\n\n\n\n\nGansu Polytechnic College of Animal Husbandry & Engineering \n   Wuwei, GS 733006\n   China\n\n   Domain Name: GSXMGCXY.EDU.CN\n\n   Network Name:   GSXMGCXY-CN\n\n   Administrative Contact, Technical Contact:\n      Zheng Yang  (ZY26-CER) \n\n   Domain Servers in listed order:\n\n   ns1.gs.edu.cn       \t202.201.89.131\t2001:DA8:C001:B1::131\n   ns2.gs.edu.cn       \t202.201.89.132\t2001:DA8:C001:B1::53\n   ns1.gsxmgcxy.edu.cn \t42.247.124.46\t2001:250:142A:64:2af7:7c2e::\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gsxmgcxy.edu.cn",
+  "address": [
+    "Wuwei, GS 733006",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.gs.edu.cn",
+      "ip": "202.201.89.131",
+      "ipv6": "2001:DA8:C001:B1::131"
+    },
+    {
+      "host": "ns2.gs.edu.cn",
+      "ip": "202.201.89.132",
+      "ipv6": "2001:DA8:C001:B1::53"
+    },
+    {
+      "host": "ns1.gsxmgcxy.edu.cn",
+      "ip": "42.247.124.46",
+      "ipv6": "2001:250:142A:64:2af7:7c2e::"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Gansu Polytechnic College of Animal Husbandry & Engineering",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:55:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.gsxmgcxy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gsxmgcxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188934; DNS resolver receipt: 2026-12-27T14:55:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

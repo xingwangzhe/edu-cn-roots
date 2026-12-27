@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "tjou.edu.cn",
+  "type": "full_record",
+  "org_en": "Tianjin Open University",
+  "org_cn": null,
+  "domain_name": "TJOU.EDU.CN",
+  "network_name": "TJRTVU-CN",
+  "admin_contact": "Yanhui Luo (YL180-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for tjou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois tjou.edu.cn  ?\n\n\n\n\nTianjin Open University \n   Tianjin, TJ 300350\n   China\n\n   Domain Name: TJOU.EDU.CN\n\n   Network Name:   TJRTVU-CN\n\n   Administrative Contact, Technical Contact:\n      Yanhui Luo  (YL180-CER) \n\n   Domain Servers in listed order:\n\n   NS.TJOU.EDU.CN      \t202.113.144.10\t2001:DA8:A018::10\n   SERVER1.TJOU.EDU.CN \t202.113.144.11\t2001:da8:a018::11\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=tjou.edu.cn",
+  "address": [
+    "Tianjin, TJ 300350",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS.TJOU.EDU.CN",
+      "ip": "202.113.144.10",
+      "ipv6": "2001:DA8:A018::10"
+    },
+    {
+      "host": "SERVER1.TJOU.EDU.CN",
+      "ip": "202.113.144.11",
+      "ipv6": "2001:da8:a018::11"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Tianjin Open University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:14+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.tjou.edu.cn; server1.tjou.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "tjou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 425363; DNS resolver receipt: 2026-12-27T14:51:14+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

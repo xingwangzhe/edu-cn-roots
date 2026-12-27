@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ciit.edu.cn",
+  "type": "full_record",
+  "org_en": "Changzhou Institute of Industry Technology",
+  "org_cn": null,
+  "domain_name": "CIIT.EDU.CN",
+  "network_name": "CZQX-CN",
+  "admin_contact": "Jiaqin Gao (JG30-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ciit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ciit.edu.cn  ?\n\n\n\n\nChangzhou Institute of Industry Technology \n   Changzhou, JS 213164\n   China\n\n   Domain Name: CIIT.EDU.CN\n\n   Network Name:   CZQX-CN\n\n   Administrative Contact:\n      Jiaqin Gao  (JG30-CER) \n   Network Name:   CZQX-CN\n\n   Technical Contact:\n      Yaping Hao  (YH70-CER) \n\n   Domain Servers in listed order:\n\n   dns1.ciit.edu.cn    \t211.70.120.30\n   dns2.ciit.edu.cn    \t211.70.120.31\n   dns3.ciit.edu.cn    \t2001:250:5033:a001::30\n   dns4.ciit.edu.cn    \t2001:250:5033:a001::31\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ciit.edu.cn",
+  "address": [
+    "Changzhou, JS 213164",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.ciit.edu.cn",
+      "ip": "211.70.120.30"
+    },
+    {
+      "host": "dns2.ciit.edu.cn",
+      "ip": "211.70.120.31"
+    },
+    {
+      "host": "dns3.ciit.edu.cn",
+      "ip": "2001:250:5033:a001::30",
+      "ipv6": "2001:250:5033:a001::30"
+    },
+    {
+      "host": "dns4.ciit.edu.cn",
+      "ip": "2001:250:5033:a001::31",
+      "ipv6": "2001:250:5033:a001::31"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Changzhou Institute of Industry Technology",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:42:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.ciit.edu.cn; dns1.ciit.edu.cn; dns2.ciit.edu.cn; dns3.ciit.edu.cn; dns4.ciit.edu.cn; ns.ciit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ciit.edu.cn; www.ciit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 68533 | lcandy2 / MIT / 江苏 | daosword / CC-BY-4.0 / 856 | laosheng / public hyperlink fact only / 1210; DNS resolver receipt: 2026-12-27T14:42:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

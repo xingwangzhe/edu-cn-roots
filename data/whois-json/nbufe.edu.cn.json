@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nbufe.edu.cn",
+  "type": "full_record",
+  "org_en": "Ningbo University of Finance & Economics",
+  "org_cn": null,
+  "domain_name": "NBUFE.EDU.CN",
+  "network_name": "NBDHYVTC-CN",
+  "admin_contact": "Min Luo (ML19-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nbufe.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nbufe.edu.cn  ?\n\n\n\n\nNingbo University of Finance & Economics \n   Ningbo, ZJ 315175\n   China\n\n   Domain Name: NBUFE.EDU.CN\n\n   Network Name:   NBDHYVTC-CN\n\n   Administrative Contact, Technical Contact:\n      Min Luo  (ML19-CER) \n\n   Domain Servers in listed order:\n\n   dns1.nbufe.edu.cn   \t59.79.155.253\t2001:da8:e008:b007::9\n   dns2.nbufe.edu.cn   \t124.89.194.66\t2001:da8:e008:b007::10\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nbufe.edu.cn",
+  "address": [
+    "Ningbo, ZJ 315175",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.nbufe.edu.cn",
+      "ip": "59.79.155.253",
+      "ipv6": "2001:da8:e008:b007::9"
+    },
+    {
+      "host": "dns2.nbufe.edu.cn",
+      "ip": "124.89.194.66",
+      "ipv6": "2001:da8:e008:b007::10"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Ningbo University of Finance & Economics",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:55+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.nbufe.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nbufe.edu.cn; www.nbufe.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 285606 | lcandy2 / MIT / 浙江 | laosheng / public hyperlink fact only / 1306; DNS resolver receipt: 2026-12-27T14:44:55+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

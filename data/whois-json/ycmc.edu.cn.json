@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ycmc.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangsu Vocational College of Medicine",
+  "org_cn": null,
+  "domain_name": "YCMC.EDU.CN",
+  "network_name": "YCMC-CN",
+  "admin_contact": "Zhihai Lu (ZL11-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ycmc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ycmc.edu.cn  ?\n\n\n\n\nJiangsu Vocational College of Medicine \n   Yancheng, JS 224001\n   China\n\n   Domain Name: YCMC.EDU.CN\n\n   Network Name:   YCMC-CN\n\n   Administrative Contact, Technical Contact:\n      Zhihai Lu  (ZL11-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.YCMC.EDU.CN    \t202.112.23.100\n   DNS2.YCMC.EDU.CN    \t202.112.23.101\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ycmc.edu.cn",
+  "address": [
+    "Yancheng, JS 224001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.YCMC.EDU.CN",
+      "ip": "202.112.23.100"
+    },
+    {
+      "host": "DNS2.YCMC.EDU.CN",
+      "ip": "202.112.23.101"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangsu Vocational College of Medicine",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:58:58+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.ycmc.edu.cn; dns2.ycmc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ycmc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191572; DNS resolver receipt: 2026-12-27T14:58:58+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

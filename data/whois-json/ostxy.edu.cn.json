@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ostxy.edu.cn",
+  "type": "full_record",
+  "org_en": "Ordos Vocational College of Eco-environment",
+  "org_cn": null,
+  "domain_name": "OSTXY.EDU.CN",
+  "network_name": "OSTXY-CN",
+  "admin_contact": "Lijun Ma (LM25-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ostxy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ostxy.edu.cn  ?\n\n\n\n\nOrdos Vocational College of Eco-environment \n   鄂尔多斯市, NM 017010\n   China\n\n   Domain Name: OSTXY.EDU.CN\n\n   Network Name:   OSTXY-CN\n\n   Administrative Contact, Technical Contact:\n      Lijun Ma  (LM25-CER) \n\n   Domain Servers in listed order:\n\n   ns1.ostxy.edu.cn    \t202.207.158.157\t2001:DA8:21D:E000::157\n   ns2.ostxy.edu.cn    \t202.207.158.158\t2001:DA8:21D:E000::158\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ostxy.edu.cn",
+  "address": [
+    "鄂尔多斯市, NM 017010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.ostxy.edu.cn",
+      "ip": "202.207.158.157",
+      "ipv6": "2001:DA8:21D:E000::157"
+    },
+    {
+      "host": "ns2.ostxy.edu.cn",
+      "ip": "202.207.158.158",
+      "ipv6": "2001:DA8:21D:E000::158"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Ordos Vocational College of Eco-environment",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.ostxy.edu.cn; ns2.ostxy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ostxy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 305241; DNS resolver receipt: 2026-12-27T14:50:12+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

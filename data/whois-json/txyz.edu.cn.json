@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "txyz.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "屯溪一中",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20001030",
+  "raw_note": "域名 txyz.edu.cn  已于20001030 在CERNIC注册 [屯溪一中]",
+  "raw_text": "\nWhois Results for txyz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois txyz.edu.cn  ?\n\n\n\n域名 txyz.edu.cn  已于20001030 在CERNIC注册 [屯溪一中]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=txyz.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "屯溪一中",
+    "collected_from": "cernet-2000winter https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_3836.shtml",
+    "source_last_observed": "2000winter",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T15:01:57+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "txyz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2000winter / CERNET official published factual domain listing; no republication licence / HTML table row 53; DNS resolver receipt: 2026-12-27T15:01:57+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

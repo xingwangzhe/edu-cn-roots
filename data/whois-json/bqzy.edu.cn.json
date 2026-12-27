@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bqzy.edu.cn",
+  "type": "cn_status",
+  "org_en": null,
+  "org_cn": "北京轻工职业技术学院",
+  "domain_name": null,
+  "network_name": null,
+  "admin_contact": null,
+  "reg_date": "20020422",
+  "raw_note": "域名 bqzy.edu.cn  已于20020422 在CERNIC注册 [北京轻工职业技术学院]",
+  "raw_text": "\nWhois Results for bqzy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bqzy.edu.cn  ?\n\n\n\n域名 bqzy.edu.cn  已于20020422 在CERNIC注册 [北京轻工职业技术学院]\n\n\n\n\nBack\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bqzy.edu.cn",
+  "address": [],
+  "nameservers": [],
+  "metadata": {
+    "organization_or_record_name": "北京轻工职业技术学院",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8-%E4%B8%AD%E5%AD%A6.csv",
+    "source_last_observed": "2026-12-27T14:40:43+08:00",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:46:56+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: cn_status (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.bqzy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: daosword / CC-BY-4.0 / 8936; DNS resolver receipt: 2026-12-27T14:46:56+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

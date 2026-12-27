@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sxemc.edu.cn",
+  "type": "full_record",
+  "org_en": "Shanxi Economic Management Institute",
+  "org_cn": null,
+  "domain_name": "SXEMC.EDU.CN",
+  "network_name": "SXJJGLGB-CN",
+  "admin_contact": "Youyu Yang (YY45-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sxemc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sxemc.edu.cn  ?\n\n\n\n\nShanxi Economic Management Institute \n   Taiyuan, SX 030024\n   China\n\n   Domain Name: SXEMC.EDU.CN\n\n   Network Name:   SXJJGLGB-CN\n\n   Administrative Contact, Technical Contact:\n      Youyu Yang  (YY45-CER) \n\n   Domain Servers in listed order:\n\n   dns1.sxemc.edu.cn   \t222.199.32.65\t2001:250:C09::10:232:1:131\n   dns1.sxemc.edu.cn   \t222.199.32.65\t2001:250:C09::10:232:1:131\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sxemc.edu.cn",
+  "address": [
+    "Taiyuan, SX 030024",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.sxemc.edu.cn",
+      "ip": "222.199.32.65",
+      "ipv6": "2001:250:C09::10:232:1:131"
+    },
+    {
+      "host": "dns1.sxemc.edu.cn",
+      "ip": "222.199.32.65",
+      "ipv6": "2001:250:C09::10:232:1:131"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shanxi Economic Management Institute",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:45:04+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.sxemc.edu.cn; dns2.sxemc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sxemc.edu.cn; www.sxemc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 410879 | lcandy2 / MIT / 山西 | laosheng / public hyperlink fact only / 669; DNS resolver receipt: 2026-12-27T14:45:04+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

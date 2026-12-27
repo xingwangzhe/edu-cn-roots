@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nku.edu.cn",
+  "type": "full_record",
+  "org_en": "Nankai University",
+  "org_cn": null,
+  "domain_name": "NKU.EDU.CN",
+  "network_name": "NANKAI-CN",
+  "admin_contact": "Zhenchang Liu (ZL119-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nku.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nku.edu.cn  ?\n\n\n\n\nNankai University \n   Tianjin, TJ 300071\n   China\n\n   Domain Name: NKU.EDU.CN\n\n   Network Name:   NANKAI-CN\n\n   Administrative Contact, Technical Contact:\n      Zhenchang Liu  (ZL119-CER) \n\n   Domain Servers in listed order:\n\n   dns.nankai.edu.cn   \t202.113.16.10\t2001:250:401:16::10\n   dns1.nankai.edu.cn  \t202.113.16.20\t2001:250:401:16::20\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nku.edu.cn",
+  "address": [
+    "Tianjin, TJ 300071",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.nankai.edu.cn",
+      "ip": "202.113.16.10",
+      "ipv6": "2001:250:401:16::10"
+    },
+    {
+      "host": "dns1.nankai.edu.cn",
+      "ip": "202.113.16.20",
+      "ipv6": "2001:250:401:16::20"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nankai University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:57:00+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nku.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190242; DNS resolver receipt: 2026-12-27T14:57:00+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

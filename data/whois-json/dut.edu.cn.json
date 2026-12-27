@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "dut.edu.cn",
+  "type": "full_record",
+  "org_en": "Dalian University of TEachnology",
+  "org_cn": null,
+  "domain_name": "DUT.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Yingzhuang Li (YL36-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for dut.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois dut.edu.cn  ?\n\n\n\n\nDalian University of TEachnology \n   Dalian, LN 116023\n   China\n\n   Domain Name: DUT.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Yingzhuang Li  (YL36-CER) \n\n   Domain Servers in listed order:\n\n   GINGKO.DUT.EDU.CN   \t202.118.66.8\n   CEDRUS.DUT.EDU.CN   \t202.118.66.6\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=dut.edu.cn",
+  "address": [
+    "Dalian, LN 116023",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "GINGKO.DUT.EDU.CN",
+      "ip": "202.118.66.8"
+    },
+    {
+      "host": "CEDRUS.DUT.EDU.CN",
+      "ip": "202.118.66.6"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Dalian University of TEachnology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "cedrus.dut.edu.cn; gingko.dut.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "dut.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 121627; DNS resolver receipt: 2026-12-27T14:47:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

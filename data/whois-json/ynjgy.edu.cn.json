@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ynjgy.edu.cn",
+  "type": "full_record",
+  "org_en": "Yunnan College Of Business Management",
+  "org_cn": null,
+  "domain_name": "YNJGY.EDU.CN",
+  "network_name": "YNJGY-CN",
+  "admin_contact": "Lei Sun (LS8-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ynjgy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ynjgy.edu.cn  ?\n\n\n\n\nYunnan College Of Business Management \n   Kunming, YN 650300\n   China\n\n   Domain Name: YNJGY.EDU.CN\n\n   Network Name:   YNJGY-CN\n\n   Administrative Contact, Technical Contact:\n      Lei Sun  (LS8-CER) \n\n   Domain Servers in listed order:\n\n   ns1.ynjgy.edu.cn    \t42.247.20.221\t2001:250:2813::221\n   ns2.ynjgy.edu.cn    \t42.247.20.222\t2001:250:2813::222\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ynjgy.edu.cn",
+  "address": [
+    "Kunming, YN 650300",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.ynjgy.edu.cn",
+      "ip": "42.247.20.221",
+      "ipv6": "2001:250:2813::221"
+    },
+    {
+      "host": "ns2.ynjgy.edu.cn",
+      "ip": "42.247.20.222",
+      "ipv6": "2001:250:2813::222"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yunnan College Of Business Management",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:57+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.ynjgy.edu.cn; ns2.ynjgy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ynjgy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 465553; DNS resolver receipt: 2026-12-27T14:51:57+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

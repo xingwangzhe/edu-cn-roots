@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jcu.edu.cn",
+  "type": "full_record",
+  "org_en": "Jingdezhen Ceramic University",
+  "org_cn": null,
+  "domain_name": "JCU.EDU.CN",
+  "network_name": "JDZCI-CN",
+  "admin_contact": "Le Ha (LH23-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jcu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jcu.edu.cn  ?\n\n\n\n\nJingdezhen Ceramic University \n   Jingdezhen, JX 333403\n   China\n\n   Domain Name: JCU.EDU.CN\n\n   Network Name:   JDZCI-CN\n\n   Administrative Contact, Technical Contact:\n      Le Ha  (LH23-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jcu.edu.cn     \t218.65.61.75\t240e:cf:af12:3::3\n   dns2.jcu.edu.cn     \t219.220.1.9\t2001:250:6c20::ac1e:6703\n   dns3.jcu.edu.cn     \t223.84.45.165\t2409:8738:1811:840:0:0:0:3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jcu.edu.cn",
+  "address": [
+    "Jingdezhen, JX 333403",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.jcu.edu.cn",
+      "ip": "218.65.61.75",
+      "ipv6": "240e:cf:af12:3::3"
+    },
+    {
+      "host": "dns2.jcu.edu.cn",
+      "ip": "219.220.1.9",
+      "ipv6": "2001:250:6c20::ac1e:6703"
+    },
+    {
+      "host": "dns3.jcu.edu.cn",
+      "ip": "223.84.45.165",
+      "ipv6": "2409:8738:1811:840:0:0:0:3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jingdezhen Ceramic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:10+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.jcu.edu.cn; dns2.jcu.edu.cn; dns3.jcu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jcu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 209007; DNS resolver receipt: 2026-12-27T14:49:10+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nt-xzmz.edu.cn",
+  "type": "full_record",
+  "org_en": "Nantong Tibet Nationality Middle School",
+  "org_cn": null,
+  "domain_name": "NT-XZMZ.EDU.CN",
+  "network_name": "NETC-CN",
+  "admin_contact": "Jianhua Sang (JS50-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nt-xzmz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nt-xzmz.edu.cn  ?\n\n\n\n\nNantong Tibet Nationality Middle School \n   Nantong, JS 226011\n   China\n\n   Domain Name: NT-XZMZ.EDU.CN\n\n   Network Name:   NETC-CN\n\n   Administrative Contact, Technical Contact:\n      Jianhua Sang  (JS50-CER) \n\n   Domain Servers in listed order:\n\n   ZDNS1.ntjy.edu.cn   \t180.208.92.92\t2001:250:5062:C000::1\n   ZDNS2.ntjy.edu.cn   \t180.208.92.250\t2001:250:5062:C000::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nt-xzmz.edu.cn",
+  "address": [
+    "Nantong, JS 226011",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ZDNS1.ntjy.edu.cn",
+      "ip": "180.208.92.92",
+      "ipv6": "2001:250:5062:C000::1"
+    },
+    {
+      "host": "ZDNS2.ntjy.edu.cn",
+      "ip": "180.208.92.250",
+      "ipv6": "2001:250:5062:C000::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nantong Tibet Nationality Middle School",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "public_address (Google Public DNS; 2026-12-27T14:50:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nt-xzmz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 297203; DNS resolver receipt: 2026-12-27T14:50:12+08:00 (Google Public DNS).; A observed 1 public and 0 non-public answers (addresses deliberately not retained); CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

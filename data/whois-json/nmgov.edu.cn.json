@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nmgov.edu.cn",
+  "type": "full_record",
+  "org_en": "Department of Education of Inner Mongolia Autonomous Region",
+  "org_cn": null,
+  "domain_name": "NMGOV.EDU.CN",
+  "network_name": "IMEC-CN",
+  "admin_contact": "Yali Huang (YH85-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nmgov.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nmgov.edu.cn  ?\n\n\n\n\nDepartment of Education of Inner Mongolia Autonomous Region \n   Huhhot, NM 010011\n   China\n\n   Domain Name: NMGOV.EDU.CN\n\n   Network Name:   IMEC-CN\n\n   Administrative Contact, Technical Contact:\n      Yali Huang  (YH85-CER) \n\n   Domain Servers in listed order:\n\n   ns1.nmgov.edu.cn    \t202.207.158.157\t2001:DA8:21D:E000::157\n   ns2.nmgov.edu.cn    \t202.207.158.158\t2001:DA8:21D:E000::158\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nmgov.edu.cn",
+  "address": [
+    "Huhhot, NM 010011",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.nmgov.edu.cn",
+      "ip": "202.207.158.157",
+      "ipv6": "2001:DA8:21D:E000::157"
+    },
+    {
+      "host": "ns2.nmgov.edu.cn",
+      "ip": "202.207.158.158",
+      "ipv6": "2001:DA8:21D:E000::158"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Department of Education of Inner Mongolia Autonomous Region",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:35+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.nmgov.edu.cn; ns2.nmgov.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nmgov.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 354675 | Majestic Million / CC BY 3.0 Unported / GlobalRank 140426 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190246; DNS resolver receipt: 2026-12-27T14:52:35+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

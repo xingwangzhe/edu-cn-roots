@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zsit.edu.cn",
+  "type": "full_record",
+  "org_en": "Shaoxing Institute of Technology",
+  "org_cn": null,
+  "domain_name": "ZSIT.EDU.CN",
+  "network_name": "YPC-CN",
+  "admin_contact": "Zhimou Zhu (ZZ110-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zsit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zsit.edu.cn  ?\n\n\n\n\nShaoxing Institute of Technology \n   Shaoxing, ZJ 312000\n   China\n\n   Domain Name: ZSIT.EDU.CN\n\n   Network Name:   YPC-CN\n\n   Administrative Contact, Technical Contact:\n      Zhimou Zhu  (ZZ110-CER) \n\n   Domain Servers in listed order:\n\n   ns1.zsit.edu.cn     \t42.247.10.162\t2001:da8:e02d:1:100::254\n   ns2.zsit.edu.cn     \t202.101.185.194\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zsit.edu.cn",
+  "address": [
+    "Shaoxing, ZJ 312000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.zsit.edu.cn",
+      "ip": "42.247.10.162",
+      "ipv6": "2001:da8:e02d:1:100::254"
+    },
+    {
+      "host": "ns2.zsit.edu.cn",
+      "ip": "202.101.185.194"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shaoxing Institute of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:52:09+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.zsit.edu.cn; ns2.zsit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "zsit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 470161; DNS resolver receipt: 2026-12-27T14:52:09+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

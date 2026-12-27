@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zjjhy.edu.cn",
+  "type": "full_record",
+  "org_en": "Zhangjiajie Institute of Aeronautical Engineering",
+  "org_cn": null,
+  "domain_name": "ZJJHY.EDU.CN",
+  "network_name": "ZJJHY-CN",
+  "admin_contact": "Liu Weiyue (LW77-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zjjhy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zjjhy.edu.cn  ?\n\n\n\n\nZhangjiajie Institute of Aeronautical Engineering \n   Zhangjiajie, HN 427000\n   China\n\n   Domain Name: ZJJHY.EDU.CN\n\n   Network Name:   ZJJHY-CN\n\n   Administrative Contact, Technical Contact:\n      Liu Weiyue  (LW77-CER) \n\n   Domain Servers in listed order:\n\n   DNS.ZJJHY.EDU.CN    \t125.221.240.1\t2001:250:4412:1::8\n   DNS2.ZJJHY.EDU.CN   \t210.43.44.4\t2001:250:4404::4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zjjhy.edu.cn",
+  "address": [
+    "Zhangjiajie, HN 427000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.ZJJHY.EDU.CN",
+      "ip": "125.221.240.1",
+      "ipv6": "2001:250:4412:1::8"
+    },
+    {
+      "host": "DNS2.ZJJHY.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Zhangjiajie Institute of Aeronautical Engineering",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns2.zjjhy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.zjjhy.edu.cn; zjjhy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 469181 | laosheng / public hyperlink fact only / 2352; DNS resolver receipt: 2026-12-27T14:46:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "qhit.edu.cn",
+  "type": "full_record",
+  "org_en": "Qinghai Institute of Technology",
+  "org_cn": null,
+  "domain_name": "QHIT.EDU.CN",
+  "network_name": "QHIT-CN",
+  "admin_contact": "Chang Zeyu (CZ1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for qhit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois qhit.edu.cn  ?\n\n\n\n\nQinghai Institute of Technology \n   Xining, QH 810000\n   China\n\n   Domain Name: QHIT.EDU.CN\n\n   Network Name:   QHIT-CN\n\n   Administrative Contact, Technical Contact:\n      Chang Zeyu  (CZ1-CER) \n\n   Domain Servers in listed order:\n\n   NS1.QHIT.EDU.CN     \t42.247.97.221\t2001:250:1e0c:310::221\n   NS2.QHIT.EDU.CN     \t42.247.97.222\t2001:250:1e0c:310::222\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=qhit.edu.cn",
+  "address": [
+    "Xining, QH 810000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.QHIT.EDU.CN",
+      "ip": "42.247.97.221",
+      "ipv6": "2001:250:1e0c:310::221"
+    },
+    {
+      "host": "NS2.QHIT.EDU.CN",
+      "ip": "42.247.97.222",
+      "ipv6": "2001:250:1e0c:310::222"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Qinghai Institute of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:11+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.qhit.edu.cn; ns2.qhit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "qhit.edu.cn; www.qhit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 330826 | laosheng / public hyperlink fact only / 3222; DNS resolver receipt: 2026-12-27T14:46:11+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cet.edu.cn",
+  "type": "full_record",
+  "org_en": "National Education Examinations Authority",
+  "org_cn": null,
+  "domain_name": "CET.EDU.CN",
+  "network_name": "NEEA-CN",
+  "admin_contact": "Lei Shi (LS43-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cet.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cet.edu.cn  ?\n\n\n\n\nNational Education Examinations Authority \n   Beijing, BJ 100084\n   China\n\n   Domain Name: CET.EDU.CN\n\n   Network Name:   NEEA-CN\n\n   Administrative Contact, Technical Contact:\n      Lei Shi  (LS43-CER) \n\n   Domain Servers in listed order:\n\n   carnation.neea.edu.cn\t121.194.8.124\t2001:da8:20d:7918::124\n   DNSBK.NEEA.EDU.CN   \t121.194.8.125\t2001:da8:20d:7918::125\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cet.edu.cn",
+  "address": [
+    "Beijing, BJ 100084",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "carnation.neea.edu.cn",
+      "ip": "121.194.8.124",
+      "ipv6": "2001:da8:20d:7918::124"
+    },
+    {
+      "host": "DNSBK.NEEA.EDU.CN",
+      "ip": "121.194.8.125",
+      "ipv6": "2001:da8:20d:7918::125"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "National Education Examinations Authority",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; Majestic Million https://downloads.majestic.com/majestic_million.csv; Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-21; 2026-12-27; 2026-12-27T14:45:50+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:52:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cet.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 516884 | Majestic Million / CC BY 3.0 Unported / GlobalRank 143377 | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188340; DNS resolver receipt: 2026-12-27T14:52:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

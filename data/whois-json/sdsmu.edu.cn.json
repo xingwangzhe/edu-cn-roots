@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "sdsmu.edu.cn",
+  "type": "full_record",
+  "org_en": "Shandong Second Medical University",
+  "org_cn": null,
+  "domain_name": "SDSMU.EDU.CN",
+  "network_name": "WFMC-CN",
+  "admin_contact": "Rongxia Hao (RH14-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for sdsmu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sdsmu.edu.cn  ?\n\n\n\n\nShandong Second Medical University \n   Weifang, SD 261053\n   China\n\n   Domain Name: SDSMU.EDU.CN\n\n   Network Name:   WFMC-CN\n\n   Administrative Contact, Technical Contact:\n      Rongxia Hao  (RH14-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.SDSMU.EDU.CN   \t210.44.80.1\t240C:CA0D::1\n   DNS2.SDSMU.EDU.CN   \t210.44.80.2\t240C:CA0D::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sdsmu.edu.cn",
+  "address": [
+    "Weifang, SD 261053",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.SDSMU.EDU.CN",
+      "ip": "210.44.80.1",
+      "ipv6": "240C:CA0D::1"
+    },
+    {
+      "host": "DNS2.SDSMU.EDU.CN",
+      "ip": "210.44.80.2",
+      "ipv6": "240C:CA0D::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shandong Second Medical University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:42+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.sdsmu.edu.cn; dns2.sdsmu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "sdsmu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 358589; DNS resolver receipt: 2026-12-27T14:50:42+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

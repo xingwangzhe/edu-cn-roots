@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "suit-sz.edu.cn",
+  "type": "full_record",
+  "org_en": "Shenzhen University of Information Technology",
+  "org_cn": null,
+  "domain_name": "SUIT-SZ.EDU.CN",
+  "network_name": "SZIIT-CN",
+  "admin_contact": "Guozhao Li (GL10-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for suit-sz.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois suit-sz.edu.cn  ?\n\n\n\n\nShenzhen University of Information Technology \n   ShenZhen, GD 518172\n   China\n\n   Domain Name: SUIT-SZ.EDU.CN\n\n   Network Name:   SZIIT-CN\n\n   Administrative Contact:\n      Guozhao Li  (GL10-CER) \n   Network Name:   SZIIT-CN\n\n   Technical Contact:\n      Junming Guo  (JG9-CER) \n\n   Domain Servers in listed order:\n\n   suit-dns01.suit-sz.edu.cn\t219.227.8.89\t218.17.105.89\t2001:250:3c06:200::19\n   suit-dns02.suit-sz.edu.cn\t219.227.8.99\t218.17.105.99\t2001:250:3c06:200::20\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=suit-sz.edu.cn",
+  "address": [
+    "ShenZhen, GD 518172",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "suit-dns01.suit-sz.edu.cn",
+      "ip": "219.227.8.89",
+      "ipv6": "2001:250:3c06:200::19",
+      "addresses": [
+        "219.227.8.89",
+        "218.17.105.89",
+        "2001:250:3c06:200::19"
+      ]
+    },
+    {
+      "host": "suit-dns02.suit-sz.edu.cn",
+      "ip": "219.227.8.99",
+      "ipv6": "2001:250:3c06:200::20",
+      "addresses": [
+        "219.227.8.99",
+        "218.17.105.99",
+        "2001:250:3c06:200::20"
+      ]
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Shenzhen University of Information Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:00+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "suit-dns01.suit-sz.edu.cn; suit-dns02.suit-sz.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "suit-sz.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 408055; DNS resolver receipt: 2026-12-27T14:51:00+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

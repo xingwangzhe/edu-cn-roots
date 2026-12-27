@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hbeu.edu.cn",
+  "type": "full_record",
+  "org_en": "Hubei Engineering University",
+  "org_cn": null,
+  "domain_name": "HBEU.EDU.CN",
+  "network_name": "XGU-CN",
+  "admin_contact": "Xingjun Li (XL138-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hbeu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hbeu.edu.cn  ?\n\n\n\n\nHubei Engineering University \n   Xiaogan, HB 432000\n   China\n\n   Domain Name: HBEU.EDU.CN\n\n   Network Name:   XGU-CN\n\n   Administrative Contact:\n      Xingjun Li  (XL138-CER) \n   Network Name:   XGU-CN\n\n   Technical Contact:\n      Wei Xu  (WX47-CER) \n\n   Domain Servers in listed order:\n\n   dns.hbeu.edu.cn     \t211.85.4.18\t2001:250:4006:211::18\n   dns2.hbeu.edu.cn    \t211.85.4.250\t2001:250:4006:211::250\n   dns3.hbeu.edu.cn    \t219.138.200.28\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hbeu.edu.cn",
+  "address": [
+    "Xiaogan, HB 432000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.hbeu.edu.cn",
+      "ip": "211.85.4.18",
+      "ipv6": "2001:250:4006:211::18"
+    },
+    {
+      "host": "dns2.hbeu.edu.cn",
+      "ip": "211.85.4.250",
+      "ipv6": "2001:250:4006:211::250"
+    },
+    {
+      "host": "dns3.hbeu.edu.cn",
+      "ip": "219.138.200.28"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hubei Engineering University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:28+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hbeu.edu.cn; dns2.hbeu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hbeu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 167468; DNS resolver receipt: 2026-12-27T14:48:28+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

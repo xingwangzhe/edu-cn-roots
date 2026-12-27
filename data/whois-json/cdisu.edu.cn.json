@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cdisu.edu.cn",
+  "type": "full_record",
+  "org_en": "Chengdu International Studies University",
+  "org_cn": null,
+  "domain_name": "CDISU.EDU.CN",
+  "network_name": "SISUCD-CN",
+  "admin_contact": "Hongwen Han (HH10-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cdisu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cdisu.edu.cn  ?\n\n\n\n\nChengdu International Studies University \n   Chengdu, SC 611844\n   China\n\n   Domain Name: CDISU.EDU.CN\n\n   Network Name:   SISUCD-CN\n\n   Administrative Contact, Technical Contact:\n      Hongwen Han  (HH10-CER) \n\n   Domain Servers in listed order:\n\n   dns1.cdisu.edu.cn   \t222.196.1.1\t2001:da8:602b:1::2\n   dns2.cdisu.edu.cn   \t171.212.96.101\t2409:8762:0970::0604\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cdisu.edu.cn",
+  "address": [
+    "Chengdu, SC 611844",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.cdisu.edu.cn",
+      "ip": "222.196.1.1",
+      "ipv6": "2001:da8:602b:1::2"
+    },
+    {
+      "host": "dns2.cdisu.edu.cn",
+      "ip": "171.212.96.101",
+      "ipv6": "2409:8762:0970::0604"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chengdu International Studies University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:07+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.cdisu.edu.cn; ns2.cdisu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cdisu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 59176; DNS resolver receipt: 2026-12-27T14:47:07+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

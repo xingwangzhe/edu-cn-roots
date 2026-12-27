@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cernet2006.edu.cn",
+  "type": "full_record",
+  "org_en": "Yunnan University",
+  "org_cn": null,
+  "domain_name": "CERNET2006.EDU.CN",
+  "network_name": "SWIEE-CN",
+  "admin_contact": "Shikun Deng (SD7-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cernet2006.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cernet2006.edu.cn  ?\n\n\n\n\nYunnan University \n   Kunming, YN 650091\n   China\n\n   Domain Name: CERNET2006.EDU.CN\n\n   Network Name:   SWIEE-CN\n\n   Administrative Contact, Technical Contact:\n      Shikun Deng  (SD7-CER) \n\n   Domain Servers in listed order:\n\n   pridns.ynu.edu.cn   \t202.203.208.33\t2001:250:2800:0:25:0:208:33\n   secdns.ynu.edu.cn   \t202.203.208.34\t2001:250:2800:0:25:0:208:34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cernet2006.edu.cn",
+  "address": [
+    "Kunming, YN 650091",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "pridns.ynu.edu.cn",
+      "ip": "202.203.208.33",
+      "ipv6": "2001:250:2800:0:25:0:208:33"
+    },
+    {
+      "host": "secdns.ynu.edu.cn",
+      "ip": "202.203.208.34",
+      "ipv6": "2001:250:2800:0:25:0:208:34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Yunnan University",
+    "collected_from": "Common Crawl Web Graph 2022 May-Aug https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2022-may-jun-aug/domain/cc-main-2022-may-jun-aug-domain-vertices.txt.gz",
+    "source_last_observed": "2022-09-23",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T15:00:00+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cernet2006.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2022 May-Aug / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 7180273; DNS resolver receipt: 2026-12-27T15:00:00+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

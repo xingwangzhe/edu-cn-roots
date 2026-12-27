@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ncedr.edu.cn",
+  "type": "full_record",
+  "org_en": "Education Development Research Center of the Ministry of Education",
+  "org_cn": null,
+  "domain_name": "NCEDR.EDU.CN",
+  "network_name": "SECINFO-CN",
+  "admin_contact": "Yu Cao (YC73-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ncedr.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ncedr.edu.cn  ?\n\n\n\n\nEducation Development Research Center of the Ministry of Education \n   Beijing, BJ 100816\n   China\n\n   Domain Name: NCEDR.EDU.CN\n\n   Network Name:   SECINFO-CN\n\n   Administrative Contact, Technical Contact:\n      Yu Cao  (YC73-CER) \n\n   Domain Servers in listed order:\n\n   dns1.ncedr.edu.cn   \t202.205.177.3\n   dns2.ncedr.edu.cn   \t202.205.177.4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ncedr.edu.cn",
+  "address": [
+    "Beijing, BJ 100816",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.ncedr.edu.cn",
+      "ip": "202.205.177.3"
+    },
+    {
+      "host": "dns2.ncedr.edu.cn",
+      "ip": "202.205.177.4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Education Development Research Center of the Ministry of Education",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:56:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ncedr.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190121; DNS resolver receipt: 2026-12-27T14:56:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

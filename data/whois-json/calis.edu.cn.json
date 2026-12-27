@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "calis.edu.cn",
+  "type": "full_record",
+  "org_en": "Peking University",
+  "org_cn": null,
+  "domain_name": "CALIS.EDU.CN",
+  "network_name": "PUNET",
+  "admin_contact": "Zheng Dong (ZD4-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for calis.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois calis.edu.cn  ?\n\n\n\n\nPeking University \n   Beijing, BJ 100871\n   China\n\n   Domain Name: CALIS.EDU.CN\n\n   Network Name:   PUNET\n\n   Administrative Contact, Technical Contact:\n      Zheng Dong  (ZD4-CER) \n\n   Domain Servers in listed order:\n\n   DNS.CALIS.EDU.CN    \t162.105.139.180\t2001:da8:201:1139:21b:21ff:fe87:ea6e\n   dns2.calis.edu.cn   \t222.29.76.230\t2001:da8:201:1376:20d:60ff:fe97:1086\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=calis.edu.cn",
+  "address": [
+    "Beijing, BJ 100871",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.CALIS.EDU.CN",
+      "ip": "162.105.139.180",
+      "ipv6": "2001:da8:201:1139:21b:21ff:fe87:ea6e"
+    },
+    {
+      "host": "dns2.calis.edu.cn",
+      "ip": "222.29.76.230",
+      "ipv6": "2001:da8:201:1376:20d:60ff:fe97:1086"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Peking University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.calis.edu.cn; dns2.calis.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "calis.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 50642; DNS resolver receipt: 2026-12-27T14:47:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

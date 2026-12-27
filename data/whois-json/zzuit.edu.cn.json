@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "zzuit.edu.cn",
+  "type": "full_record",
+  "org_en": "ZhengZhou University Industrial Technology",
+  "org_cn": null,
+  "domain_name": "ZZUIT.EDU.CN",
+  "network_name": "ZZHXXY-CN",
+  "admin_contact": "Bo Wei (BW26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for zzuit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois zzuit.edu.cn  ?\n\n\n\n\nZhengZhou University Industrial Technology \n   Zhengzhou, HA 451100\n   China\n\n   Domain Name: ZZUIT.EDU.CN\n\n   Network Name:   ZZHXXY-CN\n\n   Administrative Contact, Technical Contact:\n      Bo Wei  (BW26-CER) \n\n   Domain Servers in listed order:\n\n   dns1.zzuit.edu.cn   \t125.219.168.2\t2001:da8:5049:62::69\n   dns2.zzuit.edu.cn   \t125.46.18.242\n   dns3.zzuit.edu.cn   \t117.158.220.186\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=zzuit.edu.cn",
+  "address": [
+    "Zhengzhou, HA 451100",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.zzuit.edu.cn",
+      "ip": "125.219.168.2",
+      "ipv6": "2001:da8:5049:62::69"
+    },
+    {
+      "host": "dns2.zzuit.edu.cn",
+      "ip": "125.46.18.242"
+    },
+    {
+      "host": "dns3.zzuit.edu.cn",
+      "ip": "117.158.220.186"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "ZhengZhou University Industrial Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:45:22+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.zzuit.edu.cn; zzuit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 471010 | lcandy2 / MIT / 河南 | laosheng / public hyperlink fact only / 1919; DNS resolver receipt: 2026-12-27T14:45:22+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

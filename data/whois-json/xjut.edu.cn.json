@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xjut.edu.cn",
+  "type": "full_record",
+  "org_en": "Xinjiang University of Technology",
+  "org_cn": null,
+  "domain_name": "XJUT.EDU.CN",
+  "network_name": "XJUT-CN",
+  "admin_contact": "Jieyuan Li (JL193-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xjut.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xjut.edu.cn  ?\n\n\n\n\nXinjiang University of Technology \n   Hotan, XJ 848000\n   China\n\n   Domain Name: XJUT.EDU.CN\n\n   Network Name:   XJUT-CN\n\n   Administrative Contact, Technical Contact:\n      Jieyuan Li  (JL193-CER) \n\n   Domain Servers in listed order:\n\n   dns1.xjut.edu.cn    \t42.247.106.254\t2001:250:1830::5555\n   dns2.xjut.edu.cn    \t117.145.201.249\t2409:877C:7EF0:D::9999\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xjut.edu.cn",
+  "address": [
+    "Hotan, XJ 848000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.xjut.edu.cn",
+      "ip": "42.247.106.254",
+      "ipv6": "2001:250:1830::5555"
+    },
+    {
+      "host": "dns2.xjut.edu.cn",
+      "ip": "117.145.201.249",
+      "ipv6": "2409:877C:7EF0:D::9999"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xinjiang University of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.xjut.edu.cn; dns2.xjut.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.xjut.edu.cn; xjut.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 462124 | laosheng / public hyperlink fact only / 3280; DNS resolver receipt: 2026-12-27T14:46:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

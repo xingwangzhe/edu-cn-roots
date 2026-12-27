@@ -1,4 +1,4 @@
-name: Validate JSON and generate dataset
+name: Validate data and build dashboard
 
 on:
   push:
@@ -8,6 +8,7 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - 'requirements-dev.txt'
+      - 'web/**'
       - '.github/workflows/dataset.yml'
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - 'requirements-dev.txt'
+      - 'web/**'
       - '.github/workflows/dataset.yml'
   workflow_dispatch:
 
@@ -45,4 +47,49 @@ jobs:
           path: |
             build/*.csv
             build/*.json
+          if-no-files-found: error
+
+  frontend-build:
+    needs: validate-and-generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26.15.1'
+      - name: Install pinned Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: '1.5.0'
+      - name: Install dashboard dependencies from lockfile
+        run: bun install --frozen-lockfile
+      - name: Test published data and dashboard logic
+        run: bun test
+      - name: Type-check and build static dashboard
+        run: bun run build
+      - name: Install pinned Playwright Chromium
+        run: bunx playwright install --with-deps chromium
+      - name: Verify real browser and relative project subpath
+        env:
+          PLAYWRIGHT_USE_BUNDLED: '1'
+          DASHBOARD_URL: http://127.0.0.1:4491/
+        run: |
+          bun run preview --port 4491 --strictPort > /tmp/edu-cn-dashboard-preview.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl --fail --silent --output /dev/null "$DASHBOARD_URL"; then break; fi
+            sleep 1
+          done
+          curl --fail --silent --output /dev/null "$DASHBOARD_URL"
+          bun run test:browser
+      - name: Upload static dashboard
+        uses: actions/upload-artifact@v4
+        with:
+          name: edu-cn-roots-dashboard
+          path: web/dist/
           if-no-files-found: error

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jiea.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangxi Institute of Economic Administrators",
+  "org_cn": null,
+  "domain_name": "JIEA.EDU.CN",
+  "network_name": "JXIEA-CN",
+  "admin_contact": "Wenjun Hu (WH54-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jiea.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jiea.edu.cn  ?\n\n\n\n\nJiangxi Institute of Economic Administrators \n   Nanchang, JX 330088\n   China\n\n   Domain Name: JIEA.EDU.CN\n\n   Network Name:   JXIEA-CN\n\n   Administrative Contact, Technical Contact:\n      Wenjun Hu  (WH54-CER) \n\n   Domain Servers in listed order:\n\n   ns1.jiea.edu.cn     \t222.204.123.1\t2001:250:6c39::1\n   ns2.jiea.edu.cn     \t117.164.161.130\t2409:8738:c00:20::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jiea.edu.cn",
+  "address": [
+    "Nanchang, JX 330088",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.jiea.edu.cn",
+      "ip": "222.204.123.1",
+      "ipv6": "2001:250:6c39::1"
+    },
+    {
+      "host": "ns2.jiea.edu.cn",
+      "ip": "117.164.161.130",
+      "ipv6": "2409:8738:c00:20::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangxi Institute of Economic Administrators",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv",
+    "source_last_observed": "2026-12-27T14:40:43+08:00",
+    "current_dns_status": "nxdomain (Google Public DNS; 2026-12-27T14:49:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.jiea.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: daosword / CC-BY-4.0 / 1293; DNS resolver receipt: 2026-12-27T14:49:12+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

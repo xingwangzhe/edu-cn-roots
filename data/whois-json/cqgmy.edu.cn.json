@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cqgmy.edu.cn",
+  "type": "full_record",
+  "org_en": "CHongqing Industry And Trade Polytechnic",
+  "org_cn": null,
+  "domain_name": "CQGMY.EDU.CN",
+  "network_name": "CQITP-CN",
+  "admin_contact": "Jianping Pang (JP5-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cqgmy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cqgmy.edu.cn  ?\n\n\n\n\nCHongqing Industry And Trade Polytechnic \n   fuling, CQ 408000\n   China\n\n   Domain Name: CQGMY.EDU.CN\n\n   Network Name:   CQITP-CN\n\n   Administrative Contact:\n      Jianping Pang  (JP5-CER) \n   Network Name:   CQITP-CN\n\n   Technical Contact:\n      Rui Tan  (RT4-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.CQGMY.EDU.CN   \t219.221.50.252\t2001:250:240C:2::1\n   DNS2.CQGMY.EDU.CN   \t219.221.50.253\t2001:250:240C:2::2\n   DNS3.CQGMY.EDU.CN   \t211.139.54.110\t2409:8760:3C00::20\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cqgmy.edu.cn",
+  "address": [
+    "fuling, CQ 408000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.CQGMY.EDU.CN",
+      "ip": "219.221.50.252",
+      "ipv6": "2001:250:240C:2::1"
+    },
+    {
+      "host": "DNS2.CQGMY.EDU.CN",
+      "ip": "219.221.50.253",
+      "ipv6": "2001:250:240C:2::2"
+    },
+    {
+      "host": "DNS3.CQGMY.EDU.CN",
+      "ip": "211.139.54.110",
+      "ipv6": "2409:8760:3C00::20"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "CHongqing Industry And Trade Polytechnic",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:30+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.cqgmy.edu.cn; dns2.cqgmy.edu.cn; dns3.cqgmy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cqgmy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 101145; DNS resolver receipt: 2026-12-27T14:47:30+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -39,7 +39,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=fosu.edu.cn",
   "metadata": {
     "organization_or_record_name": "Foshan University",
@@ -49,10 +49,10 @@
     "A_records": "",
     "AAAA_records": "",
     "NS_records": "nic.fosu.edu.cn; dns1.fosu.edu.cn; dns2.fosu.edu.cn; dns4.fosu.edu.cn; dns3.fosu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "No current A/AAAA overlap found in the public lists; not proof of non-CERNET use",
     "evidence_hostnames": "web.fosu.edu.cn; zcc.fosu.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for fosu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois fosu.edu.cn  ?\n\n\n\n\nFoshan University \n   Foshan, GD 528000\n   China\n\n   Domain Name: FOSU.EDU.CN\n\n   Network Name:   FOSU-CN\n\n   Administrative Contact:\n      Jidao Zhang  (JZ93-CER) \n   Network Name:   FOSU-CN\n\n   Technical Contact:\n      Zhu Yang  (ZY4-CER) \n\n   Domain Servers in listed order:\n\n   dns1.fosu.edu.cn    \t202.192.168.33\t2001:250:3006:15::33\n   dns2.fosu.edu.cn    \t202.192.168.38\t2001:250:3006:15::38\n   dns3.fosu.edu.cn    \t61.142.209.152\t240E:6B3:5C0:1:15::38\n   dns4.fosu.edu.cn    \t112.91.154.121\t2408:8656:4EF9:F000::38\n   dns5.fosu.edu.cn    \t120.196.181.233\t2409:8754:4E20:0013::38\n\n\n\n\n\n\n"

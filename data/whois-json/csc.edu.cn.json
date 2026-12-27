@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "csc.edu.cn",
+  "type": "full_record",
+  "org_en": "China Scholarship Council",
+  "org_cn": null,
+  "domain_name": "CSC.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Guangming Wei (GW39-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for csc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois csc.edu.cn  ?\n\n\n\n\nChina Scholarship Council \n   Beijing, BJ 100031\n   China\n\n   Domain Name: CSC.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Guangming Wei  (GW39-CER) \n\n   Domain Servers in listed order:\n\n   DNS.CSC.EDU.CN      \t202.38.109.35\t2001:250:c006::35\n   DNS2.CSC.EDU.CN     \t101.4.62.203\t2001:250:62::203\n   NS2.CERNET.NET      \t103.137.60.203\t2001:dd9::203\n   NS3.CERNET.NET      \t101.4.62.35\t2001:250:62::35\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=csc.edu.cn",
+  "address": [
+    "Beijing, BJ 100031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.CSC.EDU.CN",
+      "ip": "202.38.109.35",
+      "ipv6": "2001:250:c006::35"
+    },
+    {
+      "host": "DNS2.CSC.EDU.CN",
+      "ip": "101.4.62.203",
+      "ipv6": "2001:250:62::203"
+    },
+    {
+      "host": "NS2.CERNET.NET",
+      "ip": "103.137.60.203",
+      "ipv6": "2001:dd9::203"
+    },
+    {
+      "host": "NS3.CERNET.NET",
+      "ip": "101.4.62.35",
+      "ipv6": "2001:250:62::35"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "China Scholarship Council",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.csc.edu.cn; dns2.csc.edu.cn; ns2.cernet.net; ns3.cernet.net",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "csc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 102596; DNS resolver receipt: 2026-12-27T14:47:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

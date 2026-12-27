@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "unn.edu.cn",
+  "type": "full_record",
+  "org_en": "Nanning University",
+  "org_cn": null,
+  "domain_name": "UNN.EDU.CN",
+  "network_name": "NNU-CN",
+  "admin_contact": "Yimin Shen (YS57-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for unn.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois unn.edu.cn  ?\n\n\n\n\nNanning University \n   Nanning, GX 530200\n   China\n\n   Domain Name: UNN.EDU.CN\n\n   Network Name:   NNU-CN\n\n   Administrative Contact, Technical Contact:\n      Yimin Shen  (YS57-CER) \n\n   Domain Servers in listed order:\n\n   dns1.nnxy.edu.cn    \t42.247.39.94\t2001:250:3431:fe01::94\n   dns2.nnxy.edu.cn    \t42.247.39.95\t2001:250:3431:fe01::95\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=unn.edu.cn",
+  "address": [
+    "Nanning, GX 530200",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.nnxy.edu.cn",
+      "ip": "42.247.39.94",
+      "ipv6": "2001:250:3431:fe01::94"
+    },
+    {
+      "host": "dns2.nnxy.edu.cn",
+      "ip": "42.247.39.95",
+      "ipv6": "2001:250:3431:fe01::95"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nanning University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:46:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "unn.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 442563 | laosheng / public hyperlink fact only / 2551; DNS resolver receipt: 2026-12-27T14:46:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "wdfx.edu.cn",
+  "type": "full_record",
+  "org_en": "Wuhan Donghu University",
+  "org_cn": null,
+  "domain_name": "WDFX.EDU.CN",
+  "network_name": "WDFX-CN",
+  "admin_contact": "Gongchao Liu (GL27-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for wdfx.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois wdfx.edu.cn  ?\n\n\n\n\nWuhan Donghu University \n   Wuhan, HB 430035\n   China\n\n   Domain Name: WDFX.EDU.CN\n\n   Network Name:   WDFX-CN\n\n   Administrative Contact:\n      Gongchao Liu  (GL27-CER) \n   Network Name:   WDFX-CN\n\n   Technical Contact:\n      Xiangyu Li  (XL55-CER) \n\n   Domain Servers in listed order:\n\n   dns.wdfx.edu.cn     \t125.220.48.8\n   dns2.WDFX.edu.cn    \t125.220.48.18\n   dns3.WDFX.edu.cn    \t221.232.159.21\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=wdfx.edu.cn",
+  "address": [
+    "Wuhan, HB 430035",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.wdfx.edu.cn",
+      "ip": "125.220.48.8"
+    },
+    {
+      "host": "dns2.WDFX.edu.cn",
+      "ip": "125.220.48.18"
+    },
+    {
+      "host": "dns3.WDFX.edu.cn",
+      "ip": "221.232.159.21"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Wuhan Donghu University",
+    "collected_from": "Tranco https://tranco-list.eu/top-1m.csv.zip",
+    "source_last_observed": "2026-12-27",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:58:34+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "wdfx.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Tranco / source-specific terms apply (https://tranco-list.eu/methodology) / top-1m.csv rank 981672; DNS resolver receipt: 2026-12-27T14:58:34+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

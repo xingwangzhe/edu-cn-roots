@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "fjpit.edu.cn",
+  "type": "full_record",
+  "org_en": "Fujian Polytechnic of Information Technology",
+  "org_cn": null,
+  "domain_name": "FJPIT.EDU.CN",
+  "network_name": "FJPIT-CN",
+  "admin_contact": "Zhi Song (ZS22-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for fjpit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois fjpit.edu.cn  ?\n\n\n\n\nFujian Polytechnic of Information Technology \n   Fuzhou, FJ 350003\n   China\n\n   Domain Name: FJPIT.EDU.CN\n\n   Network Name:   FJPIT-CN\n\n   Administrative Contact, Technical Contact:\n      Zhi Song  (ZS22-CER) \n\n   Domain Servers in listed order:\n\n   ns1.fjpit.edu.cn    \t59.79.208.4\t2001:250:6813:1::2\n   ns2.fjpit.edu.cn    \t220.250.1.11\t2408:8648:1310:24::1\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=fjpit.edu.cn",
+  "address": [
+    "Fuzhou, FJ 350003",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.fjpit.edu.cn",
+      "ip": "59.79.208.4",
+      "ipv6": "2001:250:6813:1::2"
+    },
+    {
+      "host": "ns2.fjpit.edu.cn",
+      "ip": "220.250.1.11",
+      "ipv6": "2408:8648:1310:24::1"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Fujian Polytechnic of Information Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:47:54+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns.fjpit.edu.cn; ns1.fjpit.edu.cn; ns2.fjpit.edu.cn; ns3.fjpit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "fjpit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 144526; DNS resolver receipt: 2026-12-27T14:47:54+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

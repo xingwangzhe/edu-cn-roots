@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hatu.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Applied Technology University",
+  "org_cn": null,
+  "domain_name": "HATU.EDU.CN",
+  "network_name": null,
+  "admin_contact": "Jun Zhao (JZ128-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hatu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hatu.edu.cn  ?\n\n\n\n\nHunan Applied Technology University \n   ChangDe, HN 415000\n   China\n\n   Domain Name: HATU.EDU.CN\n\n   Network Name:   \n\n   Administrative Contact, Technical Contact:\n      Jun Zhao  (JZ128-CER) \n\n   Domain Servers in listed order:\n\n   DNS.HN.EDU.CN       \t210.43.44.4\t2001:250:4404::4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hatu.edu.cn",
+  "address": [
+    "ChangDe, HN 415000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.HN.EDU.CN",
+      "ip": "210.43.44.4",
+      "ipv6": "2001:250:4404::4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Applied Technology University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:44:42+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hn.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hatu.edu.cn; www.hatu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 167015 | lcandy2 / MIT / 湖南 | laosheng / public hyperlink fact only / 2268; DNS resolver receipt: 2026-12-27T14:44:42+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

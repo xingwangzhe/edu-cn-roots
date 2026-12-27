@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bbi.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Broadcasting Institute",
+  "org_cn": null,
+  "domain_name": "BBI.EDU.CN",
+  "network_name": "BJBI-CN",
+  "admin_contact": "Jinyao Yan (JY6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bbi.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bbi.edu.cn  ?\n\n\n\n\nBeijing Broadcasting Institute \n   Beijing, BJ 100024\n   China\n\n   Domain Name: BBI.EDU.CN\n\n   Network Name:   BJBI-CN\n\n   Administrative Contact, Technical Contact:\n      Jinyao Yan  (JY6-CER) \n\n   Domain Servers in listed order:\n\n   PDNS.BBI.EDU.CN     \t202.205.16.5\n   BDNS1.BBI.EDU.CN    \t202.205.31.5\n   BDNS2.BBI.EDU.CN    \t202.205.17.5\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bbi.edu.cn",
+  "address": [
+    "Beijing, BJ 100024",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "PDNS.BBI.EDU.CN",
+      "ip": "202.205.16.5"
+    },
+    {
+      "host": "BDNS1.BBI.EDU.CN",
+      "ip": "202.205.31.5"
+    },
+    {
+      "host": "BDNS2.BBI.EDU.CN",
+      "ip": "202.205.17.5"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Broadcasting Institute",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:46+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "bdns.cuc.edu.cn; bdns2.cuc.edu.cn; pdns.cuc.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "bbi.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 34798; DNS resolver receipt: 2026-12-27T14:46:46+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

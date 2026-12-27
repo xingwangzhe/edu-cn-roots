@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jzp.edu.cn",
+  "type": "full_record",
+  "org_en": "JiuZhou Polytechnic",
+  "org_cn": null,
+  "domain_name": "JZP.EDU.CN",
+  "network_name": "JZVC-CN",
+  "admin_contact": "Jian Wang (JW137-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jzp.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jzp.edu.cn  ?\n\n\n\n\nJiuZhou Polytechnic \n   Xuzhou, JS 221116\n   China\n\n   Domain Name: JZP.EDU.CN\n\n   Network Name:   JZVC-CN\n\n   Administrative Contact, Technical Contact:\n      Jian Wang  (JW137-CER) \n\n   Domain Servers in listed order:\n\n   dns1.jzp.edu.cn     \t58.192.231.253\t2001:250:5025:1:58:192:231:253\n   dns2.jzp.edu.cn     \t58.192.231.254\t2001:250:5025:1:58:192:231:254\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jzp.edu.cn",
+  "address": [
+    "Xuzhou, JS 221116",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.jzp.edu.cn",
+      "ip": "58.192.231.253",
+      "ipv6": "2001:250:5025:1:58:192:231:253"
+    },
+    {
+      "host": "dns2.jzp.edu.cn",
+      "ip": "58.192.231.254",
+      "ipv6": "2001:250:5025:1:58:192:231:254"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "JiuZhou Polytechnic",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:43:12+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "jz01",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jzp.edu.cn; www.jzp.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 214338 | lcandy2 / MIT / 江苏 | daosword / CC-BY-4.0 / 825 | laosheng / public hyperlink fact only / 1208; DNS resolver receipt: 2026-12-27T14:43:12+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

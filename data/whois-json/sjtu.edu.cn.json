@@ -5,7 +5,7 @@
   "org_cn": null,
   "domain_name": "SJTU.EDU.CN",
   "network_name": "SJTU-CN",
-  "admin_contact": "Yizong Gu (YG13-CER)",
+  "admin_contact": "Guangtao Xue (GX1-CER)",
   "nameservers": [
     {
       "host": "apple.sjtu.edu.cn",
@@ -24,7 +24,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=sjtu.edu.cn",
   "metadata": {
     "organization_or_record_name": "ShangHai Jiao Tong University",
@@ -34,11 +34,11 @@
     "A_records": "202.120.2.119",
     "AAAA_records": "",
     "NS_records": "dns.sjtu.edu.cn; apple.sjtu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "A overlaps CERNIC IPv4 list: 202.120.2.119",
     "evidence_hostnames": "acct.hpc.sjtu.edu.cn; acem.sjtu.edu.cn; acm.sjtu.edu.cn; adapt.seiee.sjtu.edu.cn; admin.pandax.sjtu.edu.cn; aemd.sjtu.edu.cn; alumni.sjtu.edu.cn; analytics.leeinst.sjtu.edu.cn; api.sjtu.edu.cn; autodiscover.saif.sjtu.edu.cn; awms.net.sjtu.edu.cn; basics.sjtu.edu.cn; www.sjtu.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
-  "raw_text": "\nWhois Results for sjtu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sjtu.edu.cn  ?\n\n\n\n\nShangHai Jiao Tong University \n   Shanghai, SH 200030\n   China\n\n   Domain Name: SJTU.EDU.CN\n\n   Network Name:   SJTU-CN\n\n   Administrative Contact:\n      Yizong Gu  (YG13-CER) \n   Network Name:   SJTU-CN\n\n   Technical Contact:\n      Rui Xie  (RX4-CER) \n\n   Domain Servers in listed order:\n\n   apple.sjtu.edu.cn   \t202.112.26.43\t2001:da8:8000:6180:150:112:26:43\n   dns.sjtu.edu.cn     \t202.120.2.90\t2001:da8:8000:1:202:120:2:90\n\n\n\n\n\n\n"
+  "raw_text": "\nWhois Results for sjtu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois sjtu.edu.cn  ?\n\n\n\n\nShangHai Jiao Tong University \n   Shanghai, SH 200030\n   China\n\n   Domain Name: SJTU.EDU.CN\n\n   Network Name:   SJTU-CN\n\n   Administrative Contact:\n      Guangtao Xue  (GX1-CER) \n   Network Name:   SJTU-CN\n\n   Technical Contact:\n      Siyu Zhang  (SZ77-CER) \n\n   Domain Servers in listed order:\n\n   apple.sjtu.edu.cn   \t202.112.26.43\t2001:da8:8000:6180:150:112:26:43\n   dns.sjtu.edu.cn     \t202.120.2.90\t2001:da8:8000:1:202:120:2:90\n\n\n\n\n\n\n"
 }

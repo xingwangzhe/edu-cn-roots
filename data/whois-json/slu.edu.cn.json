@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "slu.edu.cn",
+  "type": "full_record",
+  "org_en": "Anhui Sanlian University",
+  "org_cn": null,
+  "domain_name": "SLU.EDU.CN",
+  "network_name": "AHSLC-CN",
+  "admin_contact": "Xianchang Lu (XL66-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for slu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois slu.edu.cn  ?\n\n\n\n\nAnhui Sanlian University \n   Hefei, AH 230601\n   China\n\n   Domain Name: SLU.EDU.CN\n\n   Network Name:   AHSLC-CN\n\n   Administrative Contact:\n      Xianchang Lu  (XL66-CER) \n   Network Name:   AHSLC-CN\n\n   Technical Contact:\n      Jiangping Liu  (JL94-CER) \n\n   Domain Servers in listed order:\n\n   SLNT-1.SLU.EDU.CN   \t210.45.234.1\n   SLNT-2.SLU.EDU.CN   \t210.45.234.3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=slu.edu.cn",
+  "address": [
+    "Hefei, AH 230601",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "SLNT-1.SLU.EDU.CN",
+      "ip": "210.45.234.1"
+    },
+    {
+      "host": "SLNT-2.SLU.EDU.CN",
+      "ip": "210.45.234.3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Anhui Sanlian University",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:20+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "slnt-1.slu.edu.cn; slnt-2.slu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "slu.edu.cn; www.slu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 373003 | daosword / CC-BY-4.0 / 1034; DNS resolver receipt: 2026-12-27T14:46:20+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

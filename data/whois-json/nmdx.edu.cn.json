@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nmdx.edu.cn",
+  "type": "full_record",
+  "org_en": "Chinese Communist Party School Of Inner Mongolia Autonomous",
+  "org_cn": null,
+  "domain_name": "NMDX.EDU.CN",
+  "network_name": "NMDX-CN",
+  "admin_contact": "Xiaoyan Wang (XW16-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nmdx.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nmdx.edu.cn  ?\n\n\n\n\nChinese Communist Party School Of Inner Mongolia Autonomous \n   Huhhot, NM 010010\n   China\n\n   Domain Name: NMDX.EDU.CN\n\n   Network Name:   NMDX-CN\n\n   Administrative Contact, Technical Contact:\n      Xiaoyan Wang  (XW16-CER) \n\n   Domain Servers in listed order:\n\n   DNS.NMDX.EDU.CN     \t211.82.128.6\n   DNS1.NMDX.EDU.CN    \t211.82.128.7\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nmdx.edu.cn",
+  "address": [
+    "Huhhot, NM 010010",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS.NMDX.EDU.CN",
+      "ip": "211.82.128.6"
+    },
+    {
+      "host": "DNS1.NMDX.EDU.CN",
+      "ip": "211.82.128.7"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chinese Communist Party School Of Inner Mongolia Autonomous",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:57:03+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nmdx.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10190245; DNS resolver receipt: 2026-12-27T14:57:03+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

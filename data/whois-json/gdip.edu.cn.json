@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "gdip.edu.cn",
+  "type": "full_record",
+  "org_en": "Guangdong Industry Polytechnic University",
+  "org_cn": null,
+  "domain_name": "GDIP.EDU.CN",
+  "network_name": "GDQY-CN",
+  "admin_contact": "Jisheng Xin (JX39-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for gdip.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois gdip.edu.cn  ?\n\n\n\n\nGuangdong Industry Polytechnic University \n   Guangzhou, GD 510300\n   China\n\n   Domain Name: GDIP.EDU.CN\n\n   Network Name:   GDQY-CN\n\n   Administrative Contact, Technical Contact:\n      Jisheng Xin  (JX39-CER) \n\n   Domain Servers in listed order:\n\n   dns1.GDIP.EDU.CN    \t211.66.184.33\n   dns2.GDIP.EDU.CN    \t211.66.184.35\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=gdip.edu.cn",
+  "address": [
+    "Guangzhou, GD 510300",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.GDIP.EDU.CN",
+      "ip": "211.66.184.33"
+    },
+    {
+      "host": "dns2.GDIP.EDU.CN",
+      "ip": "211.66.184.35"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Guangdong Industry Polytechnic University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.gdip.edu.cn; dns2.gdip.edu.cn; ns3.gdip.edu.cn; ns4.gdip.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "gdip.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 152894; DNS resolver receipt: 2026-12-27T14:48:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

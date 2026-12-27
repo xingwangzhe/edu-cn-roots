@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "nsi.edu.cn",
+  "type": "full_record",
+  "org_en": "Nanjing Sport Institute",
+  "org_cn": null,
+  "domain_name": "NSI.EDU.CN",
+  "network_name": "NJIPE-CN",
+  "admin_contact": "Jianzhu Ge (JG27-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for nsi.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois nsi.edu.cn  ?\n\n\n\n\nNanjing Sport Institute \n   Nanjing, JS 210014\n   China\n\n   Domain Name: NSI.EDU.CN\n\n   Network Name:   NJIPE-CN\n\n   Administrative Contact:\n      Jianzhu Ge  (JG27-CER) \n   Network Name:   NJIPE-CN\n\n   Technical Contact:\n      Ning Wei  (NW1-CER) \n\n   Domain Servers in listed order:\n\n   dns1.nsi.edu.cn     \t211.65.120.15\n   dns2.nsi.edu.cn     \t211.65.120.16\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=nsi.edu.cn",
+  "address": [
+    "Nanjing, JS 210014",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.nsi.edu.cn",
+      "ip": "211.65.120.15"
+    },
+    {
+      "host": "dns2.nsi.edu.cn",
+      "ip": "211.65.120.16"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Nanjing Sport Institute",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:06+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.nsi.edu.cn; dns2.nsi.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "nsi.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 296823; DNS resolver receipt: 2026-12-27T14:50:06+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

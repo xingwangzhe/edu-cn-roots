@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "bds.edu.cn",
+  "type": "full_record",
+  "org_en": "Beijing Dance Academy",
+  "org_cn": null,
+  "domain_name": "BDS.EDU.CN",
+  "network_name": "BJDANCE-CN",
+  "admin_contact": "Huang Xiaowen (HX10-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for bds.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois bds.edu.cn  ?\n\n\n\n\nBeijing Dance Academy \n   Beijing, BJ 100081\n   China\n\n   Domain Name: BDS.EDU.CN\n\n   Network Name:   BJDANCE-CN\n\n   Administrative Contact, Technical Contact:\n      Huang Xiaowen  (HX10-CER) \n\n   Domain Servers in listed order:\n\n   dns.bda.edu.cn      \t219.242.16.1\t2001:250:21F:22::2\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=bds.edu.cn",
+  "address": [
+    "Beijing, BJ 100081",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.bda.edu.cn",
+      "ip": "219.242.16.1",
+      "ipv6": "2001:250:21F:22::2"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Beijing Dance Academy",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E4%B8%AD%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8-%E4%B8%AD%E8%81%8C%E5%AD%A6%E6%A0%A1.csv",
+    "source_last_observed": "2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:48+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.bda.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "www.bds.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: daosword / CC-BY-4.0 / 1707; DNS resolver receipt: 2026-12-27T14:46:48+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

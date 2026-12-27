@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xjvut.edu.cn",
+  "type": "full_record",
+  "org_en": "Xinjiang Polytechnic Vocational University",
+  "org_cn": null,
+  "domain_name": "XJVUT.EDU.CN",
+  "network_name": "XJVUTPO-CN",
+  "admin_contact": "Yong Cao (YC6-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xjvut.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xjvut.edu.cn  ?\n\n\n\n\nXinjiang Polytechnic Vocational University \n   Kashi, XJ 844004\n   China\n\n   Domain Name: XJVUT.EDU.CN\n\n   Network Name:   XJVUTPO-CN\n\n   Administrative Contact, Technical Contact:\n      Yong Cao  (YC6-CER) \n\n   Domain Servers in listed order:\n\n   ns1.xjvut.edu.cn    \t42.247.108.173\t2001:250:1831:d07::42\n   ns2.xjvut.edu.cn    \t42.247.108.174\t2001:250:1831:d07::43\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xjvut.edu.cn",
+  "address": [
+    "Kashi, XJ 844004",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.xjvut.edu.cn",
+      "ip": "42.247.108.173",
+      "ipv6": "2001:250:1831:d07::42"
+    },
+    {
+      "host": "ns2.xjvut.edu.cn",
+      "ip": "42.247.108.174",
+      "ipv6": "2001:250:1831:d07::43"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xinjiang Polytechnic Vocational University",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz; ROR v2.17 https://doi.org/10.5281/zenodo.25205091",
+    "source_last_observed": "2026-12-14; 2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:53:18+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.xjvut.edu.cn; ns2.xjvut.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xjvut.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: ROR v2.17 / CC0 1.0 / CSV row 144788; domains | Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10191470; DNS resolver receipt: 2026-12-27T14:53:18+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

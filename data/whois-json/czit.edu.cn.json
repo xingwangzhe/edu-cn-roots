@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "czit.edu.cn",
+  "type": "full_record",
+  "org_en": "Changzhou University of Information Technology",
+  "org_cn": null,
+  "domain_name": "CZIT.EDU.CN",
+  "network_name": "CCIT-CN",
+  "admin_contact": "Lingfeng Kong (LK1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for czit.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois czit.edu.cn  ?\n\n\n\n\nChangzhou University of Information Technology \n   Changzhou, JS 213015\n   China\n\n   Domain Name: CZIT.EDU.CN\n\n   Network Name:   CCIT-CN\n\n   Administrative Contact:\n      Lingfeng Kong  (LK1-CER) \n   Network Name:   CCIT-CN\n\n   Technical Contact:\n      Wei Du  (WD1-CER) \n\n   Domain Servers in listed order:\n\n   dns.czit.edu.cn     \t58.193.0.210\t2001:da8:1038::210\n   dns1.czit.edu.cn    \t58.193.0.211\t2001:da8:1038::211\n   dns2.czit.edu.cn    \t58.193.0.212\t2001:da8:1038::212\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=czit.edu.cn",
+  "address": [
+    "Changzhou, JS 213015",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.czit.edu.cn",
+      "ip": "58.193.0.210",
+      "ipv6": "2001:da8:1038::210"
+    },
+    {
+      "host": "dns1.czit.edu.cn",
+      "ip": "58.193.0.211",
+      "ipv6": "2001:da8:1038::211"
+    },
+    {
+      "host": "dns2.czit.edu.cn",
+      "ip": "58.193.0.212",
+      "ipv6": "2001:da8:1038::212"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Changzhou University of Information Technology",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:54:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.czit.edu.cn; dns1.czit.edu.cn; dns2.czit.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "czit.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188597; DNS resolver receipt: 2026-12-27T14:54:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

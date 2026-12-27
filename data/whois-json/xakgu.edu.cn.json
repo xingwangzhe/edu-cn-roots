@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "xakgu.edu.cn",
+  "type": "full_record",
+  "org_en": "Xi'an Kedagaoxin University",
+  "org_cn": null,
+  "domain_name": "XAKGU.EDU.CN",
+  "network_name": "XAKGU-CN",
+  "admin_contact": "Yong Wang (YW143-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for xakgu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois xakgu.edu.cn  ?\n\n\n\n\nXi'an Kedagaoxin University \n   Xi'an, SN 710109\n   China\n\n   Domain Name: XAKGU.EDU.CN\n\n   Network Name:   XAKGU-CN\n\n   Administrative Contact, Technical Contact:\n      Yong Wang  (YW143-CER) \n\n   Domain Servers in listed order:\n\n   NS1.XAKGU.EDU.CN    \t59.75.56.18\t2001:250:100D:C::2\n   NS2.XAKGU.EDU.CN    \t42.247.90.241\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=xakgu.edu.cn",
+  "address": [
+    "Xi'an, SN 710109",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "NS1.XAKGU.EDU.CN",
+      "ip": "59.75.56.18",
+      "ipv6": "2001:250:100D:C::2"
+    },
+    {
+      "host": "NS2.XAKGU.EDU.CN",
+      "ip": "42.247.90.241"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Xi'an Kedagaoxin University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:33+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.xakgu.edu.cn; ns2.xakgu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "xakgu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 461365; DNS resolver receipt: 2026-12-27T14:51:33+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

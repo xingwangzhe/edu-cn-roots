@@ -22,7 +22,7 @@
   ],
   "raw_note": null,
   "schema_version": "2.0",
-  "whois_queried": "2026-10-04",
+  "whois_queried": "2026-12-27",
   "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=shmtu.edu.cn",
   "metadata": {
     "organization_or_record_name": "Shanghai Maritime University",
@@ -32,10 +32,10 @@
     "A_records": "58.40.126.2",
     "AAAA_records": "2001:da8:801b:1072:1206:1:a51:f611",
     "NS_records": "ns2.shmtu.edu.cn; orient.shmtu.edu.cn",
-    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-10-04)",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
     "CERNET_address_list_association": "AAAA overlaps CERNIC-published IPv6 address/peering list: 2001:da8:801b:1072:1206:1:a51:f611",
     "evidence_hostnames": "analytics.shmtu.edu.cn; api.shmtu.edu.cn; calendar.shmtu.edu.cn; cas.shmtu.edu.cn; checkin.shmtu.edu.cn; ecard.shmtu.edu.cn; idp.shmtu.edu.cn; idpass.shmtu.edu.cn; mail.shmtu.edu.cn; mstc.shmtu.edu.cn; portal.shmtu.edu.cn; test.portal.shmtu.edu.cn; www.shmtu.edu.cn",
-    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained."
+    "review_notes": "Organization type and CERNIC registration not yet individually confirmed; root kept because all edu.cn entities are in scope; CERNIC IPv6 list combines CERNET and direct-connected/academic ranges; overlap is only a network clue; DNS checked 2026-09-26 via Google Public DNS; transient SERVFAIL retried with Cloudflare DNS where available.; Also listed in community-maintained China university domain index; this source is not official and may be stale.; Scope is exactly one label directly under edu.cn; deeper observed hostnames are rolled up to that root. No organization-type filtering.; Also present in community-maintained Chinese university domain index; source is non-official and may be stale. Included without institution-type filtering.; CERNIC rechecked by background HTTP on 2026-10-04; original discovery and DNS evidence dates retained.; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
   },
   "reg_date": null,
   "raw_text": "\nWhois Results for shmtu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois shmtu.edu.cn  ?\n\n\n\n\nShanghai Maritime University \n   Shanghai, SH 201306\n   China\n\n   Domain Name: SHMTU.EDU.CN\n\n   Network Name:   SHMTU-CN\n\n   Administrative Contact, Technical Contact:\n      Mingyan Yao  (MY2-CER) \n\n   Domain Servers in listed order:\n\n   orient.shmtu.edu.cn \t202.121.209.11\n   ns2.shmtu.edu.cn    \t58.40.126.17\n\n\n\n\n\n\n"

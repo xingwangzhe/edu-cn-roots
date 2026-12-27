@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "kust.edu.cn",
+  "type": "full_record",
+  "org_en": "Kunming University of Science & Technology",
+  "org_cn": null,
+  "domain_name": "KUST.EDU.CN",
+  "network_name": "KMUST-CN",
+  "admin_contact": "Guoying Zhang (GZ3-CN)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for kust.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois kust.edu.cn  ?\n\n\n\n\nKunming University of Science & Technology \n   kunming, YN 650093\n   China\n\n   Domain Name: KUST.EDU.CN\n\n   Network Name:   KMUST-CN\n\n   Administrative Contact, Technical Contact:\n      Guoying Zhang  (GZ3-CN) \n\n   Domain Servers in listed order:\n\n   dns1.kust.edu.cn    \t202.203.160.33\n   dns2.kust.edu.cn    \t202.203.160.34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=kust.edu.cn",
+  "address": [
+    "kunming, YN 650093",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.kust.edu.cn",
+      "ip": "202.203.160.33"
+    },
+    {
+      "host": "dns2.kust.edu.cn",
+      "ip": "202.203.160.34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Kunming University of Science & Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; swot https://github.com/JetBrains/swot/blob/39a24e23eb74ad39fd2d60e6c5598e878d4b1fa3/lib/domains/cn/edu/kust.txt",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:46:01+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "pridns.kust.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "kust.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 230697 | swot / MIT / not specified; DNS resolver receipt: 2026-12-27T14:46:01+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

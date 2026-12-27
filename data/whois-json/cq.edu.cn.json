@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "cq.edu.cn",
+  "type": "full_record",
+  "org_en": "Chongqing Education And Research Network Center",
+  "org_cn": null,
+  "domain_name": "CQ.EDU.CN",
+  "network_name": "CQERNET-CN",
+  "admin_contact": "Rongjun Tang (RT1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for cq.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois cq.edu.cn  ?\n\n\n\n\nChongqing Education And Research Network Center \n   Chongqing, CQ 400044\n   China\n\n   Domain Name: CQ.EDU.CN\n\n   Network Name:   CQERNET-CN\n\n   Administrative Contact:\n      Rongjun Tang  (RT1-CER) \n   Network Name:   CQERNET-CN\n\n   Technical Contact:\n      Guangyou Tu  (GT7-CER) \n\n   Domain Servers in listed order:\n\n   CQDNS1.CQ.EDU.CN    \t202.202.216.33\t2001:da8:b1:418::33\n   CQDNS2.CQ.EDU.CN    \t202.202.216.34\t2001:da8:b1:418::34\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=cq.edu.cn",
+  "address": [
+    "Chongqing, CQ 400044",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "CQDNS1.CQ.EDU.CN",
+      "ip": "202.202.216.33",
+      "ipv6": "2001:da8:b1:418::33"
+    },
+    {
+      "host": "CQDNS2.CQ.EDU.CN",
+      "ip": "202.202.216.34",
+      "ipv6": "2001:da8:b1:418::34"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Chongqing Education And Research Network Center",
+    "collected_from": "Common Crawl Web Graph 2026 Q4 https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-oct-nov-dec/domain/cc-main-2026-oct-nov-dec-domain-vertices.txt.gz",
+    "source_last_observed": "2026-12-21",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:54:24+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "cq.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: Common Crawl Web Graph 2026 Q4 / Common Crawl research ToU; third-party terms may apply (https://commoncrawl.org/terms-of-use) / graph id 10188434; DNS resolver receipt: 2026-12-27T14:54:24+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "heu.edu.cn",
+  "type": "full_record",
+  "org_en": "Harbin Engineering University",
+  "org_cn": null,
+  "domain_name": "HEU.EDU.CN",
+  "network_name": "HRBEU-CN",
+  "admin_contact": "Changling Wu (CW4-CN)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for heu.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois heu.edu.cn  ?\n\n\n\n\nHarbin Engineering University \n   Harbin, HL 150001\n   China\n\n   Domain Name: HEU.EDU.CN\n\n   Network Name:   HRBEU-CN\n\n   Administrative Contact:\n      Changling Wu  (CW4-CN) \n   Network Name:   HRBEU-CN\n\n   Technical Contact:\n      Chuanbao Wei  (CW5-CN) \n\n   Domain Servers in listed order:\n\n   hrbeu.hrbeu.edu.cn  \t202.118.176.2\t2001:da8:b807:0:202:118:176:2\n   NS1.HRBEU.edu.cn    \t218.7.43.4\t2001:da8:b807:0:218:7:43:4\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=heu.edu.cn",
+  "address": [
+    "Harbin, HL 150001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "hrbeu.hrbeu.edu.cn",
+      "ip": "202.118.176.2",
+      "ipv6": "2001:da8:b807:0:202:118:176:2"
+    },
+    {
+      "host": "NS1.HRBEU.edu.cn",
+      "ip": "218.7.43.4",
+      "ipv6": "2001:da8:b807:0:218:7:43:4"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Harbin Engineering University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "hrbeu.hrbeu.edu.cn; ns.heu.edu.cn; ns1.hrbeu.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "heu.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 169684; DNS resolver receipt: 2026-12-27T14:48:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

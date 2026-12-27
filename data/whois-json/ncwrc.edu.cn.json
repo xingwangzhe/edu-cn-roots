@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "ncwrc.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangxi University of Water Resources and Electric Power",
+  "org_cn": null,
+  "domain_name": "NCWRC.EDU.CN",
+  "network_name": "NCWRC-CN",
+  "admin_contact": "Ming Hu (MH1-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for ncwrc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois ncwrc.edu.cn  ?\n\n\n\n\nJiangxi University of Water Resources and Electric Power \n   Nanchang, JX 330029\n   China\n\n   Domain Name: NCWRC.EDU.CN\n\n   Network Name:   NCWRC-CN\n\n   Administrative Contact, Technical Contact:\n      Ming Hu  (MH1-CER) \n\n   Domain Servers in listed order:\n\n   CENTER.NCWRC.EDU.CN \t210.35.2.3\n   JSZX.NCWRC.EDU.CN   \t210.35.1.3\n   JSZXCAI.NCSZ.EDU.CN \t210.35.3.3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=ncwrc.edu.cn",
+  "address": [
+    "Nanchang, JX 330029",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "CENTER.NCWRC.EDU.CN",
+      "ip": "210.35.2.3"
+    },
+    {
+      "host": "JSZX.NCWRC.EDU.CN",
+      "ip": "210.35.1.3"
+    },
+    {
+      "host": "JSZXCAI.NCSZ.EDU.CN",
+      "ip": "210.35.3.3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangxi University of Water Resources and Electric Power",
+    "collected_from": "cernet-1998summer https://www.cernet.edu.cn/cernet_fu_wu/cernet_fu_wu/cernet_dao_bao/200603/t20060323_3826.shtml; cernet-2002 https://www.edu.cn/cernet_dao_bao_1334/20060323/t20060323_81530.shtml",
+    "source_last_observed": "1998; 2002",
+    "current_dns_status": "resolver_error (Google Public DNS; 2026-12-27T14:53:06+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "ncwrc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: cernet-2002 / CERNET official published factual domain listing; no republication licence / HTML table row 214 | cernet-1998summer / CERNET official published factual domain listing; no republication licence / HTML table row 31; DNS resolver receipt: 2026-12-27T14:53:06+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

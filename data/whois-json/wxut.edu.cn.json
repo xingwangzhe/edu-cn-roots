@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "wxut.edu.cn",
+  "type": "full_record",
+  "org_en": "Wuxi University of Technology",
+  "org_cn": null,
+  "domain_name": "WXUT.EDU.CN",
+  "network_name": "WXIT-CN",
+  "admin_contact": "Jianhui Chen (JC11-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for wxut.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois wxut.edu.cn  ?\n\n\n\n\nWuxi University of Technology \n   Wuxi, JS 214121\n   China\n\n   Domain Name: WXUT.EDU.CN\n\n   Network Name:   WXIT-CN\n\n   Administrative Contact, Technical Contact:\n      Jianhui Chen  (JC11-CER) \n\n   Domain Servers in listed order:\n\n   dns1.wxut.edu.cn    \t210.28.144.8\t2001:250:500d:1000::1001\n   dns2.wxut.edu.cn    \t210.28.144.9\t2001:250:500d:1000::2000\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=wxut.edu.cn",
+  "address": [
+    "Wuxi, JS 214121",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns1.wxut.edu.cn",
+      "ip": "210.28.144.8",
+      "ipv6": "2001:250:500d:1000::1001"
+    },
+    {
+      "host": "dns2.wxut.edu.cn",
+      "ip": "210.28.144.9",
+      "ipv6": "2001:250:500d:1000::2000"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Wuxi University of Technology",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:51:31+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.wxut.edu.cn; dns2.wxut.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "wxut.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 461079; DNS resolver receipt: 2026-12-27T14:51:31+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

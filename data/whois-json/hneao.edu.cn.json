@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "hneao.edu.cn",
+  "type": "full_record",
+  "org_en": "Hunan Education Examination Board",
+  "org_cn": null,
+  "domain_name": "HNEAO.EDU.CN",
+  "network_name": "HNEAO-CN",
+  "admin_contact": "Changhua Zhuang (CZ35-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for hneao.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois hneao.edu.cn  ?\n\n\n\n\nHunan Education Examination Board \n   Changsha, HN 410001\n   China\n\n   Domain Name: HNEAO.EDU.CN\n\n   Network Name:   HNEAO-CN\n\n   Administrative Contact, Technical Contact:\n      Changhua Zhuang  (CZ35-CER) \n\n   Domain Servers in listed order:\n\n   dns.hneao.edu.cn    \t210.43.40.1\t2001:da8:d00e::6666\n   dns2.hneao.edu.cn   \t113.240.234.141\t2001:da8:d00e::9999\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=hneao.edu.cn",
+  "address": [
+    "Changsha, HN 410001",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "dns.hneao.edu.cn",
+      "ip": "210.43.40.1",
+      "ipv6": "2001:da8:d00e::6666"
+    },
+    {
+      "host": "dns2.hneao.edu.cn",
+      "ip": "113.240.234.141",
+      "ipv6": "2001:da8:d00e::9999"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Hunan Education Examination Board",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:48:47+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns.hneao.edu.cn; dns1.hneao.edu.cn; dns2.hneao.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "hneao.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 172444; DNS resolver receipt: 2026-12-27T14:48:47+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

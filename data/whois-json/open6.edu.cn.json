@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "open6.edu.cn",
+  "type": "full_record",
+  "org_en": "The Open University Of China",
+  "org_cn": null,
+  "domain_name": "OPEN6.EDU.CN",
+  "network_name": "SECCET-CN",
+  "admin_contact": "Xuchun Yang (XY50-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for open6.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois open6.edu.cn  ?\n\n\n\n\nThe Open University Of China \n   Beijing, BJ 100031\n   China\n\n   Domain Name: OPEN6.EDU.CN\n\n   Network Name:   SECCET-CN\n\n   Administrative Contact, Technical Contact:\n      Xuchun Yang  (XY50-CER) \n\n   Domain Servers in listed order:\n\n   DNS1.open6.edu.cn   \t202.205.160.3\n   DNS2.open6.edu.cn   \t2001:da8:23e:1::3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=open6.edu.cn",
+  "address": [
+    "Beijing, BJ 100031",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "DNS1.open6.edu.cn",
+      "ip": "202.205.160.3"
+    },
+    {
+      "host": "DNS2.open6.edu.cn",
+      "ip": "2001:da8:23e:1::3",
+      "ipv6": "2001:da8:23e:1::3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "The Open University Of China",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:50:11+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "dns1.open6.edu.cn; dns2.open6.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "open6.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 303081; DNS resolver receipt: 2026-12-27T14:50:11+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

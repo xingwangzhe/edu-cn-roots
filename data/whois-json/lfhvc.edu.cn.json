@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "lfhvc.edu.cn",
+  "type": "full_record",
+  "org_en": "Langfang Health Vocational College",
+  "org_cn": null,
+  "domain_name": "LFHVC.EDU.CN",
+  "network_name": "LFWZY-CN",
+  "admin_contact": "Jianxin Hu (JH7-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for lfhvc.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois lfhvc.edu.cn  ?\n\n\n\n\nLangfang Health Vocational College \n   Langfang, HE 065000\n   China\n\n   Domain Name: LFHVC.EDU.CN\n\n   Network Name:   LFWZY-CN\n\n   Administrative Contact, Technical Contact:\n      Jianxin Hu  (JH7-CER) \n\n   Domain Servers in listed order:\n\n   ns1.service.edu.cn  \t202.112.5.49\t2001:da8:257:1111::8888\n   ns2.service.edu.cn  \t202.112.4.49\t2001:da8:257:2222::8888\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=lfhvc.edu.cn",
+  "address": [
+    "Langfang, HE 065000",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.service.edu.cn",
+      "ip": "202.112.5.49",
+      "ipv6": "2001:da8:257:1111::8888"
+    },
+    {
+      "host": "ns2.service.edu.cn",
+      "ip": "202.112.4.49",
+      "ipv6": "2001:da8:257:2222::8888"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Langfang Health Vocational College",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:32+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.service.edu.cn; ns2.service.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "lfhvc.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 236617; DNS resolver receipt: 2026-12-27T14:49:32+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "lnou.edu.cn",
+  "type": "full_record",
+  "org_en": "Liaoning Open University",
+  "org_cn": null,
+  "domain_name": "LNOU.EDU.CN",
+  "network_name": "LNTVU-CN",
+  "admin_contact": "Qi Wang (QW26-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for lnou.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois lnou.edu.cn  ?\n\n\n\n\nLiaoning Open University \n   Shenyang, LN 110034\n   China\n\n   Domain Name: LNOU.EDU.CN\n\n   Network Name:   LNTVU-CN\n\n   Administrative Contact, Technical Contact:\n      Qi Wang  (QW26-CER) \n\n   Domain Servers in listed order:\n\n   ns1.lnou.edu.cn     \t58.154.37.2\t2001:DA8:901B:1::2\n   ns2.lnou.edu.cn     \t218.61.157.178\t2001:DA8:901B:1::1\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=lnou.edu.cn",
+  "address": [
+    "Shenyang, LN 110034",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.lnou.edu.cn",
+      "ip": "58.154.37.2",
+      "ipv6": "2001:DA8:901B:1::2"
+    },
+    {
+      "host": "ns2.lnou.edu.cn",
+      "ip": "218.61.157.178",
+      "ipv6": "2001:DA8:901B:1::1"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Liaoning Open University",
+    "collected_from": "gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt",
+    "source_last_observed": "2026-05",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:49:37+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1.lnou.edu.cn; ns2.lnou.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "lnou.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 240711; DNS resolver receipt: 2026-12-27T14:49:37+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}

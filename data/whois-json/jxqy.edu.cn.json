@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "root_domain": "jxqy.edu.cn",
+  "type": "full_record",
+  "org_en": "Jiangxi Youth Vocational College",
+  "org_cn": null,
+  "domain_name": "JXQY.EDU.CN",
+  "network_name": "JJVC-CN",
+  "admin_contact": "Junguang Tang (JT18-CER)",
+  "reg_date": null,
+  "raw_note": null,
+  "raw_text": "\nWhois Results for jxqy.edu.cn  \n\n\n \n\n\n\nWhois Query\n\n对象关键字查询\n\non accurate entity keys\n\n\n\n\n\n\n\n\n                     \n\n\n\nWhois jxqy.edu.cn  ?\n\n\n\n\nJiangxi Youth Vocational College \n   Nanchang, JX 330045\n   China\n\n   Domain Name: JXQY.EDU.CN\n\n   Network Name:   JJVC-CN\n\n   Administrative Contact, Technical Contact:\n      Junguang Tang  (JT18-CER) \n\n   Domain Servers in listed order:\n\n   ns1.jxqy.edu.cn     \t42.247.31.82\t2001:250:6c2d:8000::fff3\n\n\n\n\n\n\n",
+  "whois_queried": "2026-12-27",
+  "source_url": "https://www.nic.edu.cn/cgi-bin/reg/otherobj?query=jxqy.edu.cn",
+  "address": [
+    "Nanchang, JX 330045",
+    "China"
+  ],
+  "nameservers": [
+    {
+      "host": "ns1.jxqy.edu.cn",
+      "ip": "42.247.31.82",
+      "ipv6": "2001:250:6c2d:8000::fff3"
+    }
+  ],
+  "metadata": {
+    "organization_or_record_name": "Jiangxi Youth Vocational College",
+    "collected_from": "daosword https://github.com/DaoSword/China-Education-Data/blob/2a810d061b4670964e8ff845accc32942531f0aa/%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2/04-%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%95%B0%E6%8D%AE%E5%AE%BD%E8%A1%A8v20230118.csv; gov https://github.com/thu-jzl/GovEduDomains/blob/03fbe5d3101e328d41579878f481f8e8c04249fb/data/active_domains.txt; laosheng https://laosheng.top/fuwu/yuanxiao; lcandy2 https://github.com/lcandy2/Chinese-Universities-with-Website/blob/4df1e87acceca03685f3d0ac1127b94874d16b4b/chinese_universities_with_website.json",
+    "source_last_observed": "2026-05; 2026-12-27T14:40:03.681238+08:00; 2026-12-27T14:40:43+08:00",
+    "current_dns_status": "ns_present (Google Public DNS; 2026-12-27T14:43:10+08:00)",
+    "A_records": "",
+    "AAAA_records": "",
+    "NS_records": "ns1; ns1.jxqy.edu.cn",
+    "CERNIC_WHOIS_status": "CERNIC HTTP query: full_record (queried 2026-12-27)",
+    "CERNET_address_list_association": "not_checked",
+    "evidence_hostnames": "jxqy.edu.cn; www.jxqy.edu.cn",
+    "review_notes": "Discovery only; institutional ownership not inferred from directories. Sources: gov / GPL-3.0 / line 214160 | lcandy2 / MIT / 江西 | daosword / CC-BY-4.0 / 1296 | laosheng / public hyperlink fact only / 1666; DNS resolver receipt: 2026-12-27T14:43:10+08:00 (Google Public DNS).; CERNIC rechecked by background HTTP on 2026-12-27; original discovery and DNS evidence dates retained."
+  }
+}
