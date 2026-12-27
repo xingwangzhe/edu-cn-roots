@@ -4,6 +4,7 @@
 
 - 构建期生成首页、全部规范域名详情、分页目录和独立登记证据附表；无需 JavaScript 即可阅读主要内容。
 - 为所有静态页面生成独立标题、描述、canonical、开放 robots.txt、完整 sitemap.xml 及 Dataset / WebPage / BreadcrumbList 结构化数据。
+- 增加 IndexNow 站点归属验证文件，由发布流程生成，不纳入文章 sitemap。
 - 保留交互搜索、统计图表和主题；数据版本不一致时保留静态页面而非覆盖为空白。CI 增加无 JavaScript 和完整 sitemap 验收。
 
 ## 2026-12-27 · 静态检索与滚动体验

@@ -87,6 +87,13 @@ for(let i=0;i<rows.length;i++){
 }
 await page('/evidence/','独立登记证据 | '+name,'CERNIC 已明确登记但缺失规范字段的 '+evidence.count+' 条独立证据，不计入规范数据集。','<h1>独立登记证据</h1><p>下列 '+evidence.count+' 个根域有明确登记证据，但字段不完整，不与规范记录混合统计。</p><ul>'+evidence.records.map(r=>'<li><strong>'+r.root_domain+'</strong> · <a href="'+escape(r.source_url)+'">CERNIC 查询</a></li>').join('')+'</ul><p><a href="../data/cernic-registration-evidence-latest.json">下载独立证据 JSON</a></p>')
 await writeFile(resolve(dist,'static-theme.js'),"(()=>{const m=matchMedia('(prefers-color-scheme: dark)');const apply=()=>{let t='system';try{t=localStorage.getItem('edu-cn-dashboard-theme')||'system'}catch{}document.documentElement.classList.toggle('dark',t==='dark'||(t==='system'&&m.matches))};apply();m.addEventListener('change',apply)})();\n")
+// IndexNow ownership proof is a public, purpose-specific verification file.
+ // Keep the value out of source control and only emit it into release artifacts.
+ const indexNowKey=process.env.INDEXNOW_KEY?.trim()
+ if(indexNowKey){
+   assert(/^[a-f0-9]{32,128}$/.test(indexNowKey),'Invalid IndexNow key')
+   await writeFile(resolve(dist,indexNowKey+'.txt'),indexNowKey)
+ }
 await writeFile(resolve(dist,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+site+'/sitemap.xml\n')
 await writeFile(resolve(dist,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...routes].map(([path,date])=>'<url><loc>'+escape(site+path)+'</loc><lastmod>'+escape(date)+'</lastmod></url>').join('\n')+'\n</urlset>\n')
 // Check every output, not just the homepage or sitemap count.

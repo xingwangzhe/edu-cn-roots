@@ -70,6 +70,8 @@ jobs:
       - name: Test published data and dashboard logic
         run: bun test
       - name: Type-check and build static HTML pages and sitemap
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: bun run build
       - name: Install pinned Playwright Chromium
         run: bunx playwright install --with-deps chromium
