@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import assert from 'node:assert/strict'
-import { validateDataset, validateSeparateEvidence, status, dnsStatus, WHOIS, DNS, org, displayDate, derive, formatNumber, splitSources } from '../src/lib/dataset'
+import { validateDataset, validateSeparateEvidence, status, dnsStatus, WHOIS, DNS, org, displayDate, derive, formatNumber, splitSources, domainPageSlug } from '../src/lib/dataset'
 import { verifiedStaticIndex } from '../src/lib/search'
 
 const dist=resolve('dist')
@@ -71,7 +71,7 @@ for(let n=1;n<=pages;n++){
  const route=listPath(n),prefix='../'.repeat(route.split('/').filter(Boolean).length)
  const chunk=rows.slice((n-1)*pageSize,n*pageSize)
  const nav='<nav class="static-pagination" aria-label="目录分页">'+Array.from({length:pages},(_,i)=>i+1).map(p=>p===n?'<strong aria-current="page">'+p+'</strong>':'<a href="'+prefix+listPath(p).slice(1)+'">'+p+'</a>').join(' ')+'</nav>'
- const table='<div class="static-table-wrap"><table><thead><tr><th>根域名</th><th>机构／名称</th><th>登记结果</th><th>DNS 观测</th><th>查询日期</th></tr></thead><tbody>'+chunk.map(r=>'<tr><td><a href="'+prefix+'domains/'+r.root_domain+'/">'+r.root_domain+'</a></td><td>'+escape(org(r))+'</td><td>'+WHOIS[status(r)].label+'</td><td>'+DNS[dnsStatus(r)].label+'</td><td>'+escape(r.whois_queried||'未知')+'</td></tr>').join('')+'</tbody></table></div>'
+ const table='<div class="static-table-wrap"><table><thead><tr><th>根域名</th><th>机构／名称</th><th>登记结果</th><th>DNS 观测</th><th>查询日期</th></tr></thead><tbody>'+chunk.map(r=>'<tr><td><a href="'+prefix+'domains/'+domainPageSlug(r.root_domain)+'/">'+r.root_domain+'</a></td><td>'+escape(org(r))+'</td><td>'+WHOIS[status(r)].label+'</td><td>'+DNS[dnsStatus(r)].label+'</td><td>'+escape(r.whois_queried||'未知')+'</td></tr>').join('')+'</tbody></table></div>'
  const title='edu.cn 根域名目录 · 第 '+n+' 页'
  await page(route,title+' | '+name,'第 '+n+' 页，共 '+pages+' 页；'+chunk[0].root_domain+' 至 '+chunk.at(-1)!.root_domain+' 的 CERNIC WHOIS 公开登记与 DNS 快照。','<h1>'+title+'</h1><p>共 '+formatNumber(rows.length)+' 条规范查询记录，每页 '+pageSize+' 条。此目录可在禁用 JavaScript 时阅读。</p>'+nav+table+nav)
 }
@@ -81,9 +81,9 @@ for(let i=0;i<rows.length;i++){
  const title=domain+' WHOIS 登记与 DNS 观测'
  const desc=domain+' 的 CERNIC WHOIS 查询结果：'+WHOIS[status(r)].label+'；'+(r.whois_org_cn||r.whois_org_en?'登记机构：'+(r.whois_org_cn||r.whois_org_en)+'；':'')+'查询日期：'+(r.whois_queried||'未知')+'。DNS 观测：'+DNS[dnsStatus(r)].label+'。'
  const source='https://www.nic.edu.cn/cgi-bin/reg/otherobj?query='+domain
- const nearby='<nav aria-label="相邻域名">'+(i?'<a href="../'+rows[i-1].root_domain+'/">上一条：'+rows[i-1].root_domain+'</a>':'')+(i+1<rows.length?'<a href="../'+rows[i+1].root_domain+'/">下一条：'+rows[i+1].root_domain+'</a>':'')+'<a href="../../'+listPath(Math.floor(i/pageSize)+1).slice(1)+'">返回所在目录页</a></nav>'
+ const nearby='<nav aria-label="相邻域名">'+(i?'<a href="../'+domainPageSlug(rows[i-1].root_domain)+'/">上一条：'+rows[i-1].root_domain+'</a>':'')+(i+1<rows.length?'<a href="../'+domainPageSlug(rows[i+1].root_domain)+'/">下一条：'+rows[i+1].root_domain+'</a>':'')+'<a href="../../'+listPath(Math.floor(i/pageSize)+1).slice(1)+'">返回所在目录页</a></nav>'
  const body='<h1>'+title+'</h1><p>'+escape(desc)+'</p><section class="static-panel"><h2>CERNIC 登记快照</h2><dl>'+field('根域名',domain)+field('登记结果',WHOIS[status(r)].label)+field('查询日期',r.whois_queried)+field('中文登记机构',r.whois_org_cn)+field('英文登记机构',r.whois_org_en)+field('登记日期',r.whois_reg_date?displayDate(r.whois_reg_date):'')+field('登记网络名',r.whois_network_name)+field('登记名称服务器',r.whois_ns)+'</dl><p><a href="'+source+'">CERNIC 官方查询</a> · <a href="../../data/whois-json/'+domain+'.json">原始公开结构化记录（JSON）</a></p></section><section class="static-panel"><h2>独立 DNS 观测</h2><dl>'+field('状态',DNS[dnsStatus(r)].label)+field('A',r.A_records)+field('AAAA',r.AAAA_records)+field('NS',r.NS_records)+field('发现来源最近观测',r.source_last_observed)+'</dl><p>DNS 观测与 WHOIS 登记是不同证据，不表示当前站点在线。</p></section><section class="static-panel"><h2>发现来源</h2><dl>'+field('候选机构／记录名',r.organization_or_record_name)+field('来源',splitSources(r).join('\n'))+'</dl><p>未匹配不代表未注册或可注册。本站不推断缺失字段，不展示联系人或原始地址文本。</p></section>'+nearby
- await page('/domains/'+domain+'/',title+' | '+name,desc,body,dataset.updated,true)
+ await page('/domains/'+domainPageSlug(domain)+'/',title+' | '+name,desc,body,dataset.updated,true)
 }
 await page('/evidence/','独立登记证据 | '+name,'CERNIC 已明确登记但缺失规范字段的 '+evidence.count+' 条独立证据，不计入规范数据集。','<h1>独立登记证据</h1><p>下列 '+evidence.count+' 个根域有明确登记证据，但字段不完整，不与规范记录混合统计。</p><ul>'+evidence.records.map(r=>'<li><strong>'+r.root_domain+'</strong> · <a href="'+escape(r.source_url)+'">CERNIC 查询</a></li>').join('')+'</ul><p><a href="../data/cernic-registration-evidence-latest.json">下载独立证据 JSON</a></p>')
 await writeFile(resolve(dist,'static-theme.js'),"(()=>{const m=matchMedia('(prefers-color-scheme: dark)');const apply=()=>{let t='system';try{t=localStorage.getItem('edu-cn-dashboard-theme')||'system'}catch{}document.documentElement.classList.toggle('dark',t==='dark'||(t==='system'&&m.matches))};apply();m.addEventListener('change',apply)})();\n")

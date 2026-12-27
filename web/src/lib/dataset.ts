@@ -128,6 +128,12 @@ export function derive(rows:Row[]){
   const fields=[['登记机构名称',rows.filter(r=>r.whois_org_cn||r.whois_org_en).length],['登记名称服务器',rows.filter(r=>r.whois_ns?.trim()).length],['登记网络名称',rows.filter(r=>r.whois_network_name?.trim()).length],['明确注册日期',rows.filter(r=>registrationYear(r)).length],['DNS 地址或 NS 证据',dns.get('positive')||0],['发现来源记录',rows.filter(r=>r.collected_from?.trim()).length]] as const
   return {whois,dns,years,queries,organizations,sources,registered,fields}
 }
+// EdgeOne treats dots in directory names as file extensions. Use a one-to-one
+// extension-free slug for both CDNs' directory-index routing.
+export function domainPageSlug(domain:string):string {
+  if(!DOMAIN.test(domain))throw new Error('无效根域名')
+  return domain.slice(0,-7)+'-edu-cn'
+}
 export function safeDetailPath(domain:string):string {
   if(!DOMAIN.test(domain))throw new Error('无效根域名')
   return 'data/whois-json/'+encodeURIComponent(domain)+'.json'

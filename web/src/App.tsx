@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input'
 import { Table,TableHeader,TableBody,TableHead,TableRow,TableCell } from '@/components/ui/table'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select'
-import { WHOIS,DNS,status,dnsStatus,derive,registrationYear,filterRows,defaultFilters,org,compactSource,formatNumber,validateDataset,validateSeparateEvidence } from '@/lib/dataset'
+import { WHOIS,DNS,status,dnsStatus,derive,registrationYear,filterRows,defaultFilters,org,compactSource,formatNumber,validateDataset,validateSeparateEvidence,domainPageSlug } from '@/lib/dataset'
 import type { Dataset,Filters,Row,RegistrationEvidence } from '@/lib/dataset'
 import {createDirectorySearch,verifiedStaticIndex} from '@/lib/search'
 import type {StaticDirectoryIndex} from '@/lib/search'
@@ -155,13 +155,13 @@ function App({initialDataset,initialEvidence,initialIndex}:AppProps) {
     {shown.length?<>
       <div className="desktop-table"><Table containerProps={{tabIndex:0,role:'region','aria-label':'域名结果表（可滚动）'}}><TableHeader><TableRow><TableHead>根域名</TableHead><TableHead>机构／名称</TableHead><TableHead>WHOIS 结果</TableHead><TableHead>DNS 证据</TableHead><TableHead>查询日期</TableHead><TableHead>详情</TableHead></TableRow></TableHeader>
       <TableBody>{shown.map(row=><TableRow key={row.root_domain}>
-       <TableCell><a className="domain-button" href={'./domains/'+row.root_domain+'/'} onClick={e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();setDetail(row)}}}><SearchHighlight text={row.root_domain} query={searchResult.fuzzy?'':deferredQuery}/></a></TableCell>
+       <TableCell><a className="domain-button" href={'./domains/'+domainPageSlug(row.root_domain)+'/'} onClick={e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();setDetail(row)}}}><SearchHighlight text={row.root_domain} query={searchResult.fuzzy?'':deferredQuery}/></a></TableCell>
        <TableCell className="org-cell" title={org(row)}><SearchHighlight text={org(row)} query={searchResult.fuzzy?'':deferredQuery}/></TableCell>
        <TableCell><StatusBadge item={WHOIS[status(row)]}/></TableCell><TableCell><StatusBadge item={DNS[dnsStatus(row)]}/></TableCell>
        <TableCell className="date-cell">{row.whois_queried||'未知'}</TableCell>
        <TableCell><Button variant="ghost" size="sm" onClick={()=>setDetail(row)} aria-label={'查看 '+row.root_domain}>查看 <ArrowUpRight size={14}/></Button></TableCell>
       </TableRow>)}</TableBody></Table></div>
-      <div className="mobile-list">{shown.map(row=><a key={row.root_domain} className="mobile-row" href={'./domains/'+row.root_domain+'/'} onClick={e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();setDetail(row)}}}>
+      <div className="mobile-list">{shown.map(row=><a key={row.root_domain} className="mobile-row" href={'./domains/'+domainPageSlug(row.root_domain)+'/'} onClick={e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();setDetail(row)}}}>
         <div className="mobile-row-heading"><strong><SearchHighlight text={row.root_domain} query={searchResult.fuzzy?'':deferredQuery}/></strong><ArrowUpRight size={17}/></div><div className="mobile-org"><MapPin size={14}/><span><SearchHighlight text={org(row)} query={searchResult.fuzzy?'':deferredQuery}/></span></div><div className="mobile-row-bottom"><StatusBadge item={WHOIS[status(row)]}/><StatusBadge item={DNS[dnsStatus(row)]}/><time>{row.whois_queried}</time></div>
        </a>)}</div>
     </>:<div className="empty-results"><Search size={32}/><strong>没有匹配的域名</strong><p>尝试替换关键词或清除筛选条件。</p><Button variant="outline" onClick={reset}>清除筛选</Button></div>}
